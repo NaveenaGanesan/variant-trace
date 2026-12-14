@@ -1,0 +1,73 @@
+{
+  "rcv_accession": "RCV000035995",
+  "variation_id": "43100",
+  "condition_id": "MedGen:C0949658",
+  "submission_changes": [
+    {
+      "accession": "SCV000059647",
+      "status": "updated",
+      "changed_fields": [
+        "classification",
+        "comments",
+        "last_evaluated",
+        "updated",
+        "version"
+      ],
+      "old": {
+        "accession": "SCV000059647",
+        "version": "3",
+        "updated": "2015-11-11",
+        "submitter": "Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine",
+        "classification": "Likely pathogenic",
+        "review_status": "criteria provided, single submitter",
+        "last_evaluated": "2014-06-13",
+        "pmids": [
+          "17438619",
+          "20031618",
+          "21896538",
+          "24033266"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [
+          "The Asp239Asn variant in MYH7 has been identified in 7 individuals with HCM and segregated with disease in 5 relatives (Iascone 2007, Kaski 2009, Garcia-Pavia 2011, LMM unpublished data). This variant has not been identified in large population studies. Aspartic acid (Asp) at position 239 is highly conserved in mammals and across evolutionarily distant species and the change to asparagine (Asn) was predicted to be pathogenic using a computational tool clinically validated by our laboratory. This tool's pathogenic prediction is estimated to be correct 94% of the time (Jordan 2011). In summary, this variant is likely pathogenic, though additional studies are required to fully establish its clinical significance."
+        ],
+        "descriptions": []
+      },
+      "new": {
+        "accession": "SCV000059647",
+        "version": "4",
+        "updated": "2016-10-05",
+        "submitter": "Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine",
+        "classification": "Pathogenic",
+        "review_status": "criteria provided, single submitter",
+        "last_evaluated": "2015-09-10",
+        "pmids": [
+          "17438619",
+          "20031618",
+          "21896538",
+          "24033266"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [
+          "The p.Asp239Asn variant in MYH7 has been identified in 7 individuals with HCM and segregated with disease in 5 affected relatives (Iascone 2007, Kaski 2009, Garcia-Pavia 2011, LMM unpublished data). This variant was absent from large population studies. Aspartic acid (Asp) at position 239 is highly conserved in mammals and across evolutionarily distant species and the change to asparagine (Asn) was predicted to be pathogenic using a computational tool clinically validated by our laboratory. This tool's pathogenic prediction is estimated to be correct 94% of the time (Jordan 2011). In summary, this variant meets our criteria to be classified as pathogenic for HCM in an autosomal dominant manner (http://www.partners.org/personalizedmedicine/LMM) based upon segregation studies, absence from controls, and predicted impact to the protein."
+        ],
+        "descriptions": []
+      }
+    }
+  ],
+  "added_citation_ids": [],
+  "removed_citation_ids": [],
+  "recommendation": "review warranted",
+  "review_notes": {
+    "rcv_accession": "RCV000035995",
+    "category": "revised_assessment_of_existing_evidence",
+    "recommendation": "review warranted",
+    "evidence": "LMM submission SCV000059647 changes from version 3, likely pathogenic, to version 4, pathogenic. The later narrative explicitly bases its assessment on familial segregation, absence from population controls, and predicted protein impact. Both narratives describe seven individuals with hypertrophic cardiomyopathy and five segregating relatives; the later narrative identifies those relatives as affected and replaces the earlier provisional conclusion with a statement that its classification criteria are met. The four cited PubMed IDs are unchanged. This supports a revised interpretation of existing reported evidence, not a claim that new studies appeared between releases.",
+    "limitations": "The aggregate still has a single criteria-providing submitter rather than expert-panel review. Some evidence is unpublished LMM data. The narrative's computational performance statement is a submitter claim and is not independent validation of this variant. Segregation and population claims were traced to the submission, not re-derived from underlying family or population data.",
+    "rationale": "A revised, explicitly reasoned submission supports expert review of an older likely-pathogenic report. This is a review flag, not an independent pathogenic classification."
+  }
+}

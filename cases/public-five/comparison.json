@@ -1,0 +1,130 @@
+{
+  "synthetic": false,
+  "task": "explanation_of_known_updates",
+  "old_source": {
+    "path": "2016.tsv",
+    "release_date": "2016-01-04",
+    "sha256": "ced6d5773f8289e0ae3966380ded49cd19e86a0b97440b8229d3269cb71252ea"
+  },
+  "new_source": {
+    "path": "2017.tsv",
+    "release_date": "2017-01-04",
+    "sha256": "539ba99fab577809fc584ba2628ea3d54211ca8300200817e5fd651f3f7deeb6"
+  },
+  "limitations": [
+    "Deterministic baseline; recommendations remain insufficient evidence.",
+    "Separate report annotations are agent-reviewed development notes, not clinical ground truth."
+  ],
+  "comparisons": [
+    {
+      "variation_id": "37742",
+      "condition_id": "MedGen:C2675520",
+      "status": "classification_changed",
+      "old": {
+        "variation_id": "37742",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000031323.3/",
+        "condition_id": "MedGen:C2675520",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "rcv_accession": "RCV000031323"
+      },
+      "new": {
+        "variation_id": "37742",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000031323.3/",
+        "condition_id": "MedGen:C2675520",
+        "classification": "Likely benign",
+        "review_status": "no assertion criteria provided",
+        "rcv_accession": "RCV000031323"
+      },
+      "recommendation": "insufficient evidence"
+    },
+    {
+      "variation_id": "37810",
+      "condition_id": "MedGen:C2675520",
+      "status": "classification_changed",
+      "old": {
+        "variation_id": "37810",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000031391.4/",
+        "condition_id": "MedGen:C2675520",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "rcv_accession": "RCV000031391"
+      },
+      "new": {
+        "variation_id": "37810",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000031391.4/",
+        "condition_id": "MedGen:C2675520",
+        "classification": "Conflicting interpretations of pathogenicity",
+        "review_status": "criteria provided, conflicting interpretations",
+        "rcv_accession": "RCV000031391"
+      },
+      "recommendation": "insufficient evidence"
+    },
+    {
+      "variation_id": "43100",
+      "condition_id": "MedGen:C0949658",
+      "status": "classification_changed",
+      "old": {
+        "variation_id": "43100",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000035995.2/",
+        "condition_id": "MedGen:C0949658",
+        "classification": "Likely pathogenic",
+        "review_status": "criteria provided, single submitter",
+        "rcv_accession": "RCV000035995"
+      },
+      "new": {
+        "variation_id": "43100",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000035995.3/",
+        "condition_id": "MedGen:C0949658",
+        "classification": "Pathogenic",
+        "review_status": "criteria provided, single submitter",
+        "rcv_accession": "RCV000035995"
+      },
+      "recommendation": "insufficient evidence"
+    },
+    {
+      "variation_id": "7107",
+      "condition_id": "MedGen:C0010674",
+      "status": "unchanged",
+      "old": {
+        "variation_id": "7107",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000007526.5/",
+        "condition_id": "MedGen:C0010674",
+        "classification": "Pathogenic",
+        "review_status": "reviewed by expert panel",
+        "rcv_accession": "RCV000007526"
+      },
+      "new": {
+        "variation_id": "7107",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000007526.5/",
+        "condition_id": "MedGen:C0010674",
+        "classification": "Pathogenic",
+        "review_status": "reviewed by expert panel",
+        "rcv_accession": "RCV000007526"
+      },
+      "recommendation": "insufficient evidence"
+    },
+    {
+      "variation_id": "7126",
+      "condition_id": "MedGen:C0010674",
+      "status": "review_status_changed",
+      "old": {
+        "variation_id": "7126",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000007546.2/",
+        "condition_id": "MedGen:C0010674",
+        "classification": "Benign",
+        "review_status": "no assertion criteria provided",
+        "rcv_accession": "RCV000007546"
+      },
+      "new": {
+        "variation_id": "7126",
+        "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/RCV000007546.3/",
+        "condition_id": "MedGen:C0010674",
+        "classification": "Benign",
+        "review_status": "criteria provided, single submitter",
+        "rcv_accession": "RCV000007546"
+      },
+      "recommendation": "insufficient evidence"
+    }
+  ]
+}

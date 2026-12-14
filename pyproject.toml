@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "variant-trace"
+version = "0.1.0"
+description = "Evidence tracing for genetic variant reanalysis"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+agent = ["openai>=3.68.0,<4", "python-dotenv>=1.2,<2", "pydantic>=2.10,<3"]
+
+[project.scripts]
+variant-trace = "variant_trace:main"
+clinvar-archive = "clinvar_archive:main"
+variant-trace-reports = "case_reports:main"
+variant-trace-literature = "literature:main"
+variant-trace-investigate = "investigation_agent:main"
+variant-trace-audit = "audit_investigations:main"
+variant-trace-evaluate = "evaluate_reports:main"
+
+[tool.setuptools]
+py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review"]

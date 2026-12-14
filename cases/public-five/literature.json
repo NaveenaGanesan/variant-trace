@@ -1,0 +1,96 @@
+{
+  "retrieved_at": "2026-12-13T03:22:41.464033+00:00",
+  "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A1977306+OR+EXT_ID%3A2236053+OR+EXT_ID%3A17438619+OR+EXT_ID%3A18284688+OR+EXT_ID%3A18456578+OR+EXT_ID%3A20031618+OR+EXT_ID%3A21896538+OR+EXT_ID%3A23974870+OR+EXT_ID%3A24033266+OR+EXT_ID%3A26295337+OR+EXT_ID%3A26467025%29&format=json&resultType=core&pageSize=100",
+  "response_sha256": "3eb9f1ea0b73feda2adb9f2d034568affe1523d5b6b07e75ee8716f3ded61726",
+  "limitations": "Current bibliographic metadata, not a historical evidence snapshot. Abstract retrieval does not establish variant-specific relevance or permit independent classification.",
+  "papers": [
+    {
+      "pmid": "1977306",
+      "title": "Benign missense variations in the cystic fibrosis gene.",
+      "doi": null,
+      "first_publication_date": "1990-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/1977306/"
+    },
+    {
+      "pmid": "2236053",
+      "title": "Identification of mutations in regions corresponding to the two putative nucleotide (ATP)-binding folds of the cystic fibrosis gene.",
+      "doi": "10.1073/pnas.87.21.8447",
+      "first_publication_date": "1990-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/2236053/"
+    },
+    {
+      "pmid": "17438619",
+      "title": "Gene symbol: MYH7.",
+      "doi": null,
+      "first_publication_date": "2007-02-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17438619/"
+    },
+    {
+      "pmid": "18284688",
+      "title": "Evaluation of unclassified variants in the breast cancer susceptibility genes BRCA1 and BRCA2 using five methods: results from a population-based study of young breast cancer patients.",
+      "doi": "10.1186/bcr1865",
+      "first_publication_date": "2008-02-19",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18284688/"
+    },
+    {
+      "pmid": "18456578",
+      "title": "Consensus on the use and interpretation of cystic fibrosis mutation analysis in clinical practice.",
+      "doi": "10.1016/j.jcf.2008.03.009",
+      "first_publication_date": "2008-05-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18456578/"
+    },
+    {
+      "pmid": "20031618",
+      "title": "Prevalence of sarcomere protein gene mutations in preadolescent children with hypertrophic cardiomyopathy.",
+      "doi": "10.1161/circgenetics.108.821314",
+      "first_publication_date": "2009-07-16",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20031618/"
+    },
+    {
+      "pmid": "21896538",
+      "title": "Genetic basis of end-stage hypertrophic cardiomyopathy.",
+      "doi": "10.1093/eurjhf/hfr110",
+      "first_publication_date": "2011-09-06",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21896538/"
+    },
+    {
+      "pmid": "23974870",
+      "title": "Defining the disease liability of variants in the cystic fibrosis transmembrane conductance regulator gene.",
+      "doi": "10.1038/ng.2745",
+      "first_publication_date": "2013-08-25",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23974870/"
+    },
+    {
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "doi": "10.1111/cge.12257",
+      "first_publication_date": "2013-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24033266/"
+    },
+    {
+      "pmid": "26295337",
+      "title": "Development and Validation of a Next-Generation Sequencing Assay for BRCA1 and BRCA2 Variants for the Clinical Laboratory.",
+      "doi": "10.1371/journal.pone.0136419",
+      "first_publication_date": "2015-08-21",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26295337/"
+    },
+    {
+      "pmid": "26467025",
+      "title": "A Standardized DNA Variant Scoring System for Pathogenicity Assessments in Mendelian Disorders.",
+      "doi": "10.1002/humu.22918",
+      "first_publication_date": "2015-10-29",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26467025/"
+    }
+  ]
+}

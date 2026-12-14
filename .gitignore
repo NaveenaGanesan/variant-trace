@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+data/
+output/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+docs/agent_session.md
+docs/AGENT_SESSION.md
+docs/CHAT_SESSION.md

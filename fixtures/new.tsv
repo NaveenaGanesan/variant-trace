@@ -1,0 +1,6 @@
+variation_id	condition_id	classification	review_status	rcv_accession	source_url
+TEST-1	TEST:condition-1	Likely benign	criteria provided, multiple submitters, no conflicts	TEST-RCV-1	https://example.org/synthetic/new/1
+TEST-2	TEST:condition-2	Benign	criteria provided, multiple submitters, no conflicts	TEST-RCV-2	https://example.org/synthetic/new/2
+TEST-3	TEST:condition-3	Conflicting classifications of pathogenicity	criteria provided, conflicting classifications	TEST-RCV-3	https://example.org/synthetic/new/3
+TEST-4	TEST:condition-4b	Pathogenic	criteria provided, single submitter	TEST-RCV-4b	https://example.org/synthetic/new/4
+TEST-5	TEST:condition-5	Likely pathogenic	reviewed by expert panel	TEST-RCV-5	https://example.org/synthetic/new/5

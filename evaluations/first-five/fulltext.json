@@ -1,0 +1,414 @@
+{
+  "bibliography_sha256": "3eb9f1ea0b73feda2adb9f2d034568affe1523d5b6b07e75ee8716f3ded61726",
+  "papers": [
+    {
+      "pmid": "1977306",
+      "pmcid": "PMC1683805",
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:44:20.244980+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1683805/fullTextXML",
+      "status": "retrieval_error",
+      "error_type": "TimeoutError"
+    },
+    {
+      "pmid": "2236053",
+      "pmcid": "PMC54973",
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:44:50.761514+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC54973/fullTextXML",
+      "status": "xml_endpoint_unavailable",
+      "http_status": 500
+    },
+    {
+      "pmid": "17438619",
+      "pmcid": null,
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:45:11.687363+00:00",
+      "status": "no_pmc_identifier_in_bibliography"
+    },
+    {
+      "pmid": "18284688",
+      "pmcid": "PMC2374975",
+      "open_access_flag": "Y",
+      "retrieved_at": "2026-12-13T21:45:11.687428+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2374975/fullTextXML",
+      "status": "retrieved",
+      "sha256": "a64ad8180c48e8408c98a70972e1a9c2545c51bd966ecfa5c0f64fcf3bb1bb50",
+      "local_path": "data/fulltext/PMC2374975.xml",
+      "term_matches": [],
+      "supplements": [
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "S1",
+            "position": "float"
+          },
+          "description": "Additional file 1 Word file containing the detailed sequencing procedures and the classification approach integrating sequence conservation and the GMS. Click here for file",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "bcr1865-S1.doc",
+              "mimetype": "application",
+              "mime-subtype": "msword",
+              "position": "float"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "S2",
+            "position": "float"
+          },
+          "description": "Additional file 2 Word file containing a table listing the protein sequences used for cross-species comparison of BRCA1 and BRCA2 . Click here for file",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "bcr1865-S2.doc",
+              "mimetype": "application",
+              "mime-subtype": "msword",
+              "position": "float"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "S3",
+            "position": "float"
+          },
+          "description": "Additional file 3 Word file containing a table listing all of the BRCA1 / BRCA2 variants identified in this study along with our classification of each variant in comparison with the classification according to the BIC database. Click here for file",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "bcr1865-S3.doc",
+              "mimetype": "application",
+              "mime-subtype": "msword",
+              "position": "float"
+            }
+          ]
+        }
+      ],
+      "scope": "Article XML including inline tables; external supplements and scanned page images not searched. A missing term is not proof of absent evidence."
+    },
+    {
+      "pmid": "18456578",
+      "pmcid": "PMC2810954",
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:45:30.725735+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2810954/fullTextXML",
+      "status": "xml_endpoint_unavailable",
+      "http_status": 500
+    },
+    {
+      "pmid": "20031618",
+      "pmcid": null,
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:45:56.309316+00:00",
+      "status": "no_pmc_identifier_in_bibliography"
+    },
+    {
+      "pmid": "21896538",
+      "pmcid": null,
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:45:56.309371+00:00",
+      "status": "no_pmc_identifier_in_bibliography"
+    },
+    {
+      "pmid": "23974870",
+      "pmcid": "PMC3874936",
+      "open_access_flag": "Y",
+      "retrieved_at": "2026-12-13T21:45:56.309384+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3874936/fullTextXML",
+      "status": "retrieved",
+      "sha256": "2e6c1d92e083a4055e5a4ab1fe3ffeedbb94abee3e0691a7d637506082186615",
+      "local_path": "data/fulltext/PMC3874936.xml",
+      "term_matches": [],
+      "supplements": [
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD1",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "1",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-1.pdf",
+              "mimetype": "application",
+              "mime-subtype": "pdf",
+              "orientation": "portrait",
+              "id": "d37e1137",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD10",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "7",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-7.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1141",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD11",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "8",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-8.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1145",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD12",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "9",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-9.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1149",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD2",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "10",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-10.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1153",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD3",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "11",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-11.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1157",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD4",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "12",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-12.xlsx",
+              "mimetype": "application",
+              "mime-subtype": "octet-stream",
+              "orientation": "portrait",
+              "id": "d37e1161",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD5",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "2",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-2.xlsx",
+              "mimetype": "application",
+              "mime-subtype": "octet-stream",
+              "orientation": "portrait",
+              "id": "d37e1165",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD6",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "3",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-3.pdf",
+              "mimetype": "application",
+              "mime-subtype": "pdf",
+              "orientation": "portrait",
+              "id": "d37e1169",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD7",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "4",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-4.xlsx",
+              "mimetype": "application",
+              "mime-subtype": "octet-stream",
+              "orientation": "portrait",
+              "id": "d37e1173",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD8",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "5",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-5.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1178",
+              "position": "anchor"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "id": "SD9",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "6",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "NIHMS512446-supplement-6.tif",
+              "mimetype": "image",
+              "mime-subtype": "tiff",
+              "orientation": "portrait",
+              "id": "d37e1182",
+              "position": "anchor"
+            }
+          ]
+        }
+      ],
+      "scope": "Article XML including inline tables; external supplements and scanned page images not searched. A missing term is not proof of absent evidence."
+    },
+    {
+      "pmid": "24033266",
+      "pmcid": "PMC3995020",
+      "open_access_flag": "N",
+      "retrieved_at": "2026-12-13T21:46:09.982866+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3995020/fullTextXML",
+      "status": "xml_endpoint_unavailable",
+      "http_status": 500
+    },
+    {
+      "pmid": "26295337",
+      "pmcid": "PMC4546651",
+      "open_access_flag": "Y",
+      "retrieved_at": "2026-12-13T21:46:36.433772+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4546651/fullTextXML",
+      "status": "retrieval_error",
+      "error_type": "TimeoutError"
+    },
+    {
+      "pmid": "26467025",
+      "pmcid": "PMC4737317",
+      "open_access_flag": "Y",
+      "retrieved_at": "2026-12-13T21:47:06.898969+00:00",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4737317/fullTextXML",
+      "status": "retrieved",
+      "sha256": "4268579634f9944d9c7e6258c16cc02b2c6693f219d7f8397c50613149022582",
+      "local_path": "data/fulltext/PMC4737317.xml",
+      "term_matches": [],
+      "supplements": [
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "Disclaimer: Supplementary materials have been peer‐reviewed but not copyedited.",
+          "files": []
+        },
+        {
+          "attributes": {
+            "content-type": "local-data",
+            "position": "float",
+            "orientation": "portrait"
+          },
+          "description": "Figure S1. Distribution of pathogenicity assessment scores by synonymous (n= 2,846), missense (n= 5,740), intronic (n= 1,107) and in‐frame insertions/deletion (n= 246) variant types. Table S1. Genes analyzed and the variants in each gene evaluated by a standardized DNA variant scoring system for pathogenicity assessments (n=338) Table S2. A rules‐based, weighted scoring system for variant pathogenicity analysis Table S3. Parameters used for prediction tools Table S4. Variants predicted to create new potential splice sites Click here for additional data file.",
+          "files": [
+            {
+              "{http://www.w3.org/1999/xlink}href": "HUMU-37-127-s001.pdf",
+              "position": "float",
+              "orientation": "portrait"
+            }
+          ]
+        }
+      ],
+      "scope": "Article XML including inline tables; external supplements and scanned page images not searched. A missing term is not proof of absent evidence."
+    }
+  ],
+  "limitations": "Post-run full-text review, not evidence originally exposed to the agent. XML availability is not universal full-text availability."
+}

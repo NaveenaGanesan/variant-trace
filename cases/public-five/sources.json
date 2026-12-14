@@ -1,0 +1,33 @@
+{
+  "archives": [
+    {
+      "release": "2016-01",
+      "release_date": "2016-01-04",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/xml/RCV_xml_old_format/archive/2016/ClinVarFullRelease_2016-01.xml.gz",
+      "checksum_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/xml/RCV_xml_old_format/archive/2016/ClinVarFullRelease_2016-01.xml.gz.md5",
+      "bytes": 139292846,
+      "sha256": "d72ddfabe889384fa83566702306c9cc8dc984cebc68e1e200827bacc52ec110",
+      "upstream_md5": "0bd9f8226b1fbcdf3ad8409b6274b13a",
+      "verified_md5": "0bd9f8226b1fbcdf3ad8409b6274b13a",
+      "verified_at": "2026-12-13T03:23:24.393129+00:00",
+      "retrieved_at": "2026-12-13T03:18:25.707620+00:00",
+      "retrieval_note": "Existing download; timestamp is first verification time",
+      "schema": "http://ftp.ncbi.nlm.nih.gov/pub/clinvar/xsd_public/clinvar_public_1.27.xsd"
+    },
+    {
+      "release": "2017-01",
+      "release_date": "2017-01-04",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/xml/RCV_xml_old_format/archive/2017/ClinVarFullRelease_2017-01.xml.gz",
+      "checksum_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/xml/RCV_xml_old_format/archive/2017/ClinVarFullRelease_2017-01.xml.gz.md5",
+      "bytes": 327481457,
+      "sha256": "a6998cc120012777c3adb237b066d03cf520900d3a2c53f6b9d2dbcb67ced905",
+      "upstream_md5": "db19c7e69d3def002df2155ba17ffb5c",
+      "verified_md5": "db19c7e69d3def002df2155ba17ffb5c",
+      "verified_at": "2026-12-13T03:23:55.856704+00:00",
+      "retrieved_at": "2026-12-13T03:18:26.131238+00:00",
+      "retrieval_note": "Existing download; timestamp is first verification time",
+      "schema": "http://ftp.ncbi.nlm.nih.gov/pub/clinvar/xsd_public/clinvar_public_1.39.xsd"
+    }
+  ],
+  "note": "Release dates are embedded ReleaseSet/Dated values, not FTP modification times. Full downloads remain in ignored data/raw. Extracted XML is reserialized, with its own hash; it is not a byte slice of the compressed archive."
+}

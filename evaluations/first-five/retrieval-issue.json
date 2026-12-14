@@ -1,0 +1,11 @@
+{
+  "issue": "HTML-stripping regex removed literal less-than text and subsequent clauses",
+  "affected_pmid": "20031618",
+  "affected_baseline_claim": "RCV000035995-14",
+  "raw_response_sha256": "3eb9f1ea0b73feda2adb9f2d034568affe1523d5b6b07e75ee8716f3ded61726",
+  "baseline_evidence_path": "output/agent/20261213T191032789236Z/RCV000035995/evidence.json",
+  "impact": "The reported 79-child cohort count was retained; another results clause and subsequent sentences were missing from the model-visible abstract. This is an input-integrity failure even without an identified false claim.",
+  "fix": "HTMLParser-based cleaning preserves literal scientific comparisons and encoded entities.",
+  "verification": "Regression assertion on literal <5% plus following text; real cached abstract retains both lost clauses.",
+  "evaluation_policy": "Baseline and repeat artifacts remain unchanged. Both batches used the old cleaner; future runs use corrected inputs and must not be pooled as identical-input repeats."
+}

@@ -1,0 +1,58 @@
+{
+  "rcv_accession": "RCV000031323",
+  "variation_id": "37742",
+  "condition_id": "MedGen:C2675520",
+  "submission_changes": [
+    {
+      "accession": "SCV000053928",
+      "status": "updated",
+      "changed_fields": [
+        "classification",
+        "last_evaluated",
+        "updated",
+        "version"
+      ],
+      "old": {
+        "accession": "SCV000053928",
+        "version": "3",
+        "updated": "2015-06-27",
+        "submitter": "Sharing Clinical Reports Project (SCRP)",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2009-10-21",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      },
+      "new": {
+        "accession": "SCV000053928",
+        "version": "4",
+        "updated": "2016-10-05",
+        "submitter": "Sharing Clinical Reports Project (SCRP)",
+        "classification": "Likely benign",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2010-03-11",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      }
+    }
+  ],
+  "added_citation_ids": [],
+  "removed_citation_ids": [],
+  "recommendation": "insufficient evidence",
+  "review_notes": {
+    "rcv_accession": "RCV000031323",
+    "category": "changed_label_with_missing_rationale",
+    "recommendation": "insufficient evidence",
+    "evidence": "The same SCRP submission, SCV000053928, advances from version 3 to 4 and changes from uncertain significance to likely benign. Its evaluation date moves from 2009-10-21 to 2010-03-11. Neither snapshot supplies a supporting narrative or PubMed citation for this submission. This establishes a changed submitted assessment, but does not explain its biological basis. Both evaluation dates precede the older release: the interval cannot be described as the discovery date of new evidence.",
+    "limitations": "Both aggregate records have no assertion criteria provided. There is only one submission in this condition-specific record, no rationale to verify, and no basis here for independently accepting the likely benign label.",
+    "rationale": "Flag the historical label discrepancy for source follow-up; obtain the submitter's rationale before making an evidence-based reanalysis recommendation."
+  }
+}

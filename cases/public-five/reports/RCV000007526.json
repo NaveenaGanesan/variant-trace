@@ -1,0 +1,158 @@
+{
+  "rcv_accession": "RCV000007526",
+  "variation_id": "7107",
+  "condition_id": "MedGen:C0010674",
+  "submission_changes": [
+    {
+      "accession": "SCV000027727",
+      "status": "updated",
+      "changed_fields": [
+        "updated"
+      ],
+      "old": {
+        "accession": "SCV000027727",
+        "version": "1",
+        "updated": "2015-10-11",
+        "submitter": "OMIM",
+        "classification": "Pathogenic",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "1990-11-01",
+        "pmids": [
+          "2236053"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "In a patient with cystic fibrosis (219700), Kerem et al. (1990) detected a C-to-T change in nucleotide 1609 in exon 10 of the CFTR gene that caused a premature stop position 493 (Q493X)."
+        ]
+      },
+      "new": {
+        "accession": "SCV000027727",
+        "version": "1",
+        "updated": "2016-10-05",
+        "submitter": "OMIM",
+        "classification": "Pathogenic",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "1990-11-01",
+        "pmids": [
+          "2236053"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "In a patient with cystic fibrosis (219700), Kerem et al. (1990) detected a C-to-T change in nucleotide 1609 in exon 10 of the CFTR gene that caused a premature stop position 493 (Q493X)."
+        ]
+      }
+    },
+    {
+      "accession": "SCV000071546",
+      "status": "updated",
+      "changed_fields": [
+        "updated"
+      ],
+      "old": {
+        "accession": "SCV000071546",
+        "version": "3",
+        "updated": "2015-09-23",
+        "submitter": "CFTR2",
+        "classification": "pathogenic",
+        "review_status": "reviewed by expert panel",
+        "last_evaluated": "2013-03-28",
+        "pmids": [
+          "23974870"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [
+          "Cystic fibrosis on the basis of clinical, functional, and penetrance analysis, as described in www.cftr2.org"
+        ],
+        "descriptions": [
+          "not provided"
+        ]
+      },
+      "new": {
+        "accession": "SCV000071546",
+        "version": "3",
+        "updated": "2016-10-05",
+        "submitter": "CFTR2",
+        "classification": "pathogenic",
+        "review_status": "reviewed by expert panel",
+        "last_evaluated": "2013-03-28",
+        "pmids": [
+          "23974870"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [
+          "Cystic fibrosis on the basis of clinical, functional, and penetrance analysis, as described in www.cftr2.org"
+        ],
+        "descriptions": [
+          "not provided"
+        ]
+      }
+    },
+    {
+      "accession": "SCV000074326",
+      "status": "updated",
+      "changed_fields": [
+        "submitter",
+        "updated"
+      ],
+      "old": {
+        "accession": "SCV000074326",
+        "version": "2",
+        "updated": "2015-12-11",
+        "submitter": "Invitae ",
+        "classification": "not provided",
+        "review_status": "no assertion provided",
+        "last_evaluated": "2013-02-01",
+        "pmids": [
+          "18456578"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "not provided"
+        ]
+      },
+      "new": {
+        "accession": "SCV000074326",
+        "version": "2",
+        "updated": "2016-10-29",
+        "submitter": "Invitae",
+        "classification": "not provided",
+        "review_status": "no assertion provided",
+        "last_evaluated": "2013-02-01",
+        "pmids": [
+          "18456578"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "not provided"
+        ]
+      }
+    }
+  ],
+  "added_citation_ids": [],
+  "removed_citation_ids": [],
+  "recommendation": "no clear reason",
+  "review_notes": {
+    "rcv_accession": "RCV000007526",
+    "category": "unchanged_pathogenic_control",
+    "recommendation": "no clear reason",
+    "evidence": "The condition-specific aggregate remains pathogenic and reviewed by expert panel. The same three SCV accessions, versions, classifications, evaluation dates, and citation IDs appear in both snapshots. The CFTR2 submission remains pathogenic; another submission supplies no classification. Some administrative update dates differ, so unchanged classification should not be read as byte-identical source records.",
+    "limitations": "This comparison checks only two archived snapshots and their linked submissions. It does not establish that no relevant evidence exists elsewhere, and the expert-panel aggregate is a database assessment rather than a new independent adjudication by this project.",
+    "rationale": "No substantive new classification, citation, or submitted rationale in the compared records supplies a clear reason to reopen the older interpretation."
+  }
+}

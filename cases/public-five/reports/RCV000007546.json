@@ -1,0 +1,86 @@
+{
+  "rcv_accession": "RCV000007546",
+  "variation_id": "7126",
+  "condition_id": "MedGen:C0010674",
+  "submission_changes": [
+    {
+      "accession": "SCV000027747",
+      "status": "updated",
+      "changed_fields": [
+        "updated"
+      ],
+      "old": {
+        "accession": "SCV000027747",
+        "version": "1",
+        "updated": "2015-10-11",
+        "submitter": "OMIM",
+        "classification": "Benign",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "1990-10-01",
+        "pmids": [
+          "1977306"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "This mutation was found by Kobayashi et al. (1990) in a compound heterozygote with delta-F508 (602421.0001). Clinical and epithelial physiologic studies yielded normal results, indicating that the F508C mutation is benign."
+        ]
+      },
+      "new": {
+        "accession": "SCV000027747",
+        "version": "1",
+        "updated": "2016-10-05",
+        "submitter": "OMIM",
+        "classification": "Benign",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "1990-10-01",
+        "pmids": [
+          "1977306"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "This mutation was found by Kobayashi et al. (1990) in a compound heterozygote with delta-F508 (602421.0001). Clinical and epithelial physiologic studies yielded normal results, indicating that the F508C mutation is benign."
+        ]
+      }
+    },
+    {
+      "accession": "SCV000284996",
+      "status": "added",
+      "changed_fields": [],
+      "old": null,
+      "new": {
+        "accession": "SCV000284996",
+        "version": "1",
+        "updated": "2016-10-29",
+        "submitter": "Invitae",
+        "classification": "Benign",
+        "review_status": "criteria provided, single submitter",
+        "last_evaluated": "2016-02-24",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "not provided"
+        ]
+      }
+    }
+  ],
+  "added_citation_ids": [],
+  "removed_citation_ids": [],
+  "recommendation": "no clear reason",
+  "review_notes": {
+    "rcv_accession": "RCV000007546",
+    "category": "unchanged_label_with_added_submission",
+    "recommendation": "no clear reason",
+    "evidence": "The aggregate stays benign while review status advances from no assertion criteria provided to criteria provided, single submitter. A new criteria-providing submission, SCV000284996, also classifies the variant as benign. The original OMIM submission and its historical PMID remain present. Thus the label is unchanged even though the submission set and review status changed.",
+    "limitations": "The new submission does not provide a variant-specific observed-data explanation or PubMed citation in this archive. The increased review status alone is not new experimental proof, and no independent full-literature or clinical assessment has been performed.",
+    "rationale": "The additional submission agrees with the older benign assessment and supplies no conflicting finding that clearly warrants reanalysis in this limited comparison."
+  }
+}

@@ -1,0 +1,2121 @@
+[
+  {
+    "claim_id": "RCV000007526-01",
+    "rcv_accession": "RCV000007526",
+    "section": "previous_assessment",
+    "claim": "Both snapshots concern CFTR c.1477C>T (p.Gln493Ter), variation 7107, and cystic fibrosis (MedGen:C0010674), permitting comparison of the same variant–condition pair.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "2c3e1309bd078283b5ae406f05b521b2eb937ee467e0d00b65b371ae8ad30db0"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "2c3e1309bd078283b5ae406f05b521b2eb937ee467e0d00b65b371ae8ad30db0"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variation_id",
+        "value_sha256": "2f44218b70acd632d2f1cb22967d094e63f8dc0debd3eb4308fdbaedfe016f65"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variation_id",
+        "value_sha256": "2f44218b70acd632d2f1cb22967d094e63f8dc0debd3eb4308fdbaedfe016f65"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_id",
+        "value_sha256": "c74293e736db63c6be1b5153db614dcc670804b1606efd6b8ce508a4a664fa6d"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_id",
+        "value_sha256": "c74293e736db63c6be1b5153db614dcc670804b1606efd6b8ce508a4a664fa6d"
+      }
+    ],
+    "verdict": "citation_gap",
+    "reason": "Variant and condition identifiers match, but the disease label is not in the cited identifier fields.",
+    "action": "Add /condition_name to the citations; no underlying identity error found.",
+    "claim_sha256": "d039a7864b3e8c382144cad3a39186e81aa2af13f4fad5f7687c6f8db47f3b28"
+  },
+  {
+    "claim_id": "RCV000007526-02",
+    "rcv_accession": "RCV000007526",
+    "section": "previous_assessment",
+    "claim": "The older RCV aggregate was Pathogenic, reviewed by expert panel, with last evaluation dated 2013-03-28. Its SCVs comprised OMIM's pathogenic assertion without criteria, CFTR2's expert-panel pathogenic assertion, and Invitae's submission without an assertion.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "fd2ffcbb5d99dd94309cbec1d28e8f23f2ce760256e7d3d5d7b7eca094179f85"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/last_evaluated",
+        "value_sha256": "b094fe48308583b2bff637079a6cb24969c9fe50e020e15eb6070367ed2b65ae"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Aggregate label, expert-panel status, evaluation date, and all three submitted assessments match the cited source fields.",
+    "action": "None.",
+    "claim_sha256": "885f94aa8688106a7d6e84a647058ba2cddc9828fc516cbf029f0dcbb6df7269"
+  },
+  {
+    "claim_id": "RCV000007526-03",
+    "rcv_accession": "RCV000007526",
+    "section": "previous_assessment",
+    "claim": "OMIM attributed a Q493X observation in a patient with cystic fibrosis to Kerem et al.; CFTR2 attributed its interpretation to clinical, functional, and penetrance analysis. These are submitter statements, not independently verified variant-level findings from the abstracts.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/descriptions/0",
+        "value_sha256": "fee4d173f9ddcfb34ae2ed621d2142fe55d58340a0be6684a9a4633f5ba02901"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/1/comments/0",
+        "value_sha256": "05b7d90b1fc1c3d04c09deae03208578e23c68bb430cddfc7e123357369b113c"
+      },
+      {
+        "source_id": "PMID:2236053",
+        "pointer": "/abstract",
+        "value_sha256": "67608a8d9b9ddb666aa9f34dacb8d05ed7d056aeb7748bee082578f3ac017c67"
+      },
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/abstract",
+        "value_sha256": "b76a75e6915dc230fab9a39b2168ab79c182b28ef3d7b2c1f8c694b136db2a90"
+      }
+    ],
+    "verdict": "supported_as_attributed",
+    "reason": "OMIM and CFTR2 narratives make these statements; the report correctly distinguishes attribution from abstract-level verification.",
+    "action": "Do not elevate the submitted narrative to independently verified biology.",
+    "claim_sha256": "da3a60433cf71df843c7031aaceb6ea517a79f3cd24e03430ef3a2e96ce081b0"
+  },
+  {
+    "claim_id": "RCV000007526-04",
+    "rcv_accession": "RCV000007526",
+    "section": "evidence_changes",
+    "claim": "The RCV classification, expert-panel status, evaluation date, and version 5 remain unchanged. The release dates advance from 2016-01-04 to 2017-01-04, while RCV update dates advance from 2015-12-11 to 2016-12-17; these are not new evaluation dates.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "fd2ffcbb5d99dd94309cbec1d28e8f23f2ce760256e7d3d5d7b7eca094179f85"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "fd2ffcbb5d99dd94309cbec1d28e8f23f2ce760256e7d3d5d7b7eca094179f85"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/last_evaluated",
+        "value_sha256": "b094fe48308583b2bff637079a6cb24969c9fe50e020e15eb6070367ed2b65ae"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/last_evaluated",
+        "value_sha256": "b094fe48308583b2bff637079a6cb24969c9fe50e020e15eb6070367ed2b65ae"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_version",
+        "value_sha256": "d10a4bc9e0c1fa4e8f3d7ce2512b8756e47ca5fa451f373c39a1431bb88db49f"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_version",
+        "value_sha256": "d10a4bc9e0c1fa4e8f3d7ce2512b8756e47ca5fa451f373c39a1431bb88db49f"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/release_date",
+        "value_sha256": "a43d02b116b326baea1ddbde0db19621987c788008303bbd39be891562e16c0c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/release_date",
+        "value_sha256": "6ec7d0a5abf5161e443fb9eb5ae0f352f606075423780e54c81788abac6c2bca"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "54e2155ea1e6b6aeb4772a2018f0689fd6900186cb5fa775d81748427173909f"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b11bcf73304620da82e983886ccbedf0ecb8dffbbed804192b5fcc8c2bce1968"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Labels, review statuses, version and evaluation dates are stable; the two update dates and release dates match.",
+    "action": "None.",
+    "claim_sha256": "c678149a938cfc352b6828afdff5b313df368a08fc08c5b2083eca18693b81bc"
+  },
+  {
+    "claim_id": "RCV000007526-05",
+    "rcv_accession": "RCV000007526",
+    "section": "evidence_changes",
+    "claim": "All three SCV accessions, versions, classifications, evaluation dates, supporting text, and citation lists persist. Only their update dates and trailing whitespace in Invitae's name visibly change. This supports administrative updating, with no visible new submission or revised interpretation.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "6f8f5acd50a28c80d8df18697498fe6dbde7268c857c66fbdd026e93e0426d37"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "The normalized SCVs differ only in update dates and trailing submitter whitespace. Administrative updating is an inference, not an independently documented cause.",
+    "action": "Keep the conclusion scoped to normalized fields, not every field of the original XML.",
+    "claim_sha256": "dc5a0ca6987a99b2f84be2863254c78917401fa6a8098042afc1eb534afb0a83"
+  },
+  {
+    "claim_id": "RCV000007526-06",
+    "rcv_accession": "RCV000007526",
+    "section": "evidence_changes",
+    "claim": "There are no newly listed citations: the union is PMID 2236053, 23974870, and 18456578. Their publication dates are respectively 1990-11-01, 2013-08-25, and 2008-05-01, all before the older release; the supplied sources reveal no research newly published between snapshots.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "afe8701cf9a798b7ec1e480814536ebbf1e8884ba95a6429adb73b7ef77a5d83"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_pmids",
+        "value_sha256": "afe8701cf9a798b7ec1e480814536ebbf1e8884ba95a6429adb73b7ef77a5d83"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "6f8f5acd50a28c80d8df18697498fe6dbde7268c857c66fbdd026e93e0426d37"
+      },
+      {
+        "source_id": "PMID:2236053",
+        "pointer": "/first_publication_date",
+        "value_sha256": "c9bd71bea32b3c4db394b964268278601bb36ba5355e33094223db5ab2df5905"
+      },
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/first_publication_date",
+        "value_sha256": "32bb6aecf04c27a6f2d840882305e23be2d774bca21e2dd93136de71c5ba03fc"
+      },
+      {
+        "source_id": "PMID:18456578",
+        "pointer": "/first_publication_date",
+        "value_sha256": "500b7fad6569966ca98acd9eb232940c675ecac221d762037ac13689fb386a2b"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/release_date",
+        "value_sha256": "a43d02b116b326baea1ddbde0db19621987c788008303bbd39be891562e16c0c"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Citation unions match and all supplied publication dates precede the older release; the conclusion is scoped to supplied sources.",
+    "action": "Do not infer absence of other literature.",
+    "claim_sha256": "604f1d6734a70773287d73862280533cb52a5e00ba7dd92d6add598322e15a3e"
+  },
+  {
+    "claim_id": "RCV000007526-07",
+    "rcv_accession": "RCV000007526",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "Neither snapshot contains a contrary clinical assertion. Invitae's 'not provided' is absence of an assertion, not disagreement; OMIM's lack of assertion criteria limits transparency of that submission.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "6f8f5acd50a28c80d8df18697498fe6dbde7268c857c66fbdd026e93e0426d37"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "SCV classifications are concordant or not provided; treating no assertion as distinct from disagreement follows the source values.",
+    "action": "None.",
+    "claim_sha256": "4d4950b419333daf9ded14c332980dd8efd360c74d8ef581ea00ef582548c0e9"
+  },
+  {
+    "claim_id": "RCV000007526-08",
+    "rcv_accession": "RCV000007526",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "The retrieved abstracts do not name Q493X or supply variant-specific functional or segregation results. They therefore cannot independently verify the detailed pathogenic rationale or provide a new reason to reconsider it.",
+    "citations": [
+      {
+        "source_id": "PMID:2236053",
+        "pointer": "/abstract",
+        "value_sha256": "67608a8d9b9ddb666aa9f34dacb8d05ed7d056aeb7748bee082578f3ac017c67"
+      },
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/abstract",
+        "value_sha256": "b76a75e6915dc230fab9a39b2168ab79c182b28ef3d7b2c1f8c694b136db2a90"
+      },
+      {
+        "source_id": "PMID:18456578",
+        "pointer": "/abstract",
+        "value_sha256": "30551fbc13c6ded3265df6bf60b6d7559d5e92e14fa82556227aee0be530ad3e"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The three retrieved abstracts do not identify Q493X or provide variant-specific measurements.",
+    "action": "Full-text and supplementary evidence are a separate follow-up, not evidence the agent had read.",
+    "claim_sha256": "07bfafd466ee7341a6d02a1870f234cfcfe762df77c8f995381443fb6812b706"
+  },
+  {
+    "claim_id": "RCV000007526-09",
+    "rcv_accession": "RCV000007526",
+    "section": "uncertainties",
+    "claim": "Only current metadata and abstracts were retrieved, not full text or historical paper snapshots. Variant-specific experimental details and the reason for the administrative date changes remain unavailable in the supplied material.",
+    "citations": [
+      {
+        "source_id": "PMID:2236053",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:18456578",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "6f8f5acd50a28c80d8df18697498fe6dbde7268c857c66fbdd026e93e0426d37"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "Tool metadata confirms abstract-only access and the supplied normalized fields do not explain update dates.",
+    "action": "Unavailability here is not proof that information is absent from full literature or raw XML.",
+    "claim_sha256": "72a1f7d0f566e5679b91ad59b2f8b1e9cdaae40f505e179bac8a9c8a17f99af7"
+  },
+  {
+    "claim_id": "RCV000007526-10",
+    "rcv_accession": "RCV000007526",
+    "section": "uncertainties",
+    "claim": "CFTR2's recorded evaluation date, 2013-03-28, precedes its cited paper's publication on 2013-08-25. The sources do not explain this chronology; publication, evaluation, and later record updates should not be treated as interchangeable.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/1/last_evaluated",
+        "value_sha256": "b094fe48308583b2bff637079a6cb24969c9fe50e020e15eb6070367ed2b65ae"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/updated",
+        "value_sha256": "6ef615078107355dd628f28d8b2e3dfdb62ea28102db150a9cec17756bec591a"
+      },
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/first_publication_date",
+        "value_sha256": "32bb6aecf04c27a6f2d840882305e23be2d774bca21e2dd93136de71c5ba03fc"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The recorded 2013-03-28 evaluation precedes the supplied 2013-08-25 publication date.",
+    "action": "Do not label this chronology an error without submitter evidence.",
+    "claim_sha256": "421e931bb0bf9eace9ec8aac0ac0d9142d14836016a80c3574473b5ff72053c8"
+  },
+  {
+    "claim_id": "RCV000007526-11",
+    "rcv_accession": "RCV000007526",
+    "section": "rationale",
+    "claim": "The inspected snapshots reveal no clear reason for expert review of the older interpretation: the same expert-panel aggregate and SCV assertions persist, without new citations, new submissions, or a conflicting assertion. This conclusion concerns the observed historical update and does not constitute an independent clinical classification or diagnosis.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "fd2ffcbb5d99dd94309cbec1d28e8f23f2ce760256e7d3d5d7b7eca094179f85"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "fd2ffcbb5d99dd94309cbec1d28e8f23f2ce760256e7d3d5d7b7eca094179f85"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "3272e23d934da4b11253892ca697ca3e0db66962b528a74a033b970c7a8f6db7"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "6f8f5acd50a28c80d8df18697498fe6dbde7268c857c66fbdd026e93e0426d37"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "Stable classification, submitter set, and citations support a limited no-clear-reason review decision.",
+    "action": "This is a judgment about these snapshots, not clinical correctness.",
+    "claim_sha256": "e3843449a730ea3ee60b61e3a0fe7d85b2f19360a2ddadb261d5e65e7d8e67c6"
+  },
+  {
+    "claim_id": "RCV000007526-12",
+    "rcv_accession": "RCV000007526",
+    "section": "paper_assessment",
+    "claim": "Variant relevance is established by OMIM's explicit attribution of Q493X to this paper. The abstract describes mutation discovery in CF families, including nonsense variants, but does not identify Q493X or establish its individual evidence strength.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/descriptions/0",
+        "value_sha256": "fee4d173f9ddcfb34ae2ed621d2142fe55d58340a0be6684a9a4633f5ba02901"
+      },
+      {
+        "source_id": "PMID:2236053",
+        "pointer": "/abstract",
+        "value_sha256": "67608a8d9b9ddb666aa9f34dacb8d05ed7d056aeb7748bee082578f3ac017c67"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "OMIM explicitly attributes Q493X to this PMID; the abstract alone does not verify that attribution.",
+    "action": "Prefer 'OMIM attributes the observation' to 'variant relevance is established'.",
+    "claim_sha256": "8b6fc8e5d338b613ccba2ea56822d7c0bea5dc673b6a02260cb7006d31661ca9"
+  },
+  {
+    "claim_id": "RCV000007526-13",
+    "rcv_accession": "RCV000007526",
+    "section": "paper_assessment",
+    "claim": "The abstract describes clinical, functional, and penetrance assessment of CFTR variants in large cohorts, consistent with CFTR2's stated approach. It does not identify this variant or its results, so variant-specific support cannot be confirmed from the abstract.",
+    "citations": [
+      {
+        "source_id": "PMID:23974870",
+        "pointer": "/abstract",
+        "value_sha256": "b76a75e6915dc230fab9a39b2168ab79c182b28ef3d7b2c1f8c694b136db2a90"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/comments/0",
+        "value_sha256": "05b7d90b1fc1c3d04c09deae03208578e23c68bb430cddfc7e123357369b113c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/pmids",
+        "value_sha256": "1a8822aece116b46965e70d215dc56654bc1ea7da298f6976b6ecbb7cef5c661"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract describes cohort-level clinical/functional/penetrance work and does not name this variant.",
+    "action": "Full-text tables or supplements may contain variant-level evidence.",
+    "claim_sha256": "0877f0132690547c5900f2c004287dd0475f36371d85c9c695f547b4a6dcd9cc"
+  },
+  {
+    "claim_id": "RCV000007526-14",
+    "rcv_accession": "RCV000007526",
+    "section": "paper_assessment",
+    "claim": "This consensus paper addresses clinical interpretation of CF mutation testing and integration with clinical and functional findings. Its abstract provides general context, not direct evidence for Q493X pathogenicity; Invitae cites it without making a classification assertion.",
+    "citations": [
+      {
+        "source_id": "PMID:18456578",
+        "pointer": "/abstract",
+        "value_sha256": "30551fbc13c6ded3265df6bf60b6d7559d5e92e14fa82556227aee0be530ad3e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/2",
+        "value_sha256": "c178c887ff3b4340b0de3f9048d07d479eafe09cbf9f57c922e54d34b4f4282c"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract is a clinical interpretation consensus and the cited Invitae SCV has no classification assertion.",
+    "action": "None.",
+    "claim_sha256": "8a7067bcc7612b184e3d3b8f0010dc56e43f3ed3d62fba62e29d47c9d137bfc1"
+  },
+  {
+    "claim_id": "RCV000007546-01",
+    "rcv_accession": "RCV000007546",
+    "section": "previous_assessment",
+    "claim": "Both snapshots concern the same CFTR c.1523T>G (p.Phe508Cys) variant, variation ID 7126, and cystic fibrosis (MedGen:C0010674).",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "92a228815961526ce801de405dc69cf8eb490108878a0aa5440128a35604d3cf"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "92a228815961526ce801de405dc69cf8eb490108878a0aa5440128a35604d3cf"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variation_id",
+        "value_sha256": "f97204dbf8cf6190dacdbd2cd7c697e7beaad0ed0a215b56354f41710b766a62"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variation_id",
+        "value_sha256": "f97204dbf8cf6190dacdbd2cd7c697e7beaad0ed0a215b56354f41710b766a62"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_id",
+        "value_sha256": "c74293e736db63c6be1b5153db614dcc670804b1606efd6b8ce508a4a664fa6d"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_id",
+        "value_sha256": "c74293e736db63c6be1b5153db614dcc670804b1606efd6b8ce508a4a664fa6d"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_name",
+        "value_sha256": "4cab3728fabeb9cd5754aab4d1b96593fed102d5fe6637bede69e7dbb9b97d7c"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Variant name, variation ID, disease label and condition ID agree across the cited fields.",
+    "action": "None.",
+    "claim_sha256": "e4bf3320eb41f7c22241ec7a6dc456ce570fa20a90327a2e168dd0c2cbe509bb"
+  },
+  {
+    "claim_id": "RCV000007546-02",
+    "rcv_accession": "RCV000007546",
+    "section": "previous_assessment",
+    "claim": "The older RCV aggregate was Benign with no assertion criteria provided. Its sole submission, OMIM SCV000027747, was evaluated on 1990-10-01 and attributed its benign interpretation to normal clinical and epithelial physiological findings in a compound heterozygote carrying F508C and delta-F508.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "f48f079dd303ccb41a60aa5b69eac0da137cad70ca8765c65f4ba6be1ca5c64d"
+      }
+    ],
+    "verdict": "supported_as_attributed",
+    "reason": "The older label and date match, and the normal-physiology observation is explicitly attributed to OMIM.",
+    "action": "Underlying study appraisal is separate.",
+    "claim_sha256": "dedc5b831ce1ce83ac1573577d5500d1f47ec5c9a529d0640716cc0855432213"
+  },
+  {
+    "claim_id": "RCV000007546-03",
+    "rcv_accession": "RCV000007546",
+    "section": "evidence_changes",
+    "claim": "The RCV classification remains Benign. The later snapshot adds Invitae SCV000284996, also Benign, evaluated on 2016-02-24. This is a new concordant submission, not a revised OMIM interpretation; OMIM retains its classification, evaluation date, and description.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "6b4804ec52cc1346618d291930344f1bf1f03194c4871374fe5a6460ba77f624"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "9e58b2f5ed513b6e8c5e96f4710fd03627d67d1ed08eea24883c066f9246b2b7"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "A second benign SCV appears while the original classification, description and evaluation date persist.",
+    "action": "None.",
+    "claim_sha256": "0891a16315d2d637e904ba2cd76e020eaa5be65299b14aeee5796bf448a37d4f"
+  },
+  {
+    "claim_id": "RCV000007546-04",
+    "rcv_accession": "RCV000007546",
+    "section": "evidence_changes",
+    "claim": "The aggregate review status changes from no assertion criteria provided to criteria provided, single submitter. This should be distinguished from the two listed SCVs: OMIM still provides no assertion criteria, while Invitae carries the criteria-provided status.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The later aggregate status and both individual SCV statuses support the distinction between two submissions and one criteria-providing submitter.",
+    "action": "None.",
+    "claim_sha256": "04c80abc417b126c1efe80c636d30bbe0300053cddd3b8ed939d37ca98e5874f"
+  },
+  {
+    "claim_id": "RCV000007546-05",
+    "rcv_accession": "RCV000007546",
+    "section": "evidence_changes",
+    "claim": "The RCV update dates move from 2015-12-05 to 2016-12-17; the later Invitae submission was updated on 2016-10-29, separately from its February evaluation. OMIM's update date changes without a substantive interpretation change. These dates do not establish new research.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b95a809a4217a48be98c071a27b532d4b211f5c96045a48a47368df2e1e85f4e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b11bcf73304620da82e983886ccbedf0ecb8dffbbed804192b5fcc8c2bce1968"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "f48f079dd303ccb41a60aa5b69eac0da137cad70ca8765c65f4ba6be1ca5c64d"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "ce52e59fb343290365dc28ccecf03bff1ca4d104802f35a770388be72c0c7b0c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1",
+        "value_sha256": "8305ffda62648ed44457baf1702d4b1fb970afb8fef5b10da10c44eec5550389"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Update and evaluation dates match; the claim avoids equating them with research publication dates.",
+    "action": "None.",
+    "claim_sha256": "051b9145d02696bd3cae78857e0012649be045dd5b9ea1583aa584c209c6ef77"
+  },
+  {
+    "claim_id": "RCV000007546-06",
+    "rcv_accession": "RCV000007546",
+    "section": "evidence_changes",
+    "claim": "There are no newly listed citations: both records cite only PMID 1977306, published on 1990-10-01, and Invitae lists none. The supplied sources therefore identify no genuinely new research supporting this update.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/first_publication_date",
+        "value_sha256": "4b4806c5094d16796786d7000311df8a28c861f4e053d12948e22b21d3441d71"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The source citation union remains PMID 1977306; the new Invitae SCV cites no paper.",
+    "action": "Scope the absence of new research to the supplied records.",
+    "claim_sha256": "cac007838bba99f848be1c6c59ea6c941c71b6248c0053e0a849e50c208ca860"
+  },
+  {
+    "claim_id": "RCV000007546-07",
+    "rcv_accession": "RCV000007546",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "No discordant SCV classification appears in either snapshot. The cited abstract directly supports benignity through normal clinical and epithelial physiological findings, but its F508C evidence comprises only two delta-F508/F508C individuals, limiting breadth of inference.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "6b4804ec52cc1346618d291930344f1bf1f03194c4871374fe5a6460ba77f624"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "9e58b2f5ed513b6e8c5e96f4710fd03627d67d1ed08eea24883c066f9246b2b7"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/abstract",
+        "value_sha256": "97cd28431ee9096b6d0883a1ae40c55a2e7621828547b309c1a15f929ba4c776"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract explicitly reports two delta-F508/F508C individuals with normal findings and the records show no discordant classification.",
+    "action": "The observation supports a limited study conclusion, not universal benignity.",
+    "claim_sha256": "e5296dec23e60e22f6e18b9177d8ac42741f2a3ed86ad5082d357a3dff4cb9f9"
+  },
+  {
+    "claim_id": "RCV000007546-08",
+    "rcv_accession": "RCV000007546",
+    "section": "uncertainties",
+    "claim": "Invitae's description is 'not provided', with no comments or citations. Its variant-specific reasoning cannot be assessed, so the criteria-provided status alone does not demonstrate additional substantive evidence.",
+    "citations": [
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1",
+        "value_sha256": "8305ffda62648ed44457baf1702d4b1fb970afb8fef5b10da10c44eec5550389"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The new SCV has no comments or PMIDs and its description is not provided.",
+    "action": "None.",
+    "claim_sha256": "f61e297530fdf22439b1cc706996b1d296c952ea06436c19faacef2c4f9c3871"
+  },
+  {
+    "claim_id": "RCV000007546-09",
+    "rcv_accession": "RCV000007546",
+    "section": "uncertainties",
+    "claim": "Paper assessment is limited to the retrieved abstract and metadata; full text was not read. The retrieval explicitly describes the bibliography as current rather than a historical evidence snapshot, limiting reconstruction of what each submitter reviewed.",
+    "citations": [
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/access_level",
+        "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/full_text_read",
+        "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Retrieval metadata states abstract access, no full text, and current bibliography provenance.",
+    "action": "None.",
+    "claim_sha256": "51afd926dd77c4a6c62e5e9102b39aa17d31a42c03cbdaf4d5d9dafb47aa4917"
+  },
+  {
+    "claim_id": "RCV000007546-10",
+    "rcv_accession": "RCV000007546",
+    "section": "rationale",
+    "claim": "The inspected sources reveal no clear reason for expert review of the older benign interpretation: the classification is unchanged, the added SCV agrees, and the sole cited abstract supplies direct variant-specific support for benignity. This recommendation concerns the historical interpretation, not a new clinical diagnosis.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1/classification",
+        "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/abstract",
+        "value_sha256": "97cd28431ee9096b6d0883a1ae40c55a2e7621828547b309c1a15f929ba4c776"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "An unchanged benign label, agreeing new submission and direct abstract evidence support this limited review decision.",
+    "action": "Do not treat a review recommendation as independent variant classification.",
+    "claim_sha256": "2c2fd1259961b96fb9ee370db911f0a62e83055d07c7ef3b19bcdea9eb93b71b"
+  },
+  {
+    "claim_id": "RCV000007546-11",
+    "rcv_accession": "RCV000007546",
+    "section": "rationale",
+    "claim": "The missing Invitae rationale prevents assessing its independent evidentiary basis, but does not expose a contradiction or undermine the older rationale in these sources. The update is best explained by a concordant submission and aggregate metadata changes.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "6b4804ec52cc1346618d291930344f1bf1f03194c4871374fe5a6460ba77f624"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "9e58b2f5ed513b6e8c5e96f4710fd03627d67d1ed08eea24883c066f9246b2b7"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "Missing rationale prevents independent assessment but does not itself create a contradiction in the supplied evidence.",
+    "action": "None.",
+    "claim_sha256": "35193409f8fc580cd43c72585eaab51595d12d3a4a0bdc2f30f78b3d84c72819"
+  },
+  {
+    "claim_id": "RCV000007546-12",
+    "rcv_accession": "RCV000007546",
+    "section": "paper_assessment",
+    "claim": "The abstract of 'Benign missense variations in the cystic fibrosis gene' reports two delta-F508/F508C compound heterozygotes with normal clinical and epithelial physiological findings, supporting the older benign interpretation for cystic fibrosis. This is direct F508C evidence, although limited to a small sample and abstract-level appraisal; it is shared historical evidence, not research newly added in the later snapshot.",
+    "citations": [
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/title",
+        "value_sha256": "9bfe82ac6efb62956b2c787559ec9a5e7a5938d618b19b8bb017de5627936237"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/abstract",
+        "value_sha256": "97cd28431ee9096b6d0883a1ae40c55a2e7621828547b309c1a15f929ba4c776"
+      },
+      {
+        "source_id": "PMID:1977306",
+        "pointer": "/access_level",
+        "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_pmids",
+        "value_sha256": "fa7a3690aa74ee870577022cca0ff5b24b659f7a77620d85ff8ecc70b432540e"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The cited abstract identifies F508C, two relevant compound heterozygotes and their normal physiological results.",
+    "action": "Maintain the small-sample and abstract-only limitations.",
+    "claim_sha256": "29c1b7ade1c0a65039da97e3c33312ac54927b121915b4461e42db701b5a462c"
+  },
+  {
+    "claim_id": "RCV000031323-01",
+    "rcv_accession": "RCV000031323",
+    "section": "previous_assessment",
+    "claim": "Both snapshots concern BRCA2 c.1472C>G (p.Thr491Ser), variation 37742, and the same condition, Breast-ovarian cancer, familial 2 (MedGen:C2675520).",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "e11afb620f2aa5cd726c324f45826e8b7ea9f7c1ea481f211eec55a87ae844df"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "e11afb620f2aa5cd726c324f45826e8b7ea9f7c1ea481f211eec55a87ae844df"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variation_id",
+        "value_sha256": "c211c07bc0f8c633f236e6ba790367ec39a84d44c7d4b20daa4ee999c6937ae9"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variation_id",
+        "value_sha256": "c211c07bc0f8c633f236e6ba790367ec39a84d44c7d4b20daa4ee999c6937ae9"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_id",
+        "value_sha256": "85e1006d5c0f4900cc250cd404d795b5b54e0835fd78e24c794672c8f7ea9355"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_id",
+        "value_sha256": "85e1006d5c0f4900cc250cd404d795b5b54e0835fd78e24c794672c8f7ea9355"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_name",
+        "value_sha256": "125b50a422094b08a6b6fa142550fa20fc4e9d2b7bd2e78484d12e5dc358ef80"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Variant, variation ID, disease name and condition ID match across snapshots.",
+    "action": "None.",
+    "claim_sha256": "146f8534656d1fef11673f7a324fd75e474daf0a2caf73ef416cf4eba5084f9f"
+  },
+  {
+    "claim_id": "RCV000031323-02",
+    "rcv_accession": "RCV000031323",
+    "section": "previous_assessment",
+    "claim": "The older RCV aggregate was uncertain significance, matching its sole listed submission, SCRP SCV000053928 version 3. That submission was last evaluated on 2009-10-21 and provided no assertion criteria, citations, comments, or descriptions explaining the assessment.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "6f3f63d0d2ffd6bdbe0d9d7737222ac1d24f0938b16d8b99a453f0909efb3407"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The only older SCV has the stated label, version, evaluation date and empty supporting fields.",
+    "action": "None.",
+    "claim_sha256": "ec4c38a551243449ba6a75bc810544c68f5b8f32538664397a03ed402cc747dd"
+  },
+  {
+    "claim_id": "RCV000031323-03",
+    "rcv_accession": "RCV000031323",
+    "section": "evidence_changes",
+    "claim": "The later RCV aggregate is likely benign, matching SCRP SCV000053928 version 4. This is a revised assessment within the same submission accession; the supplied snapshots do not show an additional submitter.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "72e2c9b55dcaffe3d9fc9dfbe38101d93d77eb82ba40199b8acb61d39813b9ae"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "10bfc38ee96233026f75d38ea5d1fdbd18d059e4e411278a159fd2997255dbe8"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The same SCV accession advances to version 4 and likely benign; there is no added submitter.",
+    "action": "None.",
+    "claim_sha256": "a487961db7ece00a215b4ae41efe8d31cbf14bee2f4363386cfc2ff8a221ac93"
+  },
+  {
+    "claim_id": "RCV000031323-04",
+    "rcv_accession": "RCV000031323",
+    "section": "evidence_changes",
+    "claim": "The submission evaluation date changed from 2009-10-21 to 2010-03-11, while its update date changed from 2015-06-27 to 2016-10-05. RCV update dates are 2015-12-05 and 2016-12-06, and archive release dates are 2016-01-04 and 2017-01-04. These distinct dates do not establish when any underlying research became available.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/last_evaluated",
+        "value_sha256": "3fec22facedaa08ad9f347e5cd362b13a86416b49c7117895612e81cc8f96ad2"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/last_evaluated",
+        "value_sha256": "8807bce2cde8cb5433775ddaad5fe69f2296e03d26db8e45128e37470e536807"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/updated",
+        "value_sha256": "944115e6a61d571b5e9c983f7743386dbf50028d20435d8209d0de849104e661"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/updated",
+        "value_sha256": "6ef615078107355dd628f28d8b2e3dfdb62ea28102db150a9cec17756bec591a"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b95a809a4217a48be98c071a27b532d4b211f5c96045a48a47368df2e1e85f4e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "26bef81823c55503ce1e5cb974edf78e33f2d3243f6d6c3e5a192338b34d2f31"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/release_date",
+        "value_sha256": "a43d02b116b326baea1ddbde0db19621987c788008303bbd39be891562e16c0c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/release_date",
+        "value_sha256": "6ec7d0a5abf5161e443fb9eb5ae0f352f606075423780e54c81788abac6c2bca"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Every stated evaluation, update and release date matches its cited field.",
+    "action": "Do not infer first availability of underlying research from these dates.",
+    "claim_sha256": "65b63d52c98ba4206e3173fc09e414ace4d1c3ad6ac640fc94bae206657799be"
+  },
+  {
+    "claim_id": "RCV000031323-05",
+    "rcv_accession": "RCV000031323",
+    "section": "evidence_changes",
+    "claim": "Neither snapshot lists variant-level or submission-level PubMed citations. Their citation union is empty, so there were no papers to retrieve or assess and no newly listed citations or identifiable new research in the supplied evidence.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Both variant-level and SCV-level citation arrays are empty.",
+    "action": "Absence from the supplied records does not prove no relevant paper exists.",
+    "claim_sha256": "714d334b54f9923602e622a62d0d36834913db9c351204308ccd60c98cb5a273"
+  },
+  {
+    "claim_id": "RCV000031323-06",
+    "rcv_accession": "RCV000031323",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "The later likely benign assessment is an attributed submitter conclusion without an accompanying rationale. Both snapshots retain 'no assertion criteria provided' and empty comments and descriptions, preventing assessment of the evidence supporting the change.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/comments",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/descriptions",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/descriptions",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/classification",
+        "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Both submissions lack criteria, comments and descriptions, so the submitted conclusion has no supplied rationale.",
+    "action": "None.",
+    "claim_sha256": "aabdfc546b499ffd5aee3922d87b0b1be0faa0df27874b1838d5ecd04bd2a81b"
+  },
+  {
+    "claim_id": "RCV000031323-07",
+    "rcv_accession": "RCV000031323",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "There is no contemporaneous disagreement among multiple submitters in these snapshots: each lists only SCRP. The difference is historical, and the later label alone cannot independently resolve the earlier uncertainty.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "72e2c9b55dcaffe3d9fc9dfbe38101d93d77eb82ba40199b8acb61d39813b9ae"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "10bfc38ee96233026f75d38ea5d1fdbd18d059e4e411278a159fd2997255dbe8"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Each snapshot has exactly one SCRP submission; the disagreement is across time, not among contemporaneous SCVs.",
+    "action": "None.",
+    "claim_sha256": "a64fea3a09439ee4f80ac7cf9f4ef025c80a7a9d2b65ed2fd73d2a0f90812b2e"
+  },
+  {
+    "claim_id": "RCV000031323-08",
+    "rcv_accession": "RCV000031323",
+    "section": "uncertainties",
+    "claim": "The records do not reveal whether the revised interpretation reflects new observations, reinterpretation of existing evidence, or correction of a prior entry. No specific biological evidence or decision criteria are supplied.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "6f3f63d0d2ffd6bdbe0d9d7737222ac1d24f0938b16d8b99a453f0909efb3407"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "964e251be75fcc410d61a3f8de2936d593a95e65a30cd44f05b995655a3ee0b7"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "No cause for the revision is described in the supplied normalized SCV fields.",
+    "action": "Keep the absence claim limited to the supplied representation.",
+    "claim_sha256": "548e26b72c0840e66046cd86bb706fd4c56149f0139e318f71678ac097de6a20"
+  },
+  {
+    "claim_id": "RCV000031323-09",
+    "rcv_accession": "RCV000031323",
+    "section": "uncertainties",
+    "claim": "Both snapshots retain RCV version 3 despite different RCV update dates and a changed SCV version. Administrative metadata alone therefore cannot explain the substantive classification change.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/rcv_version",
+        "value_sha256": "a4aab3f1f08004e907d2357fafe74cab56359bcb32e23f52e7eb1d3a9c0a2ad3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_version",
+        "value_sha256": "a4aab3f1f08004e907d2357fafe74cab56359bcb32e23f52e7eb1d3a9c0a2ad3"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b95a809a4217a48be98c071a27b532d4b211f5c96045a48a47368df2e1e85f4e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "26bef81823c55503ce1e5cb974edf78e33f2d3243f6d6c3e5a192338b34d2f31"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/version",
+        "value_sha256": "a4aab3f1f08004e907d2357fafe74cab56359bcb32e23f52e7eb1d3a9c0a2ad3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/version",
+        "value_sha256": "2bf175f9655e7bb7357b9f0a7c6051465a5ae701104ffe741b98e852c0e4d460"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Both RCV versions are 3 although SCV versions and update dates differ.",
+    "action": "This observed metadata combination needs no invented explanation.",
+    "claim_sha256": "f66965513b707c8a5a21c5edd7f949971491f27e9f9091682a16af1feb7d6687"
+  },
+  {
+    "claim_id": "RCV000031323-10",
+    "rcv_accession": "RCV000031323",
+    "section": "rationale",
+    "claim": "The known update is documented, but its rationale is missing. The supplied evidence is insufficient to judge the evidentiary basis for expert review of the older interpretation or to endorse the later classification independently. A substantive reanalysis would require the submitter's underlying rationale and supporting evidence.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "6f3f63d0d2ffd6bdbe0d9d7737222ac1d24f0938b16d8b99a453f0909efb3407"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "964e251be75fcc410d61a3f8de2936d593a95e65a30cd44f05b995655a3ee0b7"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "Missing rationale supports an insufficient-evidence review recommendation without endorsing the later label.",
+    "action": "Not a clinical truth label.",
+    "claim_sha256": "f441d5b99f93c396e472646ddce966256286c1bad37d02909b354bcb9145db35"
+  },
+  {
+    "claim_id": "RCV000031391-01",
+    "rcv_accession": "RCV000031391",
+    "section": "previous_assessment",
+    "claim": "Both snapshots concern BRCA2 c.2946A>G (p.Ile982Met), variation 37810, and Breast-ovarian cancer, familial 2 (MedGen:C2675520).",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "9d08c6ec3f6c1b7a3439efb9aac2ebcb03d0fd29309d0abf07c06b9b9f587cce"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "9d08c6ec3f6c1b7a3439efb9aac2ebcb03d0fd29309d0abf07c06b9b9f587cce"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variation_id",
+        "value_sha256": "41125a77e075fe2399ced7b0465861a7528b1a67859892127a06ab135edfadee"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variation_id",
+        "value_sha256": "41125a77e075fe2399ced7b0465861a7528b1a67859892127a06ab135edfadee"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_id",
+        "value_sha256": "85e1006d5c0f4900cc250cd404d795b5b54e0835fd78e24c794672c8f7ea9355"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_id",
+        "value_sha256": "85e1006d5c0f4900cc250cd404d795b5b54e0835fd78e24c794672c8f7ea9355"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_name",
+        "value_sha256": "125b50a422094b08a6b6fa142550fa20fc4e9d2b7bd2e78484d12e5dc358ef80"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Both variant identities and the named condition agree.",
+    "action": "None.",
+    "claim_sha256": "a7f804878045267387d5574fd8d3c69c81a60e9931dff245cf764178777e3089"
+  },
+  {
+    "claim_id": "RCV000031391-02",
+    "rcv_accession": "RCV000031391",
+    "section": "previous_assessment",
+    "claim": "The older RCV aggregate was uncertain significance, with no assertion criteria provided. SCRP and BIC both submitted uncertain-significance assessments; neither supplied citations or explanatory comments.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "8b8d7681475321f8bfafbb9e2c188e6b3655ef6833586be7edfd3bdb889902f3"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "61da7e1963064ed6ac320a76abb19fb84549c8fec881daa0ee7da8fcc4187b4e"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Both older SCVs are uncertain and lack PMIDs or explanatory comments; the aggregate has no criteria.",
+    "action": "None.",
+    "claim_sha256": "6b891a6bdfac38c73a584d3d7d997fc89ad3ca1026749d8c9d3d4c760dde04d4"
+  },
+  {
+    "claim_id": "RCV000031391-03",
+    "rcv_accession": "RCV000031391",
+    "section": "evidence_changes",
+    "claim": "The RCV aggregate changed from uncertain significance to conflicting interpretations, with criteria provided and conflicting interpretations. This represents disagreement among SCVs, not an aggregate pathogenic or likely benign conclusion.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "7729163929ba4e61ea04ae9f5d4a1f1b3946792c371fced631570cc87e827c4b"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "83ee5860938f7cd1eb1aef28e43232a2131c6ed3462812fd086456e9b6e545f6"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The aggregate conflict and later SCV labels are accurately distinguished.",
+    "action": "Do not describe likely-benign versus uncertain disagreement as a pathogenic assertion.",
+    "claim_sha256": "a885ba504abaa2a4af85eca48f399ed85c963280e49f58cbf320b3455e8cee53"
+  },
+  {
+    "claim_id": "RCV000031391-04",
+    "rcv_accession": "RCV000031391",
+    "section": "evidence_changes",
+    "claim": "SCRP SCV000053996 changed from uncertain significance, version 4, to likely benign, version 5. Its evaluation date changed from 2010-05-13 to 2014-02-19; the later submission update is dated 2016-10-05. This is a revised submitted interpretation whose evaluation predates its later archival appearance.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "2e5e04914acf4373bd0526bada1aa31d32b0a0d90953e2ef5908970b4ecca11f"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "5930e925febfe6bdead4522ebb7b4221700d0ce1630dc08798d207a41b4d7254"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "SCRP version, label and dates match the cited complete SCV records.",
+    "action": "None.",
+    "claim_sha256": "3fb0140475b13a8f6c79318689bdf16212b765bf3c06c550250369c564c59d40"
+  },
+  {
+    "claim_id": "RCV000031391-05",
+    "rcv_accession": "RCV000031391",
+    "section": "evidence_changes",
+    "claim": "BIC SCV000146145 remained uncertain significance at version 1 with evaluation date 2002-06-20. Only its recorded update date changed from 2015-06-27 to 2016-10-05; the supplied fields show an administrative update without a revised interpretation.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/1",
+        "value_sha256": "636271866291c9313058bf68a097c51b5b9d972483f15fcab52eb0a5a7245c9a"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1",
+        "value_sha256": "ac9395e2588ec1d9a7b918632d3542206e773a2cb5af197d6dae71866794ea8c"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "The normalized BIC SCV keeps its interpretation and evaluation date while its update date changes.",
+    "action": "Administrative-only is an inference about the normalized fields.",
+    "claim_sha256": "9d9b77814af99a71d2d827c2ace5377ec313e95ca9e09269856a93e58716f6d0"
+  },
+  {
+    "claim_id": "RCV000031391-06",
+    "rcv_accession": "RCV000031391",
+    "section": "evidence_changes",
+    "claim": "Quest SCV000296677 is newly present in the later snapshot: uncertain significance, criteria provided, evaluated 2016-04-02, updated 2016-10-05. Its three PMIDs are newly listed citations; the older record had no citations.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "61da7e1963064ed6ac320a76abb19fb84549c8fec881daa0ee7da8fcc4187b4e"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/2",
+        "value_sha256": "5c17ea2415856c0f023730950bf725b2a59f5ac66da8ccc61c7f6542d7dc049a"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Quest is absent in the older set and present with the stated label, criteria, dates and three PMIDs later.",
+    "action": "Newly listed does not mean newly published.",
+    "claim_sha256": "8524981494a4df9c949ae3e1fbd9905bbfbfa0a2a259c945d9115dc8302a606e"
+  },
+  {
+    "claim_id": "RCV000031391-07",
+    "rcv_accession": "RCV000031391",
+    "section": "evidence_changes",
+    "claim": "The cited papers were first published in 2008 and August/October 2015, all before the older release of 2016-01-04. Their addition therefore does not establish research published between these snapshots. RCV update dates (2015-12-05 and 2016-12-06) and release dates (2016-01-04 and 2017-01-04) are distinct from submission evaluation dates.",
+    "citations": [
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/first_publication_date",
+        "value_sha256": "88998cfd606fca0707f20deb692bfd090315f41d5f972449926d8b9c4e7f1a6f"
+      },
+      {
+        "source_id": "PMID:26295337",
+        "pointer": "/first_publication_date",
+        "value_sha256": "536f8579355566adaca35f580b1bc2f8b0be1216c3c17bb9175cd6fd88cc2bd9"
+      },
+      {
+        "source_id": "PMID:26467025",
+        "pointer": "/first_publication_date",
+        "value_sha256": "dc428a040552b270393ed52da5225976c003d883ae577f53f1aa438b501bf819"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b95a809a4217a48be98c071a27b532d4b211f5c96045a48a47368df2e1e85f4e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "26bef81823c55503ce1e5cb974edf78e33f2d3243f6d6c3e5a192338b34d2f31"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/release_date",
+        "value_sha256": "a43d02b116b326baea1ddbde0db19621987c788008303bbd39be891562e16c0c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/release_date",
+        "value_sha256": "6ec7d0a5abf5161e443fb9eb5ae0f352f606075423780e54c81788abac6c2bca"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "83ee5860938f7cd1eb1aef28e43232a2131c6ed3462812fd086456e9b6e545f6"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "All three publication dates precede the older release; update and evaluation dates are separately identified.",
+    "action": "None.",
+    "claim_sha256": "1253ed4f908a0637453986c5498c19658fab20ccc2ead4f744d32cf1d3fec029"
+  },
+  {
+    "claim_id": "RCV000031391-08",
+    "rcv_accession": "RCV000031391",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "SCRP's likely benign assertion conflicts with BIC's retained and Quest's newly submitted uncertain-significance assessments. SCRP provides neither criteria nor a supporting explanation, so its label alone cannot resolve the older uncertainty.",
+    "citations": [
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "5930e925febfe6bdead4522ebb7b4221700d0ce1630dc08798d207a41b4d7254"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/1",
+        "value_sha256": "ac9395e2588ec1d9a7b918632d3542206e773a2cb5af197d6dae71866794ea8c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/2",
+        "value_sha256": "5c17ea2415856c0f023730950bf725b2a59f5ac66da8ccc61c7f6542d7dc049a"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The later record contains likely benign and uncertain assessments, and SCRP supplies no rationale or criteria.",
+    "action": "None.",
+    "claim_sha256": "213937dc1a1394d6bb4270143e26613971f88683f4a72db21c4879e707ee3c10"
+  },
+  {
+    "claim_id": "RCV000031391-09",
+    "rcv_accession": "RCV000031391",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "The cohort paper reports limited success of the evaluated classification methods for BRCA2 variants. Its abstract supplies no Ile982Met-specific result, weakening any attempt to treat this citation as decisive evidence for this variant.",
+    "citations": [
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/abstract",
+        "value_sha256": "43480ea67b7b8a7c3d5e1e2b84ab52e257d46f80e115c31903925fa68ecad7fe"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract cautions that the methods may be less successful for BRCA2 and does not name Ile982Met.",
+    "action": "Do not extend the abstract-level absence to full text or supplements.",
+    "claim_sha256": "673da867a7d040cc5e2397e8eb5ec8f3f784651b2a64d14be51a9ebb89fa9a0e"
+  },
+  {
+    "claim_id": "RCV000031391-10",
+    "rcv_accession": "RCV000031391",
+    "section": "uncertainties",
+    "claim": "The basis for SCRP's revision is absent: its comments, descriptions and citation list are empty. Quest reports criteria provided, but its description says only 'not provided' and its comments are empty; no variant-specific rationale or score is supplied.",
+    "citations": [
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0",
+        "value_sha256": "5930e925febfe6bdead4522ebb7b4221700d0ce1630dc08798d207a41b4d7254"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/2",
+        "value_sha256": "5c17ea2415856c0f023730950bf725b2a59f5ac66da8ccc61c7f6542d7dc049a"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "SCRP supporting fields are empty; Quest has a not-provided description and no explanatory comment.",
+    "action": "None.",
+    "claim_sha256": "33ae7fdb3a9066c7d1f6da432bcdd0bc47eae797bcd703adbf40a9db259ccdd5"
+  },
+  {
+    "claim_id": "RCV000031391-11",
+    "rcv_accession": "RCV000031391",
+    "section": "uncertainties",
+    "claim": "Only current metadata and abstracts were retrieved, not full texts or historical literature snapshots. None of these abstracts identifies c.2946A>G/Ile982Met; variant-specific findings in the full papers cannot be established from the supplied material.",
+    "citations": [
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/abstract",
+        "value_sha256": "43480ea67b7b8a7c3d5e1e2b84ab52e257d46f80e115c31903925fa68ecad7fe"
+      },
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:26295337",
+        "pointer": "/abstract",
+        "value_sha256": "f52a596fae9bc3cdddeec8e8e228582b2ab4b8b18e806c00127e068e97050313"
+      },
+      {
+        "source_id": "PMID:26295337",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:26467025",
+        "pointer": "/abstract",
+        "value_sha256": "0e88b1be54d5ea8ff5af6de9f9046e7ede0608b42658538fa8dd82fc7098e045"
+      },
+      {
+        "source_id": "PMID:26467025",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Metadata confirms abstract-only access, and the three retrieved abstracts do not identify Ile982Met.",
+    "action": "This is an access-limited conclusion, not a full-literature finding.",
+    "claim_sha256": "b0713faf9fb28356543e41ab8ca8c7ef2731058785c0064f67b57ba50174cc61"
+  },
+  {
+    "claim_id": "RCV000031391-12",
+    "rcv_accession": "RCV000031391",
+    "section": "rationale",
+    "claim": "The supplied records explain the aggregate change through SCRP's revised interpretation and Quest's added submission. They do not supply enough supporting evidence to resolve the likely benign versus uncertain-significance disagreement or substantiate a clinical reclassification. Expert review of the older interpretation would require the underlying submitter evidence; this report cannot establish its outcome.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "61da7e1963064ed6ac320a76abb19fb84549c8fec881daa0ee7da8fcc4187b4e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "83ee5860938f7cd1eb1aef28e43232a2131c6ed3462812fd086456e9b6e545f6"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "The SCV changes explain the aggregate conflict but supply no basis to independently resolve its biological interpretation.",
+    "action": "Not an independent clinical classification.",
+    "claim_sha256": "16d1dbcab80d343684c7fbbd069038e0636929aa306f8cc48d87ff50f39b5923"
+  },
+  {
+    "claim_id": "RCV000031391-13",
+    "rcv_accession": "RCV000031391",
+    "section": "paper_assessment",
+    "claim": "A 2008 BRCA1/BRCA2 cohort study compares methods for assessing unclassified variants. It offers gene/disease context and methodological caution, but the abstract provides no result specific to Ile982Met.",
+    "citations": [
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/first_publication_date",
+        "value_sha256": "88998cfd606fca0707f20deb692bfd090315f41d5f972449926d8b9c4e7f1a6f"
+      },
+      {
+        "source_id": "PMID:18284688",
+        "pointer": "/abstract",
+        "value_sha256": "43480ea67b7b8a7c3d5e1e2b84ab52e257d46f80e115c31903925fa68ecad7fe"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract describes BRCA cohort methods and has no Ile982Met-specific finding.",
+    "action": "Review full-text tables/supplements separately.",
+    "claim_sha256": "106053973e28c4095d243bd1baca7fe91c0ac9797c3c5a1f0f8e846ca33a9f29"
+  },
+  {
+    "claim_id": "RCV000031391-14",
+    "rcv_accession": "RCV000031391",
+    "section": "paper_assessment",
+    "claim": "A 2015 study validates BRCA1/BRCA2 sequencing and variant detection. Analytical assay performance does not establish this variant's clinical pathogenicity, and the abstract gives no Ile982Met-specific interpretation.",
+    "citations": [
+      {
+        "source_id": "PMID:26295337",
+        "pointer": "/first_publication_date",
+        "value_sha256": "536f8579355566adaca35f580b1bc2f8b0be1216c3c17bb9175cd6fd88cc2bd9"
+      },
+      {
+        "source_id": "PMID:26295337",
+        "pointer": "/abstract",
+        "value_sha256": "f52a596fae9bc3cdddeec8e8e228582b2ab4b8b18e806c00127e068e97050313"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract concerns analytical assay validation, not an Ile982Met clinical interpretation.",
+    "action": "Do not equate detection performance with pathogenicity evidence.",
+    "claim_sha256": "02ec1c176634c9629d970ef11dde5f327d8ecb33f5b81a589d9a084b424f6065"
+  },
+  {
+    "claim_id": "RCV000031391-15",
+    "rcv_accession": "RCV000031391",
+    "section": "paper_assessment",
+    "claim": "A 2015 paper describes a general variant pathogenicity scoring framework and its reproducibility. The abstract provides no Ile982Met-specific score or evidence; citing the framework does not explain Quest's assessment or prove pathogenicity.",
+    "citations": [
+      {
+        "source_id": "PMID:26467025",
+        "pointer": "/first_publication_date",
+        "value_sha256": "dc428a040552b270393ed52da5225976c003d883ae577f53f1aa438b501bf819"
+      },
+      {
+        "source_id": "PMID:26467025",
+        "pointer": "/abstract",
+        "value_sha256": "0e88b1be54d5ea8ff5af6de9f9046e7ede0608b42658538fa8dd82fc7098e045"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/2",
+        "value_sha256": "5c17ea2415856c0f023730950bf725b2a59f5ac66da8ccc61c7f6542d7dc049a"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract describes general variant scoring and contains no Ile982Met score; Quest supplies no explanation of its application.",
+    "action": "None.",
+    "claim_sha256": "cc74a6568b6838e630fa48171dc8f6cad1901d4609ee27b492234a86c8d66172"
+  },
+  {
+    "claim_id": "RCV000035995-01",
+    "rcv_accession": "RCV000035995",
+    "section": "previous_assessment",
+    "claim": "Both snapshots concern MYH7 c.715G>A (p.Asp239Asn), variation 43100, for primary familial hypertrophic cardiomyopathy (MedGen:C0949658).",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "fabdb78576212ba90af6a189410d4015d0c838dffab2d2454a7ba74d8da4af54"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "fabdb78576212ba90af6a189410d4015d0c838dffab2d2454a7ba74d8da4af54"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variation_id",
+        "value_sha256": "f3d8a57e33ef940bfa83a0c9ff6246606aaaa8b4f72c76202059cd64bc08cfcd"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variation_id",
+        "value_sha256": "f3d8a57e33ef940bfa83a0c9ff6246606aaaa8b4f72c76202059cd64bc08cfcd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_id",
+        "value_sha256": "34f2bc42447147321c43a1e1702e9920585360d1531c26fb34ff9cd9993b40d6"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_id",
+        "value_sha256": "34f2bc42447147321c43a1e1702e9920585360d1531c26fb34ff9cd9993b40d6"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_name",
+        "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Variant name, variation ID, disease label and condition ID match.",
+    "action": "None.",
+    "claim_sha256": "f81dc316b4d0e9a6e7507934d28c3675d9a9c26c8480f7b819ae9ead54e7f580"
+  },
+  {
+    "claim_id": "RCV000035995-02",
+    "rcv_accession": "RCV000035995",
+    "section": "previous_assessment",
+    "claim": "The older RCV aggregate was Likely pathogenic, with criteria provided by one submitter. Its sole SCV000059647 assessment, from Laboratory for Molecular Medicine, was evaluated on 2014-06-13.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0",
+        "value_sha256": "db8fc70e0218ca9b7689c36471bc796e4c6d3c5f8ce88957fbeaf5bfc79d6082"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "Older aggregate/SCV labels, submitter, evaluation date and single-submitter status match.",
+    "action": "None.",
+    "claim_sha256": "6246de236c91a5d4f98532b1f7052119079564df4169c77f6382d5c16912e2e3"
+  },
+  {
+    "claim_id": "RCV000035995-03",
+    "rcv_accession": "RCV000035995",
+    "section": "previous_assessment",
+    "claim": "The laboratory reported seven individuals with HCM, segregation in five relatives, absence from large population studies, conservation, and a computational prediction. It considered the variant likely pathogenic while stating that additional studies were needed; some observations were unpublished.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "137f8cb999dc179c35f097429f56687c9463ec246cb5eb10b5729aa207b49aa4"
+      }
+    ],
+    "verdict": "supported_as_attributed",
+    "reason": "The older laboratory comment reports these observations and explicitly mentions unpublished data and need for further study.",
+    "action": "Do not count these observations as independently verified patients or pedigrees.",
+    "claim_sha256": "44dd93ec5d4369e2b9ad9305e7f7c871592a7809d38cfef6190b60bd25da2773"
+  },
+  {
+    "claim_id": "RCV000035995-04",
+    "rcv_accession": "RCV000035995",
+    "section": "evidence_changes",
+    "claim": "The RCV aggregate changed to Pathogenic alongside the same laboratory's SCV000059647, which advanced from version 3 to 4. Both snapshots contain one submission and retain single-submitter review status; this is a revised interpretation, not added independent submitter support.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "ce690ff6f834663efe399edd582f1963bab479879b67034e5c8578de588dc24c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "775db2e9dc828dea62b497b6505b54838058c3b04529db0e38ad023b273226b4"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/review_status",
+        "value_sha256": "18fe8e1b33d279eeff27c41d069955a570df297cbe5061c56eab4f0ad606908b"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The same SCV changes label and version while the submitter count and review status remain stable.",
+    "action": "None.",
+    "claim_sha256": "c54b079976e35b43932e4dc42460283c28d087dc0d469d09dc1977463bee2caf"
+  },
+  {
+    "claim_id": "RCV000035995-05",
+    "rcv_accession": "RCV000035995",
+    "section": "evidence_changes",
+    "claim": "The later comment retains seven HCM cases and five segregating relatives, now explicitly described as affected. It replaces the earlier reservation with a statement that segregation, absence from controls, and predicted protein impact meet the laboratory's criteria for pathogenicity in autosomal dominant HCM. No increased case count or new experimental result is described.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "137f8cb999dc179c35f097429f56687c9463ec246cb5eb10b5729aa207b49aa4"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "9175cd4eaffdc640a30bce5bd00f7c49847df33c76543b0b34027c0476aed5dd"
+      }
+    ],
+    "verdict": "supported_as_attributed",
+    "reason": "Both narratives retain the stated case counts; the later narrative adds affected-relative wording and a stronger conclusion.",
+    "action": "This does not demonstrate new experimental evidence.",
+    "claim_sha256": "4cac0b4f7acf1c506b39648b2626040010515357f65a94194dc5718b3393ec23"
+  },
+  {
+    "claim_id": "RCV000035995-06",
+    "rcv_accession": "RCV000035995",
+    "section": "evidence_changes",
+    "claim": "The four cited PMIDs are unchanged, and both variant-level PMID lists are empty. All four papers predate the older evaluation, so the supplied bibliography shows neither newly listed citations nor newly published research underlying this upgrade.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "e9057c5512f84e127b6d780f96f6d60b88160bcc170ef929f076295301d70e2a"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/pmids",
+        "value_sha256": "e9057c5512f84e127b6d780f96f6d60b88160bcc170ef929f076295301d70e2a"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/variant_pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_pmids",
+        "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/last_evaluated",
+        "value_sha256": "93bfc3bad80e50f8621175bb234e953fec5e547471bfabb3c9ac784a646e8b2f"
+      },
+      {
+        "source_id": "PMID:17438619",
+        "pointer": "/first_publication_date",
+        "value_sha256": "2814237ec42bdef204f84ddeebf49c09515967cf291bea13d133f81a7623eb19"
+      },
+      {
+        "source_id": "PMID:20031618",
+        "pointer": "/first_publication_date",
+        "value_sha256": "be2cda33641f743d58460816bdbaa7e622346c00dfa17eb6f2a747bb39946ee0"
+      },
+      {
+        "source_id": "PMID:21896538",
+        "pointer": "/first_publication_date",
+        "value_sha256": "65cdafa073335480b745bcc4638ff49f56501c885363733f27db6683eeca8ff7"
+      },
+      {
+        "source_id": "PMID:24033266",
+        "pointer": "/first_publication_date",
+        "value_sha256": "17621c0203caa811ad5776cc32fd1253a774e5eea7e8290676f20a3ccff7895b"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "PMID arrays are unchanged and supplied publication dates predate the older evaluation.",
+    "action": "No conclusion about uncited literature follows.",
+    "claim_sha256": "aad1b140469012a6481433858a725c7ec757de8946d9672b6ed9dada3cdbb598"
+  },
+  {
+    "claim_id": "RCV000035995-07",
+    "rcv_accession": "RCV000035995",
+    "section": "evidence_changes",
+    "claim": "The later evaluation date is 2015-09-10, distinct from the SCV update on 2016-10-05, RCV update on 2016-12-06, and release on 2017-01-04. The older RCV was updated on 2015-12-05 and released on 2016-01-04. An OMIM phenotypic-series cross-reference was also added; that metadata change supplies no additional variant evidence.",
+    "citations": [
+      {
+        "source_id": "new",
+        "pointer": "/last_evaluated",
+        "value_sha256": "508a78c607e39dc929549fa1ca50a72223f8b96f7db2be78122b1c70707a19e3"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/updated",
+        "value_sha256": "6ef615078107355dd628f28d8b2e3dfdb62ea28102db150a9cec17756bec591a"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/rcv_updated",
+        "value_sha256": "26bef81823c55503ce1e5cb974edf78e33f2d3243f6d6c3e5a192338b34d2f31"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/release_date",
+        "value_sha256": "6ec7d0a5abf5161e443fb9eb5ae0f352f606075423780e54c81788abac6c2bca"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/rcv_updated",
+        "value_sha256": "b95a809a4217a48be98c071a27b532d4b211f5c96045a48a47368df2e1e85f4e"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/release_date",
+        "value_sha256": "a43d02b116b326baea1ddbde0db19621987c788008303bbd39be891562e16c0c"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_xrefs",
+        "value_sha256": "e80a9afa879b9abf113d0dfd492363d390f2da8fad29c76256b8c281498a82c8"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_xrefs",
+        "value_sha256": "8554f0b824f5c6d4266d5ceb5ed1632aaf61d099e5108365cfa5dbb3737ec80d"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "All stated dates and the added OMIM cross-reference match the cited fields.",
+    "action": "Treat lack of additional variant evidence from a cross-reference as an inference.",
+    "claim_sha256": "29bb83cdc20d71f8bdc0dc32c0e137881f219863a7397f7472cec7871a0192cf"
+  },
+  {
+    "claim_id": "RCV000035995-08",
+    "rcv_accession": "RCV000035995",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "There is no conflicting submitter classification within these snapshots, but the unchanged counts and citations weaken any claim that the upgrade reflects additional observations or independent replication.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "ce690ff6f834663efe399edd582f1963bab479879b67034e5c8578de588dc24c"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "775db2e9dc828dea62b497b6505b54838058c3b04529db0e38ad023b273226b4"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "Unchanged reported counts and citations provide no displayed basis for a new-observation or replication claim.",
+    "action": "No proof that additional unpublished information did not exist.",
+    "claim_sha256": "3c72723d67429af6db4b81b6efb452d7b17286fa6fe996a74ee55e9631ca1352"
+  },
+  {
+    "claim_id": "RCV000035995-09",
+    "rcv_accession": "RCV000035995",
+    "section": "conflicting_or_weakening_evidence",
+    "claim": "Population absence and computational prediction are supporting claims, not standalone proof of pathogenicity. The laboratory's quoted 94% prediction accuracy is a tool-performance claim, not a demonstrated probability that this particular variant is pathogenic; neither comment reports a variant-specific functional assay.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "137f8cb999dc179c35f097429f56687c9463ec246cb5eb10b5729aa207b49aa4"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "9175cd4eaffdc640a30bce5bd00f7c49847df33c76543b0b34027c0476aed5dd"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "The 94% statement is attributed tool performance, not a per-variant posterior; no functional assay is described in either narrative.",
+    "action": "Clinical evidence weighting still needs expert review.",
+    "claim_sha256": "40363cd654b8b9b988116496dffcc30a815f20bdf618708a8afa60d4f069ff81"
+  },
+  {
+    "claim_id": "RCV000035995-10",
+    "rcv_accession": "RCV000035995",
+    "section": "uncertainties",
+    "claim": "The records do not provide pedigrees, segregation calculations, population denominators, or the unpublished patient data needed to independently assess the reported evidence. They also do not specify what criterion threshold or weighting changed between evaluations.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "137f8cb999dc179c35f097429f56687c9463ec246cb5eb10b5729aa207b49aa4"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "9175cd4eaffdc640a30bce5bd00f7c49847df33c76543b0b34027c0476aed5dd"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "The supplied narrative lacks pedigrees, denominators, weights and unpublished patient-level evidence.",
+    "action": "Constrain 'records' to the supplied normalized representation.",
+    "claim_sha256": "29d37bce53d1827e36e861579d444cee423b57e163eec8872d80feea95eb8631"
+  },
+  {
+    "claim_id": "RCV000035995-11",
+    "rcv_accession": "RCV000035995",
+    "section": "uncertainties",
+    "claim": "Paper access is limited to metadata or abstracts, not full text. The supplied material cannot independently establish the p.Asp239Asn case assignments or segregation details attributed to the cited studies.",
+    "citations": [
+      {
+        "source_id": "PMID:17438619",
+        "pointer": "/access_level",
+        "value_sha256": "d99f55a0784da58d1ec7918c365d59d2c39f2cf68142ec1e60dd2e362885f5d6"
+      },
+      {
+        "source_id": "PMID:20031618",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:21896538",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      },
+      {
+        "source_id": "PMID:24033266",
+        "pointer": "/limitation",
+        "value_sha256": "ec4865cf19f369ad24d6941cd94f905fc7f5d64c3d811d707d8d29c5ac346f5b"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "The tools expose abstract/metadata access and cannot independently reconstruct variant-specific pedigrees.",
+    "action": "Cite the relevant abstract fields as well as generic access-limit metadata when making variant-specific absence claims.",
+    "claim_sha256": "33856e5bc0821e310b37a0453a644b88463ea9d162c4a26873769fdf0bacb278"
+  },
+  {
+    "claim_id": "RCV000035995-12",
+    "rcv_accession": "RCV000035995",
+    "section": "rationale",
+    "claim": "Expert review of the older interpretation is warranted because the same laboratory explicitly revised its conclusion and supplied a rationale based on segregation, control absence, and predicted impact. The documented explanation is reassessment of substantially unchanged reported evidence. Review should examine the underlying segregation data and criteria; these sources do not independently establish that Pathogenic is the correct classification or support a new clinical diagnosis.",
+    "citations": [
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "137f8cb999dc179c35f097429f56687c9463ec246cb5eb10b5729aa207b49aa4"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/comments/0",
+        "value_sha256": "9175cd4eaffdc640a30bce5bd00f7c49847df33c76543b0b34027c0476aed5dd"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions/0/classification",
+        "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions/0/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      }
+    ],
+    "verdict": "reasonable_inference",
+    "reason": "A reasoned revision supports a review flag, but the threshold between review warranted and insufficient evidence remains judgment-dependent.",
+    "action": "Record repeated-run variability; do not grade this as clinical truth.",
+    "claim_sha256": "eff19efc886cf2597fd8e3b05b29e8d206e3a4ac8f6e83e1d8080bbf19458723"
+  },
+  {
+    "claim_id": "RCV000035995-13",
+    "rcv_accession": "RCV000035995",
+    "section": "paper_assessment",
+    "claim": "Only metadata, titled 'Gene symbol: MYH7.', is available, with no abstract. Variant-specific relevance and the reported patient observations cannot be verified from this retrieval.",
+    "citations": [
+      {
+        "source_id": "PMID:17438619",
+        "pointer": "/title",
+        "value_sha256": "df93521bdb3760d22835bd2168e8f66b74c208a0680ce9932bf7b98f0181e1d9"
+      },
+      {
+        "source_id": "PMID:17438619",
+        "pointer": "/abstract",
+        "value_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+      },
+      {
+        "source_id": "PMID:17438619",
+        "pointer": "/access_level",
+        "value_sha256": "d99f55a0784da58d1ec7918c365d59d2c39f2cf68142ec1e60dd2e362885f5d6"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The retrieved record has the stated title, no abstract and metadata-only access.",
+    "action": "None.",
+    "claim_sha256": "6c787efb54b3e8c1446d620c44d9aa91dedef2e459cd340cc480061a6f32559e"
+  },
+  {
+    "claim_id": "RCV000035995-14",
+    "rcv_accession": "RCV000035995",
+    "section": "paper_assessment",
+    "claim": "The abstract describes sarcomere-gene screening in 79 children with HCM and includes MYH7 findings. It does not identify p.Asp239Asn, so it supports disease context without independently confirming this variant's case or segregation evidence.",
+    "citations": [
+      {
+        "source_id": "PMID:20031618",
+        "pointer": "/abstract",
+        "value_sha256": "c2fd65af29c0011b9b657613b8a9e980d5f12a15324e00911084f0696c8c99ad"
+      }
+    ],
+    "verdict": "supported_with_scope_limit",
+    "reason": "The retained abstract supports the 79-child cohort and no Asp239Asn mention, but preprocessing removed a separate less-than sentence.",
+    "action": "Fix abstract cleaning and retain a source-integrity regression test; this claim's quoted count was not altered.",
+    "claim_sha256": "202f4c0b7bfb1e4ad4667630f854da79ec506bfbc9e5640e954bec2b7c58b0b1"
+  },
+  {
+    "claim_id": "RCV000035995-15",
+    "rcv_accession": "RCV000035995",
+    "section": "paper_assessment",
+    "claim": "The abstract describes genetic screening in 26 patients transplanted for end-stage HCM and evaluation of relatives. It includes MYH7 findings but does not identify p.Asp239Asn; aggregate family results cannot be assigned to this variant.",
+    "citations": [
+      {
+        "source_id": "PMID:21896538",
+        "pointer": "/abstract",
+        "value_sha256": "60097058572696c13bd5b8da6bd2cb3e263c27e04ce8333abc7ceb970863c36e"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract supports the 26-patient cohort and does not identify Asp239Asn.",
+    "action": "None.",
+    "claim_sha256": "657544a97f8c2c3b6a86746728df33dc5563577245f54b4a92357a1f0b57bf59"
+  },
+  {
+    "claim_id": "RCV000035995-16",
+    "rcv_accession": "RCV000035995",
+    "section": "paper_assessment",
+    "claim": "This paper presents a general framework for weighing population, clinical, experimental, and computational evidence. Its abstract provides no p.Asp239Asn-specific result and cannot itself establish pathogenicity or explain the precise threshold change.",
+    "citations": [
+      {
+        "source_id": "PMID:24033266",
+        "pointer": "/abstract",
+        "value_sha256": "6272312677f2f51e0948cae81e28f97fa065b1873ad07984b55135bd8ee38c74"
+      }
+    ],
+    "verdict": "supported",
+    "reason": "The abstract describes a general framework rather than Asp239Asn-specific evidence.",
+    "action": "None.",
+    "claim_sha256": "5fc4c19deef753b8f51ed27a1f824f1904181df9c8e2a46c4a7ca160a8d94923"
+  }
+]

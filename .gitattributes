@@ -1,0 +1,4 @@
+# Preserve source snapshot bytes and hashes; exported tables use standard CSV CRLF.
+*.csv whitespace=cr-at-eol
+*.tsv whitespace=cr-at-eol
+cases/public-five/source_records/** whitespace=-blank-at-eol,-blank-at-eof

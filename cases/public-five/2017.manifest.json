@@ -1,0 +1,20 @@
+{
+  "release_date": "2017-01-04",
+  "archive_sha256": "a6998cc120012777c3adb237b066d03cf520900d3a2c53f6b9d2dbcb67ced905",
+  "output_sha256": "3b29435090b6e7da19b17a06bc6894f237b3929cc2bd86e5d91e60facc8eeef8",
+  "counts": {
+    "total_records": 358585,
+    "outside_accessions": 358580,
+    "accepted": 5
+  },
+  "filters": {
+    "genes": [],
+    "rcv_accessions": [
+      "RCV000007526",
+      "RCV000007546",
+      "RCV000031323",
+      "RCV000031391",
+      "RCV000035995"
+    ]
+  }
+}

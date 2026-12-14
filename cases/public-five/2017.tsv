@@ -1,0 +1,6 @@
+classification	condition_id	rcv_accession	review_status	source_url	variation_id
+Pathogenic	MedGen:C0010674	RCV000007526	reviewed by expert panel	https://www.ncbi.nlm.nih.gov/clinvar/RCV000007526.5/	7107
+Benign	MedGen:C0010674	RCV000007546	criteria provided, single submitter	https://www.ncbi.nlm.nih.gov/clinvar/RCV000007546.3/	7126
+Likely benign	MedGen:C2675520	RCV000031323	no assertion criteria provided	https://www.ncbi.nlm.nih.gov/clinvar/RCV000031323.3/	37742
+Conflicting interpretations of pathogenicity	MedGen:C2675520	RCV000031391	criteria provided, conflicting interpretations	https://www.ncbi.nlm.nih.gov/clinvar/RCV000031391.4/	37810
+Pathogenic	MedGen:C0949658	RCV000035995	criteria provided, single submitter	https://www.ncbi.nlm.nih.gov/clinvar/RCV000035995.3/	43100

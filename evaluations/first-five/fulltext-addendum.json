@@ -1,0 +1,56 @@
+{
+  "retrieved_at": "2026-12-13T21:54:36.618277+00:00",
+  "papers": [
+    {
+      "pmid": "26295337",
+      "pmcid": "PMC4546651",
+      "status": "retrieved_from_publisher",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0136419&type=manuscript",
+      "sha256": "68ec1d30b5b94d711ca6571e5138fca9ad6cd4a806dffee2a68d5f7f2e0d623f",
+      "local_path": "data/fulltext/PMC4546651-plos.xml",
+      "doi_checked": "10.1371/journal.pone.0136419",
+      "scope": "Main article XML, including inline tables; no external supporting files were inspected.",
+      "terms_checked": [
+        "I982M",
+        "Ile982Met",
+        "2946A",
+        "Ile982"
+      ],
+      "matching_blocks": 0
+    }
+  ],
+  "supplement_attempts": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/2374975/bin/bcr1865-S3.doc",
+      "result": "HTML response rather than a Word document; not treated as retrieved supplement",
+      "response_sha256": "7f98c06bb59634840a5c901f9da887259ad1cb9656dfc2cff062a9f75317df4e"
+    }
+  ],
+  "fulltext_findings": [
+    {
+      "pmid": "18284688",
+      "location": "Discussion and Conclusion; article body and inline tables term-screened",
+      "finding": "The paper discusses group-level classification methods and limits; the main-text search did not identify Ile982Met/I982M. The variant inventory is in an external supplement that was not retrieved. No variant-level conclusion was drawn.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2374975/"
+    },
+    {
+      "pmid": "23974870",
+      "location": "Discussion; article body and inline tables term-screened",
+      "finding": "The main article describes clinical/functional/penetrance evaluation. No Q493X/Gln493Ter match was identified in the screened XML; the external variant tables remain unreviewed. This does not establish absence of variant-specific evidence.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3874936/"
+    },
+    {
+      "pmid": "26295337",
+      "location": "Discussion; article body and inline tables term-screened",
+      "finding": "The article concerns analytical sequencing performance. No Ile982Met/I982M match was identified in the screened XML. Detection performance is not an independent clinical classification of this variant.",
+      "url": "https://doi.org/10.1371/journal.pone.0136419"
+    },
+    {
+      "pmid": "26467025",
+      "location": "Discussion; article body and inline tables term-screened",
+      "finding": "The article describes a general weighted scoring framework. No Ile982Met/I982M match was identified in the screened XML; no patient-specific score or rationale resolving the Quest assessment was recovered.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4737317/"
+    }
+  ],
+  "limitations": "Target-term screening and selected methods/results/discussion review are not comprehensive expert full-text appraisal. Variant aliases, images and external supplements may contain additional evidence. Post-run findings do not change the original model-visible evidence."
+}

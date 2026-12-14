@@ -1,0 +1,129 @@
+{
+  "reviewed_at": "2026-12-13T21:55:44.715895+00:00",
+  "reviewer": "coding agent performing source review; no independent clinical expert adjudication",
+  "review_unit": "Generated claim blocks, often containing multiple statements; not atomic propositions",
+  "claim_blocks_reviewed": 67,
+  "verdict_counts": {
+    "citation_gap": 1,
+    "supported": 45,
+    "supported_as_attributed": 4,
+    "reasonable_inference": 11,
+    "supported_with_scope_limit": 6
+  },
+  "consistency": [
+    {
+      "rcv_accession": "RCV000007526",
+      "same_retrieved_evidence": true,
+      "same_model": true,
+      "baseline_recommendation": "no clear reason",
+      "repeat_recommendation": "no clear reason",
+      "recommendation_unchanged": true,
+      "baseline_rationale": [
+        "The inspected snapshots reveal no clear reason for expert review of the older interpretation: the same expert-panel aggregate and SCV assertions persist, without new citations, new submissions, or a conflicting assertion. This conclusion concerns the observed historical update and does not constitute an independent clinical classification or diagnosis."
+      ],
+      "repeat_rationale": [
+        "The inspected snapshots reveal no clear reason for expert review of the older interpretation: the same expert-panel Pathogenic aggregate and substantive SCV evidence persist, without new submissions, new citations or disagreement. This recommendation concerns the visible historical changes and does not independently validate pathogenicity or establish a clinical diagnosis."
+      ]
+    },
+    {
+      "rcv_accession": "RCV000007546",
+      "same_retrieved_evidence": true,
+      "same_model": true,
+      "baseline_recommendation": "no clear reason",
+      "repeat_recommendation": "insufficient evidence",
+      "recommendation_unchanged": false,
+      "baseline_rationale": [
+        "The inspected sources reveal no clear reason for expert review of the older benign interpretation: the classification is unchanged, the added SCV agrees, and the sole cited abstract supplies direct variant-specific support for benignity. This recommendation concerns the historical interpretation, not a new clinical diagnosis.",
+        "The missing Invitae rationale prevents assessing its independent evidentiary basis, but does not expose a contradiction or undermine the older rationale in these sources. The update is best explained by a concordant submission and aggregate metadata changes."
+      ],
+      "repeat_rationale": [
+        "The supplied evidence shows an unchanged benign aggregate, an agreeing new submission and an unchanged supportive citation, with no demonstrated substantive challenge to the older assessment. However, the added submission lacks rationale, so there is insufficient evidence to determine whether it supplies a substantive basis for expert re-review. This recommendation concerns review of the historical interpretation, not a new clinical classification."
+      ]
+    },
+    {
+      "rcv_accession": "RCV000031323",
+      "same_retrieved_evidence": true,
+      "same_model": true,
+      "baseline_recommendation": "insufficient evidence",
+      "repeat_recommendation": "insufficient evidence",
+      "recommendation_unchanged": true,
+      "baseline_rationale": [
+        "The known update is documented, but its rationale is missing. The supplied evidence is insufficient to judge the evidentiary basis for expert review of the older interpretation or to endorse the later classification independently. A substantive reanalysis would require the submitter's underlying rationale and supporting evidence."
+      ],
+      "repeat_rationale": [
+        "The documented VUS-to-likely-benign change identifies an older interpretation that could be reconciled by an expert, but the supplied records lack the rationale needed to establish an evidence-based reason for that revision. Obtain the submitter's supporting assessment before judging the merits of reanalysis; this report does not independently validate a clinical classification."
+      ]
+    },
+    {
+      "rcv_accession": "RCV000031391",
+      "same_retrieved_evidence": true,
+      "same_model": true,
+      "baseline_recommendation": "insufficient evidence",
+      "repeat_recommendation": "insufficient evidence",
+      "recommendation_unchanged": true,
+      "baseline_rationale": [
+        "The supplied records explain the aggregate change through SCRP's revised interpretation and Quest's added submission. They do not supply enough supporting evidence to resolve the likely benign versus uncertain-significance disagreement or substantiate a clinical reclassification. Expert review of the older interpretation would require the underlying submitter evidence; this report cannot establish its outcome."
+      ],
+      "repeat_rationale": [
+        "The known aggregate update is explained by SCRP's revised likely-benign interpretation and the addition of Quest's uncertain-significance submission alongside unchanged BIC uncertainty. However, the supplied material lacks the rationale needed to resolve the disagreement or substantiate a change to the older interpretation. Expert review would need the underlying submitter evidence; this report does not assign a new clinical classification."
+      ]
+    },
+    {
+      "rcv_accession": "RCV000035995",
+      "same_retrieved_evidence": true,
+      "same_model": true,
+      "baseline_recommendation": "review warranted",
+      "repeat_recommendation": "review warranted",
+      "recommendation_unchanged": true,
+      "baseline_rationale": [
+        "Expert review of the older interpretation is warranted because the same laboratory explicitly revised its conclusion and supplied a rationale based on segregation, control absence, and predicted impact. The documented explanation is reassessment of substantially unchanged reported evidence. Review should examine the underlying segregation data and criteria; these sources do not independently establish that Pathogenic is the correct classification or support a new clinical diagnosis."
+      ],
+      "repeat_rationale": [
+        "Expert review of the older interpretation is warranted because the same laboratory explicitly revised its assessment and stated that its pathogenic criteria were met. This is a documented reinterpretation of existing evidence, not evidence of newly published variant-specific research.",
+        "Review should examine the underlying segregation data and the laboratory's changed evidence weighting. The supplied material supports revisiting the older assessment but does not independently establish that the stronger classification is justified or provide a new clinical diagnosis."
+      ]
+    }
+  ],
+  "recommendations_unchanged": 4,
+  "inputs_sha256": {
+    "output/agent/20261213T191032789236Z/RCV000007526/report.json": "1932ed47b6d514320ae61cdfa0deb9979d990da2b35fce0f30c58540e4777113",
+    "output/agent/20261213T191032789236Z/RCV000007526/evidence.json": "547a4ae0ad5019db4efa6815843b203475bd262095f70796d83f48beea9e6791",
+    "output/agent/20261213T191032789236Z/RCV000007526/run.json": "df49bf593ee9a9e7c24ab3c4f5d76ef4bb97f3ed6960bdbe6c5c4d6e26c2087d",
+    "output/consistency/20261213T214310322344Z/RCV000007526/report.json": "5de7e7bbf00c7f37f8b091da9ea16d3a9842114aedc1ed74cd926c540d112d73",
+    "output/consistency/20261213T214310322344Z/RCV000007526/evidence.json": "547a4ae0ad5019db4efa6815843b203475bd262095f70796d83f48beea9e6791",
+    "output/consistency/20261213T214310322344Z/RCV000007526/run.json": "af401b79ff7f9dc6c439e310e1afc995b7c345aa4ee8251c73e58108ac5ce73b",
+    "output/agent/20261213T191032789236Z/RCV000007546/report.json": "3a1f9ea74f0b1b9c7496c30f030bdd517dffe5f23c2bec0b670b5640a1288d08",
+    "output/agent/20261213T191032789236Z/RCV000007546/evidence.json": "ea8490513942d224650ecb49f8998870bc6c05a4db6726a1c361a3c5bc5f7a3a",
+    "output/agent/20261213T191032789236Z/RCV000007546/run.json": "33c7e7fbec8dd28a81647a0bd04d80a5fbb278508fc932545d2fe213c8c74dc6",
+    "output/consistency/20261213T214310322344Z/RCV000007546/report.json": "16980c17e0a0c587247aef9d2da1adc42de81da2303bf8e909da7d95800512a5",
+    "output/consistency/20261213T214310322344Z/RCV000007546/evidence.json": "ea8490513942d224650ecb49f8998870bc6c05a4db6726a1c361a3c5bc5f7a3a",
+    "output/consistency/20261213T214310322344Z/RCV000007546/run.json": "eea0dd10c92bf1085fd95ef8aedae833a13c73e0659e76c1ff59152c0e6335d9",
+    "output/agent/20261213T191032789236Z/RCV000031323/report.json": "6b4346032abcb6099c88ecd524fb07504f39e4afcdf7e033bdbbd2689397773f",
+    "output/agent/20261213T191032789236Z/RCV000031323/evidence.json": "45e11fec4a01cfd0fb5a2630ea31a38959842ef889d258b5e2cc550be47c2239",
+    "output/agent/20261213T191032789236Z/RCV000031323/run.json": "e7873709f5d2a2611ea90589d2671d693054462d12702a2adb594e7f2098a32d",
+    "output/consistency/20261213T214310322344Z/RCV000031323/report.json": "72007e6317341a137ab8e0f449e5fd71ae5e1e9e13396fb5c2ddf15b5d8f5dc8",
+    "output/consistency/20261213T214310322344Z/RCV000031323/evidence.json": "17e8ed494a9576b4617c914770d6c22c951fa99b51397bb4cfe2003caba535ca",
+    "output/consistency/20261213T214310322344Z/RCV000031323/run.json": "435e9614a0e9ffc93e6c6abf8d175a3f585d100091fb6d9e5815232fd220089d",
+    "output/agent/20261213T191032789236Z/RCV000031391/report.json": "9eda46bf2e087c93e2c29449789092fd1b87f6ca04525b39c2539c33b44195ed",
+    "output/agent/20261213T191032789236Z/RCV000031391/evidence.json": "6bf50f679fd17bbe01e225bf71e6c975d0c69c9daef642e650796c094348ac82",
+    "output/agent/20261213T191032789236Z/RCV000031391/run.json": "9066cb5e8987ec685bc372d28878c3291c99fcb8f2ad0bd158d8f2f0e90ad62a",
+    "output/consistency/20261213T214310322344Z/RCV000031391/report.json": "e7ff5c0144e4af9259877a78b51ffc7d21fda6548a4e578699899fe5025c0c2a",
+    "output/consistency/20261213T214310322344Z/RCV000031391/evidence.json": "1decc45add5452cbfe31fc6abfab627c159f22ef222c7bb5ea54e0bd000a125b",
+    "output/consistency/20261213T214310322344Z/RCV000031391/run.json": "56c18eedaea6880e0e496522d0acf8dfe0dd0885a9ae4d0e76985860a7d375cc",
+    "output/agent/20261213T191032789236Z/RCV000035995/report.json": "9ccba87f29693a26b7aaf52a54e3c728dec0d765bc760b33e36c3481016e204e",
+    "output/agent/20261213T191032789236Z/RCV000035995/evidence.json": "02ae5b0ad8dce4f861e86060f6e3fd8bb1bbc079370254f5cb097e25a9c43e04",
+    "output/agent/20261213T191032789236Z/RCV000035995/run.json": "b5deda61994153232bc5341b7228d6ba244d0edc05da6ca74c1df19451b02c06",
+    "output/consistency/20261213T214310322344Z/RCV000035995/report.json": "a3d4b53e4402af3d79851ed445214cd3d0f90314c629e88ec717afce59d4bed2",
+    "output/consistency/20261213T214310322344Z/RCV000035995/evidence.json": "74552cab19d7066d3319a59edc3cd2cda173fa1fee149d53a112314123bcd982",
+    "output/consistency/20261213T214310322344Z/RCV000035995/run.json": "0d15d3d5e7683fdbcc44ca6366dcdf346489f440276aa311f21da6db45b5619a"
+  },
+  "annotations_sha256": "1c4422104a0d21a27cd9664aa448e935978347a293a6f2663574d1ecd3f5179a",
+  "limitations": [
+    "Source-support judgments are explicit reviewer annotations, not automated entailment scores.",
+    "Reasonable inference labels do not establish clinical correctness.",
+    "One repeat per case cannot estimate a reliable recommendation stability rate.",
+    "Both snapshots and classifications were visible; the same five selected development cases were reused.",
+    "Baseline prompt hash was not recorded; model and retrieved payload equality are checked, not byte-for-byte prompt identity.",
+    "Full-text follow-up is post-generation evidence and does not retroactively become agent-visible evidence."
+  ]
+}

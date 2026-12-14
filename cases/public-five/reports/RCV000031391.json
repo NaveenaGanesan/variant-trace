@@ -1,0 +1,126 @@
+{
+  "rcv_accession": "RCV000031391",
+  "variation_id": "37810",
+  "condition_id": "MedGen:C2675520",
+  "submission_changes": [
+    {
+      "accession": "SCV000053996",
+      "status": "updated",
+      "changed_fields": [
+        "classification",
+        "last_evaluated",
+        "updated",
+        "version"
+      ],
+      "old": {
+        "accession": "SCV000053996",
+        "version": "4",
+        "updated": "2015-06-27",
+        "submitter": "Sharing Clinical Reports Project (SCRP)",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2010-05-13",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      },
+      "new": {
+        "accession": "SCV000053996",
+        "version": "5",
+        "updated": "2016-10-05",
+        "submitter": "Sharing Clinical Reports Project (SCRP)",
+        "classification": "Likely benign",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2014-02-19",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      }
+    },
+    {
+      "accession": "SCV000146145",
+      "status": "updated",
+      "changed_fields": [
+        "updated"
+      ],
+      "old": {
+        "accession": "SCV000146145",
+        "version": "1",
+        "updated": "2015-06-27",
+        "submitter": "Breast Cancer Information Core (BIC) (BRCA2)",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2002-06-20",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      },
+      "new": {
+        "accession": "SCV000146145",
+        "version": "1",
+        "updated": "2016-10-05",
+        "submitter": "Breast Cancer Information Core (BIC) (BRCA2)",
+        "classification": "Uncertain significance",
+        "review_status": "no assertion criteria provided",
+        "last_evaluated": "2002-06-20",
+        "pmids": [],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": []
+      }
+    },
+    {
+      "accession": "SCV000296677",
+      "status": "added",
+      "changed_fields": [],
+      "old": null,
+      "new": {
+        "accession": "SCV000296677",
+        "version": "1",
+        "updated": "2016-10-05",
+        "submitter": "Quest Diagnostics Nichols Institute San Juan Capistrano",
+        "classification": "Uncertain significance",
+        "review_status": "criteria provided, single submitter",
+        "last_evaluated": "2016-04-02",
+        "pmids": [
+          "18284688",
+          "26295337",
+          "26467025"
+        ],
+        "origins": [
+          "germline"
+        ],
+        "comments": [],
+        "descriptions": [
+          "not provided"
+        ]
+      }
+    }
+  ],
+  "added_citation_ids": [
+    "18284688",
+    "26295337",
+    "26467025"
+  ],
+  "removed_citation_ids": [],
+  "recommendation": "insufficient evidence",
+  "review_notes": {
+    "rcv_accession": "RCV000031391",
+    "category": "unresolved_disagreement",
+    "recommendation": "insufficient evidence",
+    "evidence": "The SCRP submission SCV000053996 changes from uncertain significance to likely benign. BIC submission SCV000146145 remains uncertain. A new Quest submission, SCV000296677, is also uncertain and supplies assertion criteria plus three citation IDs. The aggregate becomes conflicting interpretations of pathogenicity. This is unresolved likely-benign versus uncertain disagreement; no pathogenic submission is present in these extracted records. Two newly listed citations describe an assay-validation study and a general variant-scoring method; their presence does not establish a variant-specific biological result.",
+    "limitations": "The older submissions provide no criteria or supporting rationale, and the Quest observed-data description is not provided. The citation inventory includes methodological material; abstracts or titles cannot resolve this variant. A new SCV or newly listed PMID does not establish that the underlying evidence was first available during this interval.",
+    "rationale": "The disagreement deserves reconciliation, but the available records do not support resolving it toward either benignity or pathogenicity."
+  }
+}
