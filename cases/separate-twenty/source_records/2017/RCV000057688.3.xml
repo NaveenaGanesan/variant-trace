@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15853490">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000218.2(KCNQ1):c.518T&gt;A (p.Val173Asp) AND Congenital long QT syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-10-21" DateLastUpdated="2016-12-06" ID="151341">
+    <ClinVarAccession Acc="RCV000057688" Version="3" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion provided</ReviewStatus>
+      <Description>not provided</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15281303">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="53057">
+      <Measure Type="single nucleotide variant" ID="67725">
+        <Name>
+          <ElementValue Type="Preferred">NM_000218.2(KCNQ1):c.518T&gt;A (p.Val173Asp)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.137T&gt;A" Accession="LRG_287t2" Type="HGVS, coding, LRG">LRG_287t2:c.137T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.518T&gt;A" Accession="LRG_287t1" Type="HGVS, coding, LRG">LRG_287t1:c.518T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.137T&gt;A" Accession="NM_181798" Version="1" Type="HGVS, coding, RefSeq">NM_181798.1:c.137T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.518T&gt;A" Accession="NM_000218" Version="2" Type="HGVS, coding, RefSeq">NM_000218.2:c.518T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.130678T&gt;A" Accession="LRG_287" Type="HGVS, genomic, LRG">LRG_287:g.130678T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.130678T&gt;A" Accession="NG_008935" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008935.1:g.130678T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.2570668T&gt;A" Accession="NC_000011" Version="10" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.2570668T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.2591898T&gt;A" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.2591898T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Val173Asp" Accession="LRG_287p1" Type="HGVS, protein">LRG_287p1:p.Val173Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Val173Asp" Accession="P51787" Type="HGVS, protein">P51787:p.Val173Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Val46Asp" Accession="LRG_287p2" Type="HGVS, protein">LRG_287p2:p.Val46Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Val173Asp" Accession="NP_000209" Version="2" Type="HGVS, protein, RefSeq">NP_000209.2:p.Val173Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Val46Asp" Accession="NP_861463" Version="1" Type="HGVS, protein, RefSeq">NP_861463.1:p.Val46Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000218.2:c.518T&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V173D</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V46D</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.5</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="2570668" stop="2570668" display_start="2570668" display_stop="2570668" variantLength="1" referenceAllele="T" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="2591898" stop="2591898" display_start="2591898" display_stop="2591898" variantLength="1" referenceAllele="T" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">potassium voltage-gated channel subfamily Q member 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">KCNQ1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-03-22" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=KCNQ1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-03-22" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=KCNQ1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="2444991" stop="2849110" display_start="2444991" display_stop="2849110" Strand="+" />
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NT_187585.1" start="1031" stop="81275" display_start="1031" display_stop="81275" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="2466220" stop="2870339" display_start="2466220" display_stop="2870339" variantLength="404120" Strand="+" />
+          <XRef ID="3784" DB="Gene" />
+          <XRef Type="MIM" ID="607542" DB="OMIM" />
+          <XRef ID="HGNC:6294" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">16414944</ID>
+        </Citation>
+        <XRef ID="P51787#VAR_074941" DB="UniProtKB" />
+        <XRef Type="rs" ID="199472695" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000218.2(KCNQ1):c.518T&gt;A (p.Val173Asp)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13751">
+      <Trait ID="18758" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Congenital long QT syndrome</ElementValue>
+          <XRef ID="442917000" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Familial long QT syndrome</ElementValue>
+          <XRef ID="768" DB="Orphanet" />
+        </Name>
+        <XRef ID="C1141890" DB="MedGen" />
+        <XRef ID="768" DB="Orphanet" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="149504" SubmissionName="LQT_201201">
+    <ClinVarSubmissionID localKey="LRG_287t1:c.518T&gt;A|Orphanet:ORPHA768" submittedAssembly="GRCh37" submitter="Cardiovascular Biomedical Research Unit,Royal Brompton &amp; Harefield NHS Foundation Trust" submitterDate="2016-09-22" />
+    <ClinVarAccession Acc="SCV000089207" Version="3" Type="SCV" OrgID="500163" DateUpdated="2016-10-09" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion provided</ReviewStatus>
+      <Description>not provided</Description>
+      <Citation>
+        <ID Source="PubMed">16414944</ID>
+      </Citation>
+      <Comment>This variant has been reported as associated with Long QT syndrome in the following publications (PMID:16414944). This is a literature report, and does not necessarily reflect the clinical interpretation of the Imperial College / Royal Brompton Cardiovascular Genetics laboratory.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">LRG_287t1:c.518T&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="Orphanet" ID="ORPHA768" />
+      </Trait>
+    </TraitSet>
+    <Citation Type="general">
+      <ID Source="PubMed">22581653</ID>
+    </Citation>
+  </ClinVarAssertion>
+</ClinVarSet>
+

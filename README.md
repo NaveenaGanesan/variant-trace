@@ -45,9 +45,81 @@ Four of five recommendations stayed the same. The review found a minor citation
 omission and an abstract-cleaning defect, which is now fixed. These results are
 development findings, not clinical accuracy estimates.
 
-The [draft evaluation rubric](docs/EVALUATION_RUBRIC.md) separates review need,
-evidence coverage and change alerts, with proposed judgments for the five cases.
-It is awaiting review and has not changed the running agent.
+The [approved evaluation rubric](docs/EVALUATION_RUBRIC.md) is now version 1.0.
+New reports separate review need, evidence coverage and change alerts, and explain
+whether each missing item blocks triage or only limits evidence appraisal. Legacy
+reports retain their original schema and labels.
+
+```sh
+# Three runs per development case, with frozen corrected evidence and settings.
+.venv/bin/python rubric_suite.py
+
+# Reconcile an interrupted suite without repeating completed sessions.
+.venv/bin/python rubric_suite.py --resume output/rubric-v1/<suite>
+```
+
+The suite checks model/prompt/schema/code hashes and identical evidence across
+trials. Structural validation and agreement with approved development decisions
+remain separate from source-support review and clinical expert adjudication.
+The [rubric 1.0 results](evaluations/rubric-v1/README.md) include all 15 report
+profiles: the three decisions stayed unchanged across all trials for each case;
+nine reports meet the rubric and six need minor citation or wording corrections.
+Those six now have [explicitly edited copies](evaluations/rubric-v1/corrections/README.md);
+the original model outputs and evaluation scores remain unchanged.
+
+## Separate evaluation
+
+The [separate 20-case evaluation](evaluations/separate-test/README.md) used
+predefined deterministic selection rules across 13 genes excluded from development.
+The approved prompt, schema, model settings and source payloads were frozen for
+one pass: **18 reports completed and two failed validation**. The failures exposed
+a mismatch between narrative-only PMID mentions, the structured citation retrieval
+allowlist and report validation. They remain failures in the original results.
+
+All 10 completed, scored review decisions agreed with provisional references;
+nine of the 20 reference decisions were unresolved before inference and remain
+unscored. Source review found six limited citation or access-wording defects.
+References and source grades come from the coding agent; clinical expert review
+is pending. See [findings and next steps](evaluations/separate-test/FINDINGS.md).
+
+```sh
+# Inspect the selection and references before starting any new evaluation.
+cat evaluations/separate-test/PROTOCOL.md
+
+# A new paid run of these already-inspected cases is regression/development work.
+.venv/bin/python separate_test.py
+
+# Audit only a run whose frozen implementation matches the current code.
+.venv/bin/python evaluate_separate_test.py output/separate-test/<run>
+```
+
+Original hosted-run artifacts remain in ignored local `output/`; tracked summaries
+retain hashes and the small archived source extracts. Evidence-removal experiments
+remain paused.
+
+The [citation repair](evaluations/citation-repair/README.md) now finds explicit
+narrative PMIDs and PubMed links through the same inventory used by retrieval,
+bibliography generation and validation. A retrieval/validation regression checked
+all 20 existing cases and 30 papers, including five previously omitted IDs, without
+model inference. Original evaluation failures and scores are unchanged. Old frozen
+runs require their original implementation; the archived pre-repair code is
+retained alongside the preservation manifest.
+
+The [reference-policy draft](docs/REFERENCE_POLICY_PROPOSAL.md) and
+[nine source-pinned proposals](evaluations/reference-policy-v1.1/README.md) clarify
+the unresolved groups for review. They are post-test proposals, are not active
+agent policy, and do not change the original test references. Prompt and schema
+wording remain unchanged.
+
+```sh
+# Offline, using the separate hash-verified bibliography cache from the repair.
+.venv/bin/python verify_citation_repair.py
+
+# Network: populate a separate cache without replacing the old test bibliography.
+.venv/bin/python literature.py cases/separate-twenty \
+  --cache data/literature/citation-repair \
+  --metadata data/literature/citation-repair/literature.json
+```
 
 ## Inspect the real cases
 

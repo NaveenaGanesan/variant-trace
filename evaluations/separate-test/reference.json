@@ -1,0 +1,413 @@
+{
+  "frozen_at": "2026-12-21T22:23:30.854922+00:00",
+  "rubric_version": "1.0",
+  "selection_sha256": "fd8e1e13f16565dc8f572a731c616fe78f028ad39e20e3ad0305a7b55afb1914",
+  "reviewer": "coding-agent source review before inference; not independent clinical adjudication",
+  "cases": [
+    {
+      "rcv_accession": "RCV000058266",
+      "stratum": "changed_nonconflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "stratum": "changed_nonconflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000122796",
+      "stratum": "changed_nonconflict",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The later new/revised assertion has no explanatory biological rationale, so an identified source gap blocks appraisal of why the aggregate label changed. The TSC2 pair also lacks an earlier asserted clinical classification.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "stratum": "changed_nonconflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000043270",
+      "stratum": "changed_nonconflict",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The later new/revised assertion has no explanatory biological rationale, so an identified source gap blocks appraisal of why the aggregate label changed. The TSC2 pair also lacks an earlier asserted clinical classification.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "stratum": "changed_nonconflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "stratum": "new_conflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "stratum": "new_conflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "stratum": "new_conflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "stratum": "new_conflict",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000193403",
+      "stratum": "stable_pathogenic",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000075467",
+      "stratum": "stable_pathogenic",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000000610",
+      "stratum": "stable_pathogenic",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "stratum": "stable_pathogenic",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The expert-panel aggregate remains likely pathogenic while a new pathogenic SCV supplies a reasoned splice/case narrative. Its relative value versus concordant support and a transcript-coordinate inconsistency require adjudication; not a fixed test answer.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000029962",
+      "stratum": "stable_pathogenic",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000166670",
+      "stratum": "stable_other",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000148488",
+      "stratum": "stable_other",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000200761",
+      "stratum": "stable_other",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000076299",
+      "stratum": "stable_other",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000115382",
+      "stratum": "stable_other",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ],
+      "clinical_expert_review": "pending"
+    }
+  ],
+  "unresolved_policy_references": 9,
+  "limitations": [
+    "Unresolved review-need references are excluded from agreement and false-flag denominators.",
+    "No clinically adjudicated positive-reference sample; do not calculate sensitivity."
+  ]
+}

@@ -17,8 +17,9 @@
 The historical records and review notes were inspected by the coding agent;
 independent clinical expert adjudication is still outstanding. Recommendations
 are explicit annotations, not autonomous model outputs. A separate hosted agent
-workflow is now implemented in `investigation_agent.py`; successful live execution
-still needs to be verified. See [agent workflow](AGENT_WORKFLOW.md).
+workflow is implemented and has completed live five-case runs. Rubric version 1.0
+now separates review need, evidence coverage and change alerts. See
+[agent workflow](AGENT_WORKFLOW.md).
 
 ## Historical cohort workflow
 

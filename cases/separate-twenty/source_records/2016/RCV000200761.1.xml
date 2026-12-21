@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9786544">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_020975.4(RET):c.2939+6C&gt;T AND Multiple endocrine neoplasia, type 2</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-11" DateLastUpdated="2015-12-11" ID="476068">
+    <ClinVarAccession Acc="RCV000200761" Version="1" Type="RCV" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-21">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9246798">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="216723">
+      <Measure Type="single nucleotide variant" ID="212793">
+        <Name>
+          <ElementValue Type="Preferred">NM_020975.4(RET):c.2939+6C&gt;T</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0004(T)</Attribute>
+          <XRef DB="dbSNP" ID="181245759" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2939+6C&gt;T">LRG_518t1:c.2939+6C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2939+6C&gt;T">LRG_518t2:c.2939+6C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2939+6C&gt;T">NM_020630.4:c.2939+6C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2939+6C&gt;T">NM_020975.4:c.2939+6C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.51746C&gt;T">LRG_518:g.51746C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.51746C&gt;T">NG_007489.1:g.51746C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.43123814C&gt;T" integerValue="38">NC_000010.11:g.43123814C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.43619262C&gt;T" integerValue="37">NC_000010.10:g.43619262C&gt;T</Attribute>
+          <XRef ID="37" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_020975.4:c.2939+6C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>10q11.21</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="10" Accession="NC_000010.11" start="43123814" stop="43123814" display_start="43123814" display_stop="43123814" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="10" Accession="NC_000010.10" start="43619262" stop="43619262" display_start="43619262" display_stop="43619262" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">ret proto-oncogene</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">RET</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2011-10-28" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RET</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2011-10-28" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RET</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="10" Accession="NC_000010.11" start="43077026" stop="43130350" display_start="43077026" display_stop="43130350" variantLength="53283" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="10" Accession="NC_000010.10" start="43572516" stop="43625798" display_start="43572516" display_stop="43625798" variantLength="53283" Strand="+" />
+          <XRef ID="5979" DB="Gene" />
+          <XRef Type="MIM" ID="164761" DB="OMIM" />
+          <XRef ID="HGNC:9967" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="181245759" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_020975.4(RET):c.2939+6C&gt;T</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="8702">
+      <Trait ID="14899" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Multiple endocrine neoplasia, type 2</ElementValue>
+          <XRef ID="Multiple+endocrine+neoplasia%2C+type+2/4957" DB="Genetic Alliance" />
+          <XRef ID="3830" DB="Office of Rare Diseases" />
+          <XRef ID="61808009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Multiple endocrine neoplasia 2</ElementValue>
+          <XRef ID="UWMG_2414724" DB="CSER_CC_NCGL; University of Washington Medical Center" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">MEN2</ElementValue>
+          <XRef ID="3830" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Multiple endocrine neoplasia type 2 (MEN 2) is classified into three subtypes: MEN 2A, FMTC (familial medullary thyroid carcinoma), and MEN 2B. All three subtypes involve high risk for development of medullary carcinoma of the thyroid (MTC); MEN 2A and MEN 2B have an increased risk for pheochromocytoma; MEN 2A has an increased risk for parathyroid adenoma or hyperplasia. Additional features in MEN 2B include mucosal neuromas of the lips and tongue, distinctive facies with enlarged lips, ganglioneuromatosis of the gastrointestinal tract, and a ‘marfanoid’ habitus. MTC typically occurs in early childhood in MEN 2B, early adulthood in MEN 2A, and middle age in FMTC.</Attribute>
+          <XRef ID="NBK1257" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000021494" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000260603" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321154" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323826" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325033" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000328689" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500676" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501433" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501488" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508573" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509383" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509879" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520186" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522280" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528040" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528367" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528651" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528909" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528911" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="274">gain of function</Attribute>
+          <XRef ID="GTR000021494" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000260603" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325033" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501433" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501488" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508573" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509383" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509879" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520186" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522280" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528040" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528367" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528651" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528909" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528911" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">The prevalence of MEN 2 has been estimated at 1:35,000 [DeLellis et al 2004]. 
+
+</Attribute>
+          <Citation Type="general">
+            <URL>http://www.ncbi.nlm.nih.gov/books/NBK1257/</URL>
+          </Citation>
+          <Citation Type="general">
+            <CitationText>[DeLellis et al 2004]. </CitationText>
+          </Citation>
+          <XRef ID="GTR000021494" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1/35000</Attribute>
+          <Citation Type="general">
+            <URL>http://www.ncbi.nlm.nih.gov/books/NBK1257/</URL>
+          </Citation>
+          <Citation Type="general">
+            <CitationText>DeLellis RA, Lloyd RV, Heitz PU, Eng C. Pathology and Genetics: Tumours of the Endocrine Organs. World Health Organization Classification of Tumours Series. Vol 8. Lyon, France: IARC Press; 2004</CitationText>
+          </Citation>
+          <XRef ID="GTR000520186" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301434</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Brandi et al., 2001">
+          <ID Source="PubMed">11739416</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <XRef ID="CN073359" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="470146" SubmissionName="2015September">
+    <ClinVarSubmissionID localKey="NM_020975.4:c.2939+6C&gt;T|MedGen:CN073359" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000255052" Version="1" Type="SCV" OrgID="500031" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-21">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+      <Comment>This sequence change falls in intron 17 of the RET mRNA. It does not directly change the encoded amino acid sequence of the RET protein. This variant has not been published in the literature and is present in population databases (rs181245759, 0.13%). Algorithms developed to predict the effect of nucleotide changes on mRNA splicing suggest that this intronic variant does not affect splicing, but this prediction has not been confirmed by published transcriptional studies. In summary, this is a rare intronic change that is not predicted to affect mRNA splicing or cause disease. However the evidence is insufficient at this time to prove that conclusively. Therefore, it has been classified as a Variant of Uncertain Significance.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_020975.4:c.2939+6C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">RET</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Multiple endocrine neoplasia, type 2</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="CN073359" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,340 @@
+{
+  "rubric_version": "1.0",
+  "rcv_accession": "RCV000007546",
+  "previous_classification": "Benign",
+  "later_classification": "Benign",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate was Benign, based on OMIM submission SCV000027747 with no assertion criteria provided. OMIM attributed its interpretation to normal clinical and epithelial physiological findings in a reported F508C/delta-F508 compound heterozygote; its evaluation date was 1990-10-01.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Both snapshots concern the same CFTR c.1523T>G (p.Phe508Cys) variant and cystic fibrosis condition, with matching variation and allele identifiers.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The RCV remains Benign. The later record adds Invitae SCV000284996, also Benign, evaluated 2016-02-24 and updated 2016-10-29. It supplies no description of its reasoning or citations. This is an agreeing new submission, not a documented revision of OMIM's interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        }
+      ]
+    },
+    {
+      "text": "Aggregate review status changes from no assertion criteria provided to criteria provided, single submitter. OMIM retains its classification, description, citation and 1990 evaluation date despite a later update timestamp. The RCV update dates are 2015-12-05 and 2016-12-17; these are distinct from evaluation dates.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        }
+      ]
+    },
+    {
+      "text": "PMID 1977306 is the sole citation in both snapshots and was published in 1990. No newly listed citation or genuinely new research is documented in these supplied records.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No substantive submitter disagreement or contrary finding appears in the supplied evidence. The abstract reports normal clinical and epithelial physiological studies in two F508C/delta-F508 individuals, consistent with OMIM's stated basis. This limited report does not establish broader clinical generalizability.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Invitae's criteria-provided status does not reveal the evidence or weighting used. Paper access is limited to the abstract; detailed participant characterization and physiological methods cannot be appraised from it.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected evidence, the older clinical and physiological basis remains unchallenged: OMIM's explanation persists and the only added SCV agrees without a biological rationale. There is no documented reinterpretation or new finding that materially challenges or strengthens that basis. Missing rationale for this agreeing submission limits appraisal but does not block this review decision.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The original clinical and physiological argument is visible at abstract level, but its underlying methods and participant details are unavailable. Invitae's independent evidentiary basis is also absent. These gaps prevent complete source appraisal while leaving the scoped review decision possible.",
+      "citations": [
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "The variant-condition identity and Benign aggregate classification are unchanged. The additional SCV agrees, and the review-status change introduces no substantive disagreement; these changes do not trigger an alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Invitae's evidence and classification rationale.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the supporting rationale for SCV000284996 to assess whether it independently corroborates the older clinical and physiological evidence.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        }
+      ]
+    },
+    {
+      "item": "Full-text participant characterization, genotype ascertainment and physiological methods underlying PMID 1977306.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the full paper and inspect these details to assess the strength and scope of the reported normal findings.",
+      "citations": [
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:1977306",
+          "pointer": "/full_text_read"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "1977306",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "The 1990 abstract directly describes F508C: two F508C/delta-F508 individuals had normal clinical and epithelial physiological findings, supporting the authors' benign interpretation. A third individual carried I506V/delta-F508 and is not additional F508C evidence. This is the historical citation in both snapshots, not new research; assessment is limited to the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:1977306",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "PMID:1977306",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:1977306",
+            "pointer": "/access_level"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/variant_pmids"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/variant_pmids"
+          }
+        ]
+      }
+    }
+  ]
+}

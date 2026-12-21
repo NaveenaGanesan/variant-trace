@@ -96,6 +96,16 @@ class InvestigationTests(unittest.TestCase):
                 recover_case(client, DIRECTORY, root)
         client.beta.agents.sessions.create.assert_not_called()
 
+    def test_repair_cannot_silently_promote_a_frozen_old_failure(self):
+        client = MagicMock()
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "run.json").write_text(json.dumps({"session_id": "session-test", "turn_id": "turn-test",
+                                                       "implementation_sha256": "old-code-hash"}))
+            with self.assertRaisesRegex(ValueError, "implementation changed"):
+                recover_case(client, DIRECTORY, root)
+        client.beta.agents.sessions.turns.retrieve.assert_not_called()
+
     def test_abstract_cleaning_preserves_literal_less_than_and_following_text(self):
         markup = '<h4>Results</h4>Genes accounted for <5% of cases. Another finding.<h4>Conclusion</h4>Preserved.'
         self.assertEqual(clean_abstract(markup), 'Results Genes accounted for <5% of cases. Another finding. Conclusion Preserved.')

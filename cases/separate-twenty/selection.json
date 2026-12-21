@@ -1,0 +1,177 @@
+{
+  "selected_at": "2026-12-21T22:20:43.573730+00:00",
+  "protocol_sha256": "78344fc4be08fe0ba582a520f7850c073f0deb3eacc9873b066827c0f7ab84ea",
+  "candidate_files_sha256": {
+    "2016": "f48180c2425bd3b2ee352ba9943c783d37fc999c12360765f3971bd88bdab835",
+    "2017": "895b7b23b38c37ed6ce3de76fe851ffdbbd2c76e5731dec1f6fb91451c15a1c3"
+  },
+  "cases": [
+    {
+      "rcv_accession": "RCV000058266",
+      "variation_id": "67537",
+      "gene": "KCNH2",
+      "stratum": "changed_nonconflict",
+      "rank": "0055ad852030918e83a255a485a9785d3897ef4ef1d16b1ab2fe7fc405f9fb41"
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "variation_id": "53057",
+      "gene": "KCNQ1",
+      "stratum": "changed_nonconflict",
+      "rank": "006458ad00b5c82ead1d449fdeb974ff6e6b6851d44ddd52cf58d2d94ad74eb7"
+    },
+    {
+      "rcv_accession": "RCV000122796",
+      "variation_id": "127315",
+      "gene": "APC",
+      "stratum": "changed_nonconflict",
+      "rank": "00a7bbf5a3569a54545426466a784d1ea9d2b9750f49b2f7b68ab90388eb59ba"
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "variation_id": "67052",
+      "gene": "KCNQ1",
+      "stratum": "changed_nonconflict",
+      "rank": "01304f09ef2c999a9a51cc6d8f784d93a2d00a71bdb33911b1132ca5028d69b5"
+    },
+    {
+      "rcv_accession": "RCV000043270",
+      "variation_id": "50002",
+      "gene": "TSC2",
+      "stratum": "changed_nonconflict",
+      "rank": "01e914ed787686a69051b5d102b184c97e1c30fb05ad87e7a06c887b6a8850da"
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "variation_id": "67533",
+      "gene": "KCNH2",
+      "stratum": "changed_nonconflict",
+      "rank": "01f31194379537db94b89b719cdf4861bfc6ceb1de46334ec8d7cca1674b9501"
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "variation_id": "17099",
+      "gene": "MLH1",
+      "stratum": "new_conflict",
+      "rank": "00d179f02b1304e9c90c0239128fcbf8689e192ad7b4bc69aa46aaa18bc3f1a7"
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "variation_id": "35716",
+      "gene": "ATP7B",
+      "stratum": "new_conflict",
+      "rank": "01740f8632f0a96b5f332ad551171812dc1ac9374658b303512200a1fad109df"
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "variation_id": "36509",
+      "gene": "MEFV",
+      "stratum": "new_conflict",
+      "rank": "0968842ffbabc85d5ef236f89b079407d5e815610caf078dfe2c9247f91f7fe6"
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "variation_id": "36075",
+      "gene": "FBN1",
+      "stratum": "new_conflict",
+      "rank": "0cf13e2977a3485700dab23e2d5776860c18f9b11f05f7e2a0316034f441ee03"
+    },
+    {
+      "rcv_accession": "RCV000193403",
+      "variation_id": "210482",
+      "gene": "ATP7B",
+      "stratum": "stable_pathogenic",
+      "rank": "0054f24d2a6c9fbed3ab63ef6d22deb6b44bfbfb8ef663cc441957c03eff140d"
+    },
+    {
+      "rcv_accession": "RCV000075467",
+      "variation_id": "89985",
+      "gene": "MLH1",
+      "stratum": "stable_pathogenic",
+      "rank": "007461c0a97938eefa477f8095755aa372579f075a3d687319788a907cfc3d2b"
+    },
+    {
+      "rcv_accession": "RCV000000610",
+      "variation_id": "580",
+      "gene": "PAH",
+      "stratum": "stable_pathogenic",
+      "rank": "00b73abe5ef035014c6b7507957f15c35f4b8b4ff3aa29ffb779e2e7634133fd"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "variation_id": "90719",
+      "gene": "MSH2",
+      "stratum": "stable_pathogenic",
+      "rank": "00d124a05b2b7c5e91e06bbd2b151b47bd7105f85cb69215a66bbb7ce9b4ee65"
+    },
+    {
+      "rcv_accession": "RCV000029962",
+      "variation_id": "15467",
+      "gene": "HBB",
+      "stratum": "stable_pathogenic",
+      "rank": "00d77381991757c93a0a6d0a41e3bce4816264cc374538805f7bdda9103f151a"
+    },
+    {
+      "rcv_accession": "RCV000166670",
+      "variation_id": "186996",
+      "gene": "APC",
+      "stratum": "stable_other",
+      "rank": "00067dd1bf8982705e4fb31deff92541a951b38ef44a00b1a100ef1d53a8cc93"
+    },
+    {
+      "rcv_accession": "RCV000148488",
+      "variation_id": "161234",
+      "gene": "FBN1",
+      "stratum": "stable_other",
+      "rank": "000b0b3c1c6584120c69097610a5c93645370e265ff329713e191887b45e1bbf"
+    },
+    {
+      "rcv_accession": "RCV000200761",
+      "variation_id": "216723",
+      "gene": "RET",
+      "stratum": "stable_other",
+      "rank": "002763747f5016f0fe63588cc8a4dafd46f7d9b20d7a9bd4af72f935e3c793b5"
+    },
+    {
+      "rcv_accession": "RCV000076299",
+      "variation_id": "90798",
+      "gene": "MSH2",
+      "stratum": "stable_other",
+      "rank": "002b19c190df9a414c422fe2c7dfef0b704e218025e32a0f2fb7d3b1651ffdd2"
+    },
+    {
+      "rcv_accession": "RCV000115382",
+      "variation_id": "127563",
+      "gene": "MSH6",
+      "stratum": "stable_other",
+      "rank": "002f53823c029202c4f74302557b3d52ceac15da8000ecd3dc8846c0a86144e8"
+    }
+  ],
+  "pool_counts": {
+    "stable_pathogenic": 1645,
+    "new_conflict": 77,
+    "changed_nonconflict": 974,
+    "stable_other": 3599
+  },
+  "rejected": {
+    "not_germline_or_somatic_present": 1362,
+    "identity_mismatch": 113,
+    "gene_exclusion": 77
+  },
+  "selected_genes": {
+    "KCNH2": 2,
+    "KCNQ1": 2,
+    "APC": 2,
+    "TSC2": 1,
+    "MLH1": 2,
+    "ATP7B": 2,
+    "MEFV": 1,
+    "FBN1": 2,
+    "PAH": 1,
+    "MSH2": 2,
+    "HBB": 1,
+    "RET": 1,
+    "MSH6": 1
+  },
+  "inference_used_for_selection": false
+}

@@ -20,6 +20,10 @@ variant-trace-literature = "literature:main"
 variant-trace-investigate = "investigation_agent:main"
 variant-trace-audit = "audit_investigations:main"
 variant-trace-evaluate = "evaluate_reports:main"
+variant-trace-rubric-suite = "rubric_suite:main"
+variant-trace-rubric-evaluate = "evaluate_rubric_suite:main"
+variant-trace-separate-test = "separate_test:main"
+variant-trace-verify-citations = "verify_citation_repair:main"
 
 [tool.setuptools]
-py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review"]
+py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review", "rubric_suite", "evaluate_rubric_suite", "correct_reports", "prepare_separate_test", "separate_test", "evaluate_separate_test", "citation_inventory", "verify_citation_repair"]

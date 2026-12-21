@@ -1,0 +1,4028 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9871689">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000243.2(MEFV):c.306T&gt;C (p.Asp102=) AND Familial Mediterranean fever</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-29" ID="87685">
+    <ClinVarAccession Acc="RCV000030182" Version="1" Type="RCV" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal unknown</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9313515">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9313516">
+        <Attribute integerValue="77" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="36509">
+      <Measure Type="single nucleotide variant" ID="45171">
+        <Name>
+          <ElementValue Type="Preferred">NM_000243.2(MEFV):c.306T&gt;C (p.Asp102=)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.476312918809</Attribute>
+          <XRef DB="dbSNP" ID="224225" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.3894(G)</Attribute>
+          <XRef DB="dbSNP" ID="224225" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.306T&gt;C">LRG_190t1:c.306T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.277+1549T&gt;C">NM_001198536.1:c.277+1549T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.306T&gt;C">NM_000243.2:c.306T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.6866T&gt;C">LRG_190:g.6866T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.6866T&gt;C">NG_007871.1:g.6866T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.3254762A&gt;G" integerValue="38">NC_000016.10:g.3254762A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.3304762A&gt;G" integerValue="37">NC_000016.9:g.3304762A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Asp102=">LRG_190p1:p.Asp102=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Asp102=">NP_000234.1:p.Asp102=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_001198536.1:c.277+1549T&gt;C" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology" />
+          <XRef ID="NM_000243.2:c.306T&gt;C" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>16p13.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="3254762" stop="3254762" display_start="3254762" display_stop="3254762" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="3304762" stop="3304762" display_start="3304762" display_stop="3304762" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">Mediterranean fever</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MEFV</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="3242027" stop="3256626" display_start="3242027" display_stop="3256626" variantLength="14621" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="3292027" stop="3306626" display_start="3292027" display_stop="3306626" variantLength="14600" Strand="-" />
+          <XRef ID="4210" DB="Gene" />
+          <XRef Type="MIM" ID="608107" DB="OMIM" />
+          <XRef ID="HGNC:6998" DB="HGNC" />
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">10364520</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9288758</ID>
+        </Citation>
+        <XRef Type="rs" ID="224225" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000243.2(MEFV):c.306T&gt;C (p.Asp102=)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="647">
+      <Trait ID="1273" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Familial Mediterranean fever</ElementValue>
+          <XRef ID="Familial+Mediterranean+fever/2756" DB="Genetic Alliance" />
+          <XRef ID="6421" DB="Office of Rare Diseases" />
+          <XRef ID="12579009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">FAMILIAL MEDITERRANEAN FEVER, AUTOSOMAL RECESSIVE</ElementValue>
+          <XRef Type="MIM" ID="249100" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">POLYSEROSITIS, FAMILIAL PAROXYSMAL</ElementValue>
+          <XRef Type="MIM" ID="249100" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">POLYSEROSITIS, RECURRENT</ElementValue>
+          <XRef Type="MIM" ID="249100" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Familial Mediterranean Fever Type 1</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">FMF</ElementValue>
+          <XRef Type="MIM" ID="249100" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Familial Mediterranean fever (FMF) comprises two phenotypes: type 1 and type 2. FMF type 1 is characterized by recurrent short episodes of inflammation and serositis including fever, peritonitis, synovitis, pleuritis, and, rarely, pericarditis and meningitis. The symptoms and severity vary among affected individuals, sometimes even among members of the same family. Amyloidosis, which can lead to renal failure, is the most severe complication. FMF type 2 is characterized by amyloidosis as the first clinical manifestation of FMF in an otherwise asymptomatic individual.</Attribute>
+          <XRef ID="NBK1227" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000317682" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000320963" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327767" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501207" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501486" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000506386" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507864" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508733" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508985" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523787" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528905" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Infancy</Attribute>
+          <XRef ID="342" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="274">gain of function</Attribute>
+          <XRef ID="GTR000317682" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508733" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508985" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523787" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528905" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">&gt;1 / 1000</Attribute>
+          <XRef ID="342" DB="Orphanet" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301405</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Orphanet, 2013">
+          <URL>https://www.orpha.net/data/patho/Pro/en/Emergency_FamilialMediterraneanFever-enPro920.pdf</URL>
+          <CitationText>Orphanet, Familial Mediterranean fever, 2013</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="EMQN, 2012">
+          <ID Source="pmc">3500529</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="SHARE, 2015">
+          <ID Source="PubMed">25628446</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="Hentgen et al., 2013">
+          <ID Source="PubMed">23742958</ID>
+        </Citation>
+        <XRef ID="C0031069" DB="MedGen" />
+        <XRef ID="342" DB="Orphanet" />
+        <XRef Type="MIM" ID="249100" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="56996">
+    <ClinVarSubmissionID localKey="MEFV_306T_C_081610" submitter="LabCorp" title="MEFV:c.306T&gt;C and Familial Mediterranean Fever" />
+    <ClinVarAccession Acc="SCV000052846" Version="1" Type="SCV" OrgID="500026" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>benign</Description>
+    </ClinicalSignificance>
+    <CustomAssertionScore Type="QOD" Value="3" />
+    <CustomAssertionScore Type="aFXN" Value="NA" />
+    <CustomAssertionScore Type="pFXN" Value="1" />
+    <CustomAssertionScore Type="pbGP" Value="3" />
+    <CustomAssertionScore Type="tbGP" Value="NA" />
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal unknown</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/pttb9itm/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2177T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2230G&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.442G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>TGFBR2:c.455-4T&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>TGFBR2:c.263+7A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>FBN1:c.6997+17C&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>FBN1:c.1415G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>ATP7B:c.2866-13G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.3903+6C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.2855G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.2495A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.1366G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.1216T&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>ATP7B:c.3419T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1772T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2177T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.443A&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>CD40:c.-1T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1759+8C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1503C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1105C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.442G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1503C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1223G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1105C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2118G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2177T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2177T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2080A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2080A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1518C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1260+10C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1260+10C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2040G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.442G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.97G&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2177T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2080A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1530T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1428A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1422G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.942C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEFV:c.495C&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.414A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.1764G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.605G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEFV:c.2080A&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000243.2:c.306T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">p.Asp102Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous mutation</Attribute>
+          <XRef DB="Sequence Ontology" ID="SO:0001588" />
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MEFV</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">9288758</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10364520</ID>
+        </Citation>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Familial Mediterranean Fever</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">FMF</ElementValue>
+        </Symbol>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,246 @@
+{
+  "$defs": {
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "description": "old, new, or PMID:<number> returned by a tool",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "pointer": {
+          "description": "RFC 6901 pointer relative to the data object, e.g. /classification, NOT /data/classification",
+          "title": "Pointer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "pointer"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Claim": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "citations"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "MissingEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "item": {
+          "title": "Item",
+          "type": "string"
+        },
+        "effect": {
+          "enum": [
+            "blocks_review_decision",
+            "limits_appraisal_not_triage",
+            "not_relevant_to_decision"
+          ],
+          "title": "Effect",
+          "type": "string"
+        },
+        "next_action": {
+          "title": "Next Action",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "item",
+        "effect",
+        "next_action",
+        "citations"
+      ],
+      "title": "MissingEvidence",
+      "type": "object"
+    },
+    "PaperAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "pmid": {
+          "title": "Pmid",
+          "type": "string"
+        },
+        "relevance": {
+          "enum": [
+            "variant_specific",
+            "gene_or_disease_context",
+            "methodological",
+            "unclear"
+          ],
+          "title": "Relevance",
+          "type": "string"
+        },
+        "assessment": {
+          "$ref": "#/$defs/Claim"
+        }
+      },
+      "required": [
+        "pmid",
+        "relevance",
+        "assessment"
+      ],
+      "title": "PaperAssessment",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "rubric_version": {
+      "const": "1.0",
+      "title": "Rubric Version",
+      "type": "string"
+    },
+    "rcv_accession": {
+      "title": "Rcv Accession",
+      "type": "string"
+    },
+    "previous_classification": {
+      "title": "Previous Classification",
+      "type": "string"
+    },
+    "later_classification": {
+      "title": "Later Classification",
+      "type": "string"
+    },
+    "previous_assessment": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Previous Assessment",
+      "type": "array"
+    },
+    "evidence_changes": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Evidence Changes",
+      "type": "array"
+    },
+    "conflicting_or_weakening_evidence": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Conflicting Or Weakening Evidence",
+      "type": "array"
+    },
+    "uncertainties": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Uncertainties",
+      "type": "array"
+    },
+    "review_need": {
+      "enum": [
+        "review_warranted",
+        "no_clear_reason",
+        "cannot_determine"
+      ],
+      "title": "Review Need",
+      "type": "string"
+    },
+    "review_need_rationale": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Review Need Rationale",
+      "type": "array"
+    },
+    "evidence_coverage": {
+      "enum": [
+        "adequate_for_source_appraisal",
+        "important_gaps_remain"
+      ],
+      "title": "Evidence Coverage",
+      "type": "string"
+    },
+    "coverage_rationale": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Coverage Rationale",
+      "type": "array"
+    },
+    "change_alert": {
+      "title": "Change Alert",
+      "type": "boolean"
+    },
+    "change_alert_reason": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "minItems": 1,
+      "title": "Change Alert Reason",
+      "type": "array"
+    },
+    "missing_evidence": {
+      "items": {
+        "$ref": "#/$defs/MissingEvidence"
+      },
+      "title": "Missing Evidence",
+      "type": "array"
+    },
+    "paper_assessments": {
+      "items": {
+        "$ref": "#/$defs/PaperAssessment"
+      },
+      "title": "Paper Assessments",
+      "type": "array"
+    }
+  },
+  "required": [
+    "rubric_version",
+    "rcv_accession",
+    "previous_classification",
+    "later_classification",
+    "previous_assessment",
+    "evidence_changes",
+    "conflicting_or_weakening_evidence",
+    "uncertainties",
+    "review_need",
+    "review_need_rationale",
+    "evidence_coverage",
+    "coverage_rationale",
+    "change_alert",
+    "change_alert_reason",
+    "missing_evidence",
+    "paper_assessments"
+  ],
+  "title": "RubricInvestigation",
+  "type": "object"
+}

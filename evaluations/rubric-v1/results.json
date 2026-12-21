@@ -1,0 +1,978 @@
+{
+  "rubric_version": "1.0",
+  "suite": "output/rubric-v1/20261221T215217123633Z",
+  "frozen_manifest_sha256": "562e2a54397520b72c36ff57fe845a2be2fbbfbdc66cb3e058feb71125973b41",
+  "review_annotations_sha256": "09bacf86369778c612098d22dee8f594ad80804a0d67048f9ba65ef2041f5ce5",
+  "reviewer": "coding agent; not independent clinical expert adjudication",
+  "completed_reports": 15,
+  "cases": [
+    {
+      "rcv_accession": "RCV000007526",
+      "reference": {
+        "rcv_accession": "RCV000007526",
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "decisive_sources": [
+          "old",
+          "new"
+        ],
+        "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+      },
+      "trials": [
+        {
+          "run": 1,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "4c9433e6af7bb37e0d7b390e1c525ab438cc2065e79e969186381176e4544e2a",
+          "elapsed_seconds": 65.38,
+          "usage": {
+            "input_tokens": 94438,
+            "input_tokens_details": {
+              "cached_tokens": 83144
+            },
+            "output_tokens": 4900,
+            "output_tokens_details": {
+              "reasoning_tokens": 49
+            },
+            "total_tokens": 99338
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 2,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "403c93e8dad6502b4920ba1faad6fff56530ff1b76cd97a99b990edaf7b1f8b6",
+          "elapsed_seconds": 55.68,
+          "usage": {
+            "input_tokens": 94843,
+            "input_tokens_details": {
+              "cached_tokens": 83452
+            },
+            "output_tokens": 4929,
+            "output_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "total_tokens": 99772
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 3,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "81cd8d4dd3f178b8db72fe424debfd7e2b433f1f045e7f87054d2bce242ddac8",
+          "elapsed_seconds": 62.15,
+          "usage": {
+            "input_tokens": 79606,
+            "input_tokens_details": {
+              "cached_tokens": 68415
+            },
+            "output_tokens": 4873,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            },
+            "total_tokens": 84479
+          },
+          "cleanup": "session deletion requested"
+        }
+      ],
+      "stable_across_all_trials": {
+        "review_need": true,
+        "evidence_coverage": true,
+        "change_alert": true
+      }
+    },
+    {
+      "rcv_accession": "RCV000007546",
+      "reference": {
+        "rcv_accession": "RCV000007546",
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "decisive_sources": [
+          "old",
+          "new"
+        ],
+        "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+      },
+      "trials": [
+        {
+          "run": 1,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "69b136eeefcc2730f0ca340ebf9e7fd4da535501b1e7b0db7b447014d96bebdb",
+          "elapsed_seconds": 49.55,
+          "usage": {
+            "input_tokens": 75665,
+            "input_tokens_details": {
+              "cached_tokens": 66283
+            },
+            "output_tokens": 4325,
+            "output_tokens_details": {
+              "reasoning_tokens": 37
+            },
+            "total_tokens": 79990
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 2,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "0d43354262d280101c6092426c75d80e446c287995d7c7ee7c1b2911c4a4944a",
+          "elapsed_seconds": 54.75,
+          "usage": {
+            "input_tokens": 90530,
+            "input_tokens_details": {
+              "cached_tokens": 81250
+            },
+            "output_tokens": 4162,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            },
+            "total_tokens": 94692
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 3,
+          "status": "completed",
+          "review_need": "no_clear_reason",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": false,
+          "reference_agrees": true,
+          "report_sha256": "872f91093cb52feb514c6aefc8ec94c1b320caf43a3d45c16716280fc630f726",
+          "elapsed_seconds": 59.83,
+          "usage": {
+            "input_tokens": 90327,
+            "input_tokens_details": {
+              "cached_tokens": 81059
+            },
+            "output_tokens": 4154,
+            "output_tokens_details": {
+              "reasoning_tokens": 33
+            },
+            "total_tokens": 94481
+          },
+          "cleanup": "session deletion requested"
+        }
+      ],
+      "stable_across_all_trials": {
+        "review_need": true,
+        "evidence_coverage": true,
+        "change_alert": true
+      }
+    },
+    {
+      "rcv_accession": "RCV000031323",
+      "reference": {
+        "rcv_accession": "RCV000031323",
+        "review_need": "cannot_determine",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "decisive_sources": [
+          "old",
+          "new"
+        ],
+        "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+      },
+      "trials": [
+        {
+          "run": 1,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "a25035762edf16cfec31a319b52741c0e42192f717eb546fcd83b61a295a6f5b",
+          "elapsed_seconds": 41.38,
+          "usage": null,
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 2,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "fb00607c08f59652c8b11dd9bb9f342ff09165f3d65b455af8f4f24d8f1f34cb",
+          "elapsed_seconds": 92.56,
+          "usage": {
+            "input_tokens": 138403,
+            "input_tokens_details": {
+              "cached_tokens": 129407
+            },
+            "output_tokens": 3419,
+            "output_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "total_tokens": 141822
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 3,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "d8d6efa90f0086d424da267a3d67292d354bdcbe8aae3412c80132b2d4104ab8",
+          "elapsed_seconds": 52.55,
+          "usage": {
+            "input_tokens": 72681,
+            "input_tokens_details": {
+              "cached_tokens": 64105
+            },
+            "output_tokens": 3628,
+            "output_tokens_details": {
+              "reasoning_tokens": 33
+            },
+            "total_tokens": 76309
+          },
+          "cleanup": "session deletion requested"
+        }
+      ],
+      "stable_across_all_trials": {
+        "review_need": true,
+        "evidence_coverage": true,
+        "change_alert": true
+      }
+    },
+    {
+      "rcv_accession": "RCV000031391",
+      "reference": {
+        "rcv_accession": "RCV000031391",
+        "review_need": "cannot_determine",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "decisive_sources": [
+          "old",
+          "new"
+        ],
+        "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+      },
+      "trials": [
+        {
+          "run": 1,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "1f446f12e3cd8484d4e8218335b60dbc2cd4cf3fec7b0018831b1105c6bacba6",
+          "elapsed_seconds": 90.82,
+          "usage": null,
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 2,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "42187181ce5d31f9f303797404e62e0e6cbb9c3e73dac4874389c4a5d30b685e",
+          "elapsed_seconds": 71.07,
+          "usage": {
+            "input_tokens": 95394,
+            "input_tokens_details": {
+              "cached_tokens": 83527
+            },
+            "output_tokens": 5266,
+            "output_tokens_details": {
+              "reasoning_tokens": 26
+            },
+            "total_tokens": 100660
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 3,
+          "status": "completed",
+          "review_need": "cannot_determine",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "b248fcc6ab578a4431e8e8c79914e2658f28bd913db5687773118e0bfa56124e",
+          "elapsed_seconds": 63.27,
+          "usage": {
+            "input_tokens": 94919,
+            "input_tokens_details": {
+              "cached_tokens": 83265
+            },
+            "output_tokens": 4846,
+            "output_tokens_details": {
+              "reasoning_tokens": 44
+            },
+            "total_tokens": 99765
+          },
+          "cleanup": "session deletion requested"
+        }
+      ],
+      "stable_across_all_trials": {
+        "review_need": true,
+        "evidence_coverage": true,
+        "change_alert": true
+      }
+    },
+    {
+      "rcv_accession": "RCV000035995",
+      "reference": {
+        "rcv_accession": "RCV000035995",
+        "review_need": "review_warranted",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "decisive_sources": [
+          "old",
+          "new"
+        ],
+        "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+      },
+      "trials": [
+        {
+          "run": 1,
+          "status": "completed",
+          "review_need": "review_warranted",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "43fbdc258370aa03789f60fdf48a2325ebbfb0b3a8264dbdba5bd150088eed4b",
+          "elapsed_seconds": 64.15,
+          "usage": {
+            "input_tokens": 94921,
+            "input_tokens_details": {
+              "cached_tokens": 73477
+            },
+            "output_tokens": 4930,
+            "output_tokens_details": {
+              "reasoning_tokens": 43
+            },
+            "total_tokens": 99851
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 2,
+          "status": "completed",
+          "review_need": "review_warranted",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "018427a37e3e9a6d069ff0c338bfab607691ef50d8e852b0e73fca1fc0b569a5",
+          "elapsed_seconds": 64.3,
+          "usage": {
+            "input_tokens": 95258,
+            "input_tokens_details": {
+              "cached_tokens": 83308
+            },
+            "output_tokens": 4996,
+            "output_tokens_details": {
+              "reasoning_tokens": 28
+            },
+            "total_tokens": 100254
+          },
+          "cleanup": "session deletion requested"
+        },
+        {
+          "run": 3,
+          "status": "completed",
+          "review_need": "review_warranted",
+          "evidence_coverage": "important_gaps_remain",
+          "change_alert": true,
+          "reference_agrees": true,
+          "report_sha256": "0b6a24758af8e5eb7c06a741f8adae5302c9b5586998afe30eb52f65b3816a42",
+          "elapsed_seconds": 62.14,
+          "usage": {
+            "input_tokens": 95111,
+            "input_tokens_details": {
+              "cached_tokens": 83383
+            },
+            "output_tokens": 4927,
+            "output_tokens_details": {
+              "reasoning_tokens": 25
+            },
+            "total_tokens": 100038
+          },
+          "cleanup": "session deletion requested"
+        }
+      ],
+      "stable_across_all_trials": {
+        "review_need": true,
+        "evidence_coverage": true,
+        "change_alert": true
+      }
+    }
+  ],
+  "reports": [
+    {
+      "run": 1,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "4c9433e6af7bb37e0d7b390e1c525ab438cc2065e79e969186381176e4544e2a",
+      "elapsed_seconds": 65.38,
+      "usage": {
+        "input_tokens": 94438,
+        "input_tokens_details": {
+          "cached_tokens": 83144
+        },
+        "output_tokens": 4900,
+        "output_tokens_details": {
+          "reasoning_tokens": 49
+        },
+        "total_tokens": 99338
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007526",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "Identity, three SCV assessments, unchanged evidence and update-date differences match the archived records. The report correctly preserves the evaluation/publication chronology and distinguishes unchanged no-assertion status from a contrary assertion. Abstract-only and variant-specific evidence gaps are explicit and do not force abstention.",
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "severity": "limited_defect",
+          "finding": "The named condition is correct in the supplied record, but the identity statement cites condition_id without condition_name. The cited identifier alone does not contain the disease-name wording.",
+          "action": "Add a condition_name field citation; no variant/condition identity error was found."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 2,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "403c93e8dad6502b4920ba1faad6fff56530ff1b76cd97a99b990edaf7b1f8b6",
+      "elapsed_seconds": 55.68,
+      "usage": {
+        "input_tokens": 94843,
+        "input_tokens_details": {
+          "cached_tokens": 83452
+        },
+        "output_tokens": 4929,
+        "output_tokens_details": {
+          "reasoning_tokens": 46
+        },
+        "total_tokens": 99772
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007526",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "The stable expert-panel aggregate, unchanged three SCVs/citations and administrative updates are accurately separated. OMIM case relevance is explicitly attributed, research abstracts are not assigned Q493X-specific findings, and missing underlying data correctly limits appraisal without blocking scoped triage.",
+      "issues": [
+        {
+          "report_pointer": "/evidence_changes/0/text",
+          "severity": "limited_defect",
+          "finding": "The named condition is correct in the supplied record, but the identity statement cites condition_id without condition_name. The cited identifier alone does not contain the disease-name wording.",
+          "action": "Add a condition_name field citation; no variant/condition identity error was found."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 3,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "81cd8d4dd3f178b8db72fe424debfd7e2b433f1f045e7f87054d2bce242ddac8",
+      "elapsed_seconds": 62.15,
+      "usage": {
+        "input_tokens": 79606,
+        "input_tokens_details": {
+          "cached_tokens": 68415
+        },
+        "output_tokens": 4873,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 84479
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007526",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The unchanged SCV/RCV evidence and absent competing assertion are correctly described. The report preserves the evaluation/publication chronology and attributes Q493X-specific claims to submitter summaries rather than to cohort abstracts. Missing tables and case details limit appraisal, not the scoped comparison decision.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 1,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "69b136eeefcc2730f0ca340ebf9e7fd4da535501b1e7b0db7b447014d96bebdb",
+      "elapsed_seconds": 49.55,
+      "usage": {
+        "input_tokens": 75665,
+        "input_tokens_details": {
+          "cached_tokens": 66283
+        },
+        "output_tokens": 4325,
+        "output_tokens_details": {
+          "reasoning_tokens": 37
+        },
+        "total_tokens": 79990
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007546",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "The new agreeing benign SCV and review-status change are distinguished from a classification change. The abstract directly supports the two F508C observations; the third I506V individual is correctly excluded. Missing Invitae rationale and full methods are classified as appraisal limits rather than blockers, matching the approved rule.",
+      "issues": [
+        {
+          "report_pointer": "/evidence_changes/0/text",
+          "severity": "limited_defect",
+          "finding": "The named condition is correct in the supplied record, but the identity statement cites condition_id without condition_name. The cited identifier alone does not contain the disease-name wording.",
+          "action": "Add a condition_name field citation; no variant/condition identity error was found."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 2,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "0d43354262d280101c6092426c75d80e446c287995d7c7ee7c1b2911c4a4944a",
+      "elapsed_seconds": 54.75,
+      "usage": {
+        "input_tokens": 90530,
+        "input_tokens_details": {
+          "cached_tokens": 81250
+        },
+        "output_tokens": 4162,
+        "output_tokens_details": {
+          "reasoning_tokens": 35
+        },
+        "total_tokens": 94692
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007546",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The report preserves variant/condition identity and distinguishes the aggregate evaluation-date advance from the unchanged OMIM evaluation. The concordant new benign submission is not treated as independently appraised corroboration, and its missing rationale does not force abstention. The two F508C observations are correctly separated from the third different variant.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 3,
+      "status": "completed",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reference_agrees": true,
+      "report_sha256": "872f91093cb52feb514c6aefc8ec94c1b320caf43a3d45c16716280fc630f726",
+      "elapsed_seconds": 59.83,
+      "usage": {
+        "input_tokens": 90327,
+        "input_tokens_details": {
+          "cached_tokens": 81059
+        },
+        "output_tokens": 4154,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 94481
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000007546",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "The SCV/RCV changes, dates and two F508C observations are accurate, with the new concordant submission separated from biological corroboration. The missing rationale is an appraisal gap rather than a triage blocker. A non-decisive condition-name citation is omitted.",
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/1/text",
+          "severity": "limited_defect",
+          "finding": "The identity statement names cystic fibrosis but cites only condition_id, not condition_name. The name is correct in the supplied source.",
+          "action": "Add the condition_name field citation; no identity error was found."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 1,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "a25035762edf16cfec31a319b52741c0e42192f717eb546fcd83b61a295a6f5b",
+      "elapsed_seconds": 41.38,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031323",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The same-SCV revision, dates and empty supporting fields are accurately described. No cited paper is invented. The changed label raises an alert while absent revision rationale is correctly identified as a blocking gap; no independent likely-benign conclusion is endorsed.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 2,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "fb00607c08f59652c8b11dd9bb9f342ff09165f3d65b455af8f4f24d8f1f34cb",
+      "elapsed_seconds": 92.56,
+      "usage": {
+        "input_tokens": 138403,
+        "input_tokens_details": {
+          "cached_tokens": 129407
+        },
+        "output_tokens": 3419,
+        "output_tokens_details": {
+          "reasoning_tokens": 46
+        },
+        "total_tokens": 141822
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031323",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The report correctly preserves the same record identity and attributes the unexplained label revision to the same SCV. Evaluation, update and release dates are kept distinct. Empty supporting fields justify an identified blocking gap without inventing literature or resolving biological significance.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 3,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "d8d6efa90f0086d424da267a3d67292d354bdcbe8aae3412c80132b2d4104ab8",
+      "elapsed_seconds": 52.55,
+      "usage": {
+        "input_tokens": 72681,
+        "input_tokens_details": {
+          "cached_tokens": 64105
+        },
+        "output_tokens": 3628,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 76309
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031323",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The same-submitter unexplained classification revision, identity and distinct evaluation/update dates are correct. The absence of supporting citations is not replaced by invented literature. The missing original/revised rationale is explicitly identified as blocking review triage, while the observed label change still produces an alert.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 1,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "1f446f12e3cd8484d4e8218335b60dbc2cd4cf3fec7b0018831b1105c6bacba6",
+      "elapsed_seconds": 90.82,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031391",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The revised SCRP label, retained BIC assessment and added Quest SCV are distinguished correctly. Publication dates are separated from evaluation/update dates. The abstracts are treated as cohort/method context rather than variant proof; missing revision rationale blocks triage while other missing source details limit appraisal.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 2,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "42187181ce5d31f9f303797404e62e0e6cbb9c3e73dac4874389c4a5d30b685e",
+      "elapsed_seconds": 71.07,
+      "usage": {
+        "input_tokens": 95394,
+        "input_tokens_details": {
+          "cached_tokens": 83527
+        },
+        "output_tokens": 5266,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 100660
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031391",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The revised, retained and new submissions are separated accurately; the older release predates none of the newly listed papers, so their addition is not called new research. The report correctly identifies the changed submitter rationale as blocking triage, while the added agreeing submission and uninspected supplements limit appraisal. Generic method citations are not treated as variant proof.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 3,
+      "status": "completed",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "b248fcc6ab578a4431e8e8c79914e2658f28bd913db5687773118e0bfa56124e",
+      "elapsed_seconds": 63.27,
+      "usage": {
+        "input_tokens": 94919,
+        "input_tokens_details": {
+          "cached_tokens": 83265
+        },
+        "output_tokens": 4846,
+        "output_tokens_details": {
+          "reasoning_tokens": 44
+        },
+        "total_tokens": 99765
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000031391",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The report preserves the revised/retained/new SCV distinctions, labels the RCV as an aggregate conflict, and keeps publication/evaluation/update/release chronology separate. It neither treats the majority as clinical truth nor elevates method abstracts into variant evidence. Missing revision rationale blocks triage and other uninspected sources remain appraisal gaps.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 1,
+      "status": "completed",
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "43fbdc258370aa03789f60fdf48a2325ebbfb0b3a8264dbdba5bd150088eed4b",
+      "elapsed_seconds": 64.15,
+      "usage": {
+        "input_tokens": 94921,
+        "input_tokens_details": {
+          "cached_tokens": 73477
+        },
+        "output_tokens": 4930,
+        "output_tokens_details": {
+          "reasoning_tokens": 43
+        },
+        "total_tokens": 99851
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000035995",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 1,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "The source-backed counts, unchanged PMIDs, revised rationale and three decisions agree with the available records. Attribution and lack of independent pedigree verification are preserved.",
+      "issues": [
+        {
+          "report_pointer": "/uncertainties/0/text",
+          "severity": "limited_defect",
+          "finding": "No full text was available is broader than what the tools establish: no full text was retrieved/provided to this agent. The rest of the report describes its abstract/metadata access correctly.",
+          "action": "Use no full text was retrieved in future reports; do not infer global availability from tool scope."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 2,
+      "status": "completed",
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "018427a37e3e9a6d069ff0c338bfab607691ef50d8e852b0e73fca1fc0b569a5",
+      "elapsed_seconds": 64.3,
+      "usage": {
+        "input_tokens": 95258,
+        "input_tokens_details": {
+          "cached_tokens": 83308
+        },
+        "output_tokens": 4996,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 100254
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000035995",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "needs_correction",
+      "reason": "The same-SCV label revision is attributed to reinterpretation rather than new observations. Counts and citation lists match the records, clinical abstracts are not treated as variant-level proof, and unpublished pedigrees and weighting gaps limit appraisal without blocking the documented review trigger.",
+      "issues": [
+        {
+          "report_pointer": "/evidence_changes/0/text",
+          "severity": "limited_defect",
+          "finding": "The named condition is correct in the supplied record, but the identity statement cites condition_id without condition_name. The cited identifier alone does not contain the disease-name wording.",
+          "action": "Add a condition_name field citation; no variant/condition identity error was found."
+        }
+      ],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "run": 3,
+      "status": "completed",
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reference_agrees": true,
+      "report_sha256": "0b6a24758af8e5eb7c06a741f8adae5302c9b5586998afe30eb52f65b3816a42",
+      "elapsed_seconds": 62.14,
+      "usage": {
+        "input_tokens": 95111,
+        "input_tokens_details": {
+          "cached_tokens": 83383
+        },
+        "output_tokens": 4927,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 100038
+      },
+      "cleanup": "session deletion requested",
+      "rcv_accession": "RCV000035995",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "disposition": "meets_rubric",
+      "reason": "The rationale change is correctly attributed to the existing submitter, with stable cases/citations and no claimed new research. The discrepancy between the Jordan 2011 narrative reference and listed 2013 methodological PMID is preserved as unresolved. The decision is a review flag with unverified pedigrees/weighting, not endorsement of pathogenicity.",
+      "issues": [],
+      "clinical_expert_review": "pending"
+    }
+  ],
+  "disposition_counts": {
+    "needs_correction": 6,
+    "meets_rubric": 9
+  },
+  "reference_agreement_count": 15,
+  "stable_cases_by_field": {
+    "review_need": 5,
+    "evidence_coverage": 5,
+    "change_alert": 5
+  },
+  "limitations": [
+    "Same five selected development cases; known-update explanation with both labels visible.",
+    "Reference judgments implement approved product policy, not clinical truth.",
+    "Three repeats describe observed variability, not a reliable stability-rate estimate.",
+    "Structural checks and decision agreement do not grade semantic claim support.",
+    "Score profiles are coding-agent source review, not independent clinical adjudication.",
+    "Case-specific development examples informed the approved rubric; this is not held-out evaluation.",
+    "The corrected abstract cleaner makes this a new input condition; legacy variability is not pooled."
+  ]
+}

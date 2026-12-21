@@ -1,0 +1,400 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9871470">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.-80T&gt;A AND beta Thalassemia</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-29" ID="87465">
+    <ClinVarAccession Acc="RCV000029962" Version="1" Type="RCV" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>4</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9313141">
+        <Attribute integerValue="6" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9313142">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15467">
+      <Measure Type="single nucleotide variant" ID="30506">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.-80T&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding" Change="c.-80T&gt;A">HBB:c.-80T&gt;A</Attribute>
+          <XRef ID="765" DB="HBVAR" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.-50-30T&gt;A">NM_000518.4:c.-50-30T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.-80T&gt;A">NM_000518.4:c.-80T&gt;A</Attribute>
+          <XRef ID="GTR000500319" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.70515T&gt;A">NG_000007.3:g.70515T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.5227101A&gt;T" integerValue="38">NC_000011.10:g.5227101A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.5248331A&gt;T" integerValue="37">NC_000011.9:g.5248331A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">2KB upstream variant</Attribute>
+          <XRef ID="SO:0001636" DB="Sequence Ontology" />
+          <XRef ID="NM_000518.4:c.-80T&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">-30T-A</Attribute>
+          <XRef Type="Allelic variant" ID="141900.0377" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227101" stop="5227101" display_start="5227101" display_stop="5227101" variantLength="1" referenceAllele="A" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248331" stop="5248331" display_start="5248331" display_stop="5248331" variantLength="1" referenceAllele="A" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225465" stop="5227070" display_start="5225465" display_stop="5227070" variantLength="1606" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-" />
+          <XRef ID="3043" DB="Gene" />
+          <XRef Type="MIM" ID="141900" DB="OMIM" />
+          <XRef ID="HGNC:4827" DB="HGNC" />
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">3382401</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16311287</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20704537</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1917531</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1390250</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20854126</ID>
+        </Citation>
+        <XRef Type="Allelic variant" ID="141900.0377" DB="OMIM" />
+        <XRef Type="rs" ID="33980857" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.-80T&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4697">
+      <Trait ID="11970" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">beta Thalassemia</ElementValue>
+          <XRef ID="Beta+Thalassemia/814" DB="Genetic Alliance" />
+          <XRef ID="65959000" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">BTHAL</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Beta-thalassemia (β-thalassemia) is characterized by reduced synthesis of the hemoglobin subunit beta (hemoglobin beta chain) that results in microcytic hypochromic anemia, an abnormal peripheral blood smear with nucleated red blood cells, and reduced amounts of hemoglobin A (HbA) on hemoglobin analysis. Individuals with thalassemia major have severe anemia and hepatosplenomegaly; they usually come to medical attention within the first two years of life. Without treatment, affected children have severe failure to thrive and shortened life expectancy. Treatment with a regular transfusion program and chelation therapy, aimed at reducing transfusion iron overload, allows for normal growth and development and may improve the overall prognosis. Individuals with thalassemia intermedia present later and have milder anemia that only rarely requires transfusion. These individuals are at risk for iron overload secondary to increased intestinal absorption of iron as a result of ineffective erythropoiesis.</Attribute>
+          <XRef ID="NBK1426" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000246652" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000260581" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000333102" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500013" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500229" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501386" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501908" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501909" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501910" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508856" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515560" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520044" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520115" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521590" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000260581" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000333102" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500229" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501386" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501908" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501909" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501910" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508856" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515560" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520044" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520115" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521590" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="848" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">Beta-thalassemia is one of the most common autosomal recessive disorders worldwide.
+10% depending on the studied population</Attribute>
+          <Citation Type="general">
+            <ID Source="PubMed">20098328</ID>
+          </Citation>
+          <XRef ID="GTR000508856" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301599</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACOG, 2007">
+          <ID Source="PubMed">8735302</ID>
+        </Citation>
+        <XRef ID="C0005283" DB="MedGen" />
+        <XRef ID="848" DB="Orphanet" />
+        <XRef Type="MIM" ID="613985" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="56767">
+    <ClinVarSubmissionID localKey="HBB_-80T_A_110910" submitter="LabCorp" title="HBB:c.-80T&gt;A and Beta Thalassemia" />
+    <ClinVarAccession Acc="SCV000052617" Version="1" Type="SCV" OrgID="500026" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>pathogenic</Description>
+    </ClinicalSignificance>
+    <CustomAssertionScore Type="QOD" Value="-3" />
+    <CustomAssertionScore Type="aFXN" Value="NA" />
+    <CustomAssertionScore Type="pFXN" Value="0" />
+    <CustomAssertionScore Type="pbGP" Value="NA" />
+    <CustomAssertionScore Type="tbGP" Value="-3" />
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal recessive</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/pttb9itm/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">3382401</ID>
+        </Citation>
+        <Comment>Clinically severe Hb-Lepore BTHAL; The Lepore globin gene results from a "crossover" between the delta and beta globin gene loci; father was a carrier of this variant; mother was a carrier of the Lepore allele; from text: "One can assume that only DNA from the B-thal chromosome of the propositus was amplified because the second chromosome is characterized by a large deletion of 7 kb involving the 3' end of the 6-globin gene, the intergenic region, and the 5' end of the B-globin gene."</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+        <Citation Type="general">
+          <ID Source="PubMed">3382401</ID>
+        </Citation>
+        <Comment>BTHAL Intermedia; only mother was genotyped and expectedly, she was a het for the variant.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">3382401</ID>
+        </Citation>
+        <Comment>BTHAL; not specified whether Intermedia or Major; Compound het with IVS1-110G&gt;A</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+        <Citation Type="general">
+          <ID Source="PubMed">1917531</ID>
+        </Citation>
+        <Comment>BTHAL Major</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>Homozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>HBB:c.315+16G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>HBB:c.315+16G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>HBB:c.316-185C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>HBB:c.93-21G&gt;A</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>HBB:c.9T&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>HBB:c.316-185C&gt;T</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>HBB:c.315+16G&gt;C</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="HGVS" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Description">5' or 3' of coding region</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">1917531</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1390250</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3382401</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20854126</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16311287</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20704537</ID>
+        </Citation>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta Thalassemia</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">BTHAL</ElementValue>
+        </Symbol>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

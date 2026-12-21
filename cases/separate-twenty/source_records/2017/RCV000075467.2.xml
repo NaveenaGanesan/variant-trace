@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16954738">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000249.3(MLH1):c.1990-1G&gt;A AND Lynch syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-12-18" DateLastUpdated="2016-12-19" ID="187654">
+    <ClinVarAccession Acc="RCV000075467" Version="2" Type="RCV" DateUpdated="2016-12-19" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2013-09-05">
+      <ReviewStatus>reviewed by expert panel</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="16104587">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="89985">
+      <Measure Type="single nucleotide variant" ID="95459">
+        <Name>
+          <ElementValue Type="Preferred">NM_000249.3(MLH1):c.1990-1G&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.1990-1G&gt;A" Accession="LRG_216t1" Type="HGVS, coding, LRG">LRG_216t1:c.1990-1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1896+1220G&gt;A" Accession="NM_001258271" Version="1" Type="HGVS, coding, RefSeq">NM_001258271.1:c.1896+1220G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1990-1G&gt;A" Accession="NM_000249" Version="3" Type="HGVS, coding, RefSeq">NM_000249.3:c.1990-1G&gt;A</Attribute>
+          <XRef ID="c.1990-1G&gt;A" DB="InSiGHT" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.60554G&gt;A" Accession="LRG_216" Type="HGVS, genomic, LRG">LRG_216:g.60554G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.60554G&gt;A" Accession="NG_007109" Version="2" Type="HGVS, genomic, RefSeqGene">NG_007109.2:g.60554G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.37048903G&gt;A" Accession="NC_000003" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000003.12:g.37048903G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.37090394G&gt;A" Accession="NC_000003" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000003.11:g.37090394G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_001258271.1:c.1896+1220G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice acceptor variant</Attribute>
+          <XRef ID="SO:0001574" DB="Sequence Ontology" />
+          <XRef ID="NM_000249.3:c.1990-1G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>3p22.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="37048903" stop="37048903" display_start="37048903" display_stop="37048903" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="37090394" stop="37090394" display_start="37090394" display_stop="37090394" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">mutL homolog 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MLH1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-16" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=MLH1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-16" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=MLH1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="36993350" stop="37050846" display_start="36993350" display_stop="37050846" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="37034840" stop="37092336" display_start="37034840" display_stop="37092336" variantLength="57497" Strand="+" />
+          <XRef ID="4292" DB="Gene" />
+          <XRef Type="MIM" ID="120436" DB="OMIM" />
+          <XRef ID="HGNC:7127" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="267607884" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000249.3(MLH1):c.1990-1G&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="8777">
+      <Trait ID="14688" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Lynch syndrome</ElementValue>
+          <XRef ID="2622" DB="GeneTests" />
+          <XRef ID="Hereditary+Non-Polyposis+Colorectal+Cancer+%28HNPCC%29/3371" DB="Genetic Alliance" />
+          <XRef ID="lynch-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="9905" DB="Office of Rare Diseases" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hereditary nonpolyposis colon cancer</ElementValue>
+          <XRef ID="315058005" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HNPCC</ElementValue>
+          <XRef ID="9905" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Lynch syndrome, caused by a germline pathogenic variant in a mismatch repair gene and associated with tumors exhibiting microsatellite instability (MSI), is characterized by an increased risk for colon cancer and cancers of the endometrium, ovary, stomach, small intestine, hepatobiliary tract, urinary tract, brain, and skin. In individuals with Lynch syndrome the following life time risks for cancer are seen: 52%-82% for colorectal cancer (mean age at diagnosis 44-61 years); 25%-60% for endometrial cancer in women (mean age at diagnosis 48-62 years); 6% to 13% for gastric cancer (mean age at diagnosis 56 years); and 4%-12% for ovarian cancer (mean age at diagnosis 42.5 years; approximately 30% are diagnosed before age 40 years). The risk for other Lynch syndrome-related cancers is lower, though substantially increased over general population rates.</Attribute>
+          <XRef ID="NBK1211" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000316595" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319924" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319925" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319926" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000320555" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321105" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000322202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324168" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324623" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324933" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324934" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324935" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327771" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000328925" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330658" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330659" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330661" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000332420" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000332519" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500307" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500380" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500601" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500602" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500603" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500787" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501124" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501798" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502979" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508571" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508787" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508788" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508789" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508790" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508791" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508792" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508793" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508794" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508795" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508796" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508797" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508798" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508803" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509044" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509350" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509351" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509789" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511148" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512828" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515773" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515774" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515821" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518997" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518998" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518999" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519000" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519150" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519254" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519255" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520080" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520392" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520867" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520868" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520871" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522224" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522225" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527981" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527983" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527984" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530028" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530120" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551450" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551459" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551461" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551463" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551464" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552184" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552440" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000316595" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321105" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000322202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324168" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000332519" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512828" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515773" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515774" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515821" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518997" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518998" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518999" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519000" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519150" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519254" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519255" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520080" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520392" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520867" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520868" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520871" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522224" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522225" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527981" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527983" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527984" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530028" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530120" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551450" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551459" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551461" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551463" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551464" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552184" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552440" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MIM number to be excluded" integerValue="120435" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">colorectal_cancer_hereditary_nonpolyposis_type_1</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301390</ID>
+          <ID Source="BookShelf">NBK1211</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="EGAPP, 2009">
+          <ID Source="pmc">2743612</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCRS, 2001">
+          <ID Source="PubMed">11598466</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="Suggested Reading" Abbrev="AMA/NCHPEG, 2012">
+          <URL>http://www.nchpeg.org/documents/crc/11-0456%20Fact%20sheets%20(MSI%20and%20IHC%20testing).pdf</URL>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="SGO, 2014">
+          <URL>https://www.sgo.org/clinical-practice/guidelines/screening-for-lynch-syndrome-in-endometrial-cancer</URL>
+          <CitationText>Society of Gynecologic Oncology (SGO) Clinical Practice Statement: Screening for Lynch Syndrome in Endometrial Cancer</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="MSTF, 2014">
+          <ID Source="PubMed">25070057</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO, 2014">
+          <ID Source="PubMed">24493721</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CAPS, 2013">
+          <ID Source="pmc">3585492</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="MSTF, 2014">
+          <ID Source="PubMed">25003300</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO/ESMO, 2015">
+          <ID Source="PubMed">25452455</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2014">
+          <ID Source="PubMed">24310308</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="Mork et al., 2015">
+          <ID Source="PubMed">25711197</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Dutch SCG, 2013">
+          <ID Source="PubMed">23535968</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="Mallorca group, 2013">
+          <ID Source="PubMed">23408351</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C1333990" DB="MedGen" />
+        <XRef Type="Phenotypic series" ID="PS120435" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="185312">
+    <ClinVarSubmissionID localKey="c.1990-1G&gt;A" submitter="InSiGHT" submitterDate="2013-12-18" />
+    <ClinVarAccession Acc="SCV000106465" Version="2" Type="SCV" OrgID="500189" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2013-09-05">
+      <ReviewStatus>reviewed by expert panel</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Comment>Multifactorial likelihood analysis posterior probability &gt;0.99</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="InSiGHT" ID="c.1990-1G&gt;A" URL="https://googledrive.com/host/0B8HVsr5izQxJUi1XTzEtWFlRc00/index.html?gene=MLH1&amp;variant=c.1990-1G%3EA" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Guidelines v1.9</Attribute>
+      <Citation Type="general">
+        <URL>https://docs.google.com/file/d/0B3JL6rP6JzhoN2EydHRVMEI1UGs/edit?pli=1</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000249.3:c.1990-1G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MLH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Lynch Syndrome</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+    <Comment>Classified with v1.9 guidelines: https://docs.google.com/file/d/0B3JL6rP6JzhoN2EydHRVMEI1UGs</Comment>
+  </ClinVarAssertion>
+</ClinVarSet>
+

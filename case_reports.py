@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from clinvar_archive import digest, normalize, write_json
+from citation_inventory import citation_inventory
 from variant_trace import FIELDS, compare, provenance, read_snapshot
 import xml.etree.ElementTree as ET
 
@@ -48,7 +49,7 @@ def verify_record(directory, row):
 
 
 def pmids(record):
-    return set(record["variant_pmids"]) | {p for s in record["submissions"] for p in s["pmids"]}
+    return {entry["pmid"] for entry in citation_inventory(record)}
 
 
 def build(directory):

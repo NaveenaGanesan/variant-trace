@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9840433">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000038.5(APC):c.6857C&gt;T (p.Ala2286Val) AND Familial adenomatous polyposis 1</Title>
+  <ReferenceClinVarAssertion DateCreated="2014-06-14" DateLastUpdated="2015-12-21" ID="287658">
+    <ClinVarAccession Acc="RCV000122796" Version="2" Type="RCV" DateUpdated="2015-12-21" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-05-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9283695">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="127315">
+      <Measure Type="single nucleotide variant" ID="132772">
+        <Name>
+          <ElementValue Type="Preferred">NM_000038.5(APC):c.6857C&gt;T (p.Ala2286Val)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0002(T)</Attribute>
+          <XRef DB="dbSNP" ID="200587641" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.6803C&gt;T">NM_001127511.2:c.6803C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.6857C&gt;T">NM_000038.5:c.6857C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.6857C&gt;T">NM_001127510.2:c.6857C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.154931C&gt;T">LRG_130:g.154931C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.154931C&gt;T">NG_008481.4:g.154931C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.112842451C&gt;T" integerValue="38">NC_000005.10:g.112842451C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.112178148C&gt;T" integerValue="37">NC_000005.9:g.112178148C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.A2286V:GCC&gt;GTC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.A2286V</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Ala2286Val">LRG_130p1:p.Ala2286Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Ala2286Val">LRG_130p2:p.Ala2286Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Ala2268Val">NP_001120983.2:p.Ala2268Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Ala2286Val">NP_000029.2:p.Ala2286Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Ala2286Val">NP_001120982.1:p.Ala2286Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000038.5:c.6857C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A2268V</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A2286V</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>5q22.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="5" Accession="NC_000005.10" start="112842451" stop="112842451" display_start="112842451" display_stop="112842451" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="5" Accession="NC_000005.9" start="112178148" stop="112178148" display_start="112178148" display_stop="112178148" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">adenomatous polyposis coli</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">APC</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=APC</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=APC</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="5" Accession="NC_000005.10" start="112707504" stop="112846238" display_start="112707504" display_stop="112846238" variantLength="138735" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="5" Accession="NC_000005.9" start="112043201" stop="112181935" display_start="112043201" display_stop="112181935" variantLength="138735" Strand="+" />
+          <XRef ID="324" DB="Gene" />
+          <XRef Type="MIM" ID="611731" DB="OMIM" />
+          <XRef ID="HGNC:583" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="200587641" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000038.5(APC):c.6857C&gt;T (p.Ala2286Val)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6265">
+      <Trait ID="15929" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Familial adenomatous polyposis 1</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">POLYPOSIS, ADENOMATOUS INTESTINAL</ElementValue>
+          <XRef Type="MIM" ID="175100" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">FAMILIAL ADENOMATOUS POLYPOSIS 1, ATTENUATED</ElementValue>
+          <XRef Type="Allelic variant" ID="611731.0021" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0028" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0034" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0035" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0036" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0038" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0042" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0043" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="611731.0049" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">APC-Associated Polyposis Conditions</ElementValue>
+          <XRef ID="NBK1345" DB="GeneReviews" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">FAP1</ElementValue>
+          <XRef Type="MIM" ID="175100" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">APC-associated polyposis conditions include: familial adenomatous polyposis (FAP), attenuated FAP, Gardner syndrome, and Turcot syndrome. FAP is a colon cancer predisposition syndrome in which hundreds to thousands of precancerous colonic polyps develop, beginning, on average, at age 16 years (range 7-36 years). By age 35 years, 95% of individuals with FAP have polyps; without colectomy, colon cancer is inevitable. The mean age of colon cancer diagnosis in untreated individuals is 39 years (range 34-43 years). Extracolonic manifestations are variably present and include: polyps of the gastric fundus and duodenum, osteomas, dental anomalies, congenital hypertrophy of the retinal pigment epithelium (CHRPE), soft tissue tumors, desmoid tumors, and associated cancers. Attenuated FAP is characterized by a significant risk for colon cancer but fewer colonic polyps (average of 30), more proximally located polyps, and diagnosis of colon cancer at a later age; management may be substantially different. Gardner syndrome is characterized by colonic polyposis typical of FAP together with osteomas and soft tissue tumors. Turcot syndrome is the association of colonic polyposis and central nervous system (CNS) tumors. Differences in phenotype may relate to the location of the pathogenic variant within APC.</Attribute>
+          <XRef ID="NBK1345" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000017525" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000172265" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321103" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323395" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330056" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500012" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500599" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500894" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501794" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508954" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512300" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515885" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515899" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520047" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520868" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527982" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527984" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000172265" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321103" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330056" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500599" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500894" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501794" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508954" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512300" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515885" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515899" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520047" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520868" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527982" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000527984" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">2.29 to 3.2 per 100,000 individuals</Attribute>
+          <Citation Type="general">
+            <CitationText>Int J Colorectal Dis. 1996;11:88–9</CitationText>
+          </Citation>
+          <XRef ID="GTR000508954" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301519</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCRS, 2001">
+          <ID Source="PubMed">11598466</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21368914</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO/ESMO, 2015">
+          <ID Source="PubMed">25452455</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2014">
+          <ID Source="PubMed">24310308</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C2713442" DB="MedGen" />
+        <XRef Type="MIM" ID="175100" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="286945">
+    <ClinVarSubmissionID localKey="NM_000038.5:c.6857C&gt;T|MedGen:C2713442" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000166053" Version="2" Type="SCV" OrgID="500031" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-05-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+      <Comment>This sequence change replaces alanine with valine at codon 2286 of the APC protein (p.Ala2286Val). The alanine residue is weakly conserved and there is a small physicochemical difference between alanine and valine. This variant has been reported in the literature and is present in population databases (rs200587641, 0.06%). This variant has been reported in exome sequening of a set of healthy individuals (PMID: 24728327). ClinVar contains an entries for this variant (RCV000120028, RCV000115116). This variant has been reported in Universal Mutation Database (UMD-APC) to co-occur with a pathogenic APC mutation suggesting this variant is not the primary cause of disease (http://139.124.156.133/4D_molecules/UMD232236.html) Algorithms developed to predict the effect of missense changes on protein structure and function do not agree on the potential impact of this missense change (SIFT: "Deleterious"; PolyPhen-2: "Benign"; Align-GVGD: "Class C0"). In summary, this is a rare missense change with uncertain impact on protein function. Although there is no indication that this variant causes disease, the evidence is insufficient at this time to prove that conclusively. Therefore, it has been classified as a Variant of Uncertain Significance.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000038.5:c.6857C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">APC</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Familial adenomatous polyposis 1</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C2713442" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,35 @@
+{
+  "release_date": "2016-01-04",
+  "archive_sha256": "d72ddfabe889384fa83566702306c9cc8dc984cebc68e1e200827bacc52ec110",
+  "output_sha256": "d6898fad72396f72a427a4ec043c765316fed686a0d06cd613c1afb08af9936b",
+  "counts": {
+    "total_records": 157618,
+    "outside_accessions": 157598,
+    "accepted": 20
+  },
+  "filters": {
+    "genes": [],
+    "rcv_accessions": [
+      "RCV000000610",
+      "RCV000018632",
+      "RCV000029365",
+      "RCV000029737",
+      "RCV000029962",
+      "RCV000030182",
+      "RCV000043270",
+      "RCV000057626",
+      "RCV000057688",
+      "RCV000058262",
+      "RCV000058266",
+      "RCV000075467",
+      "RCV000076216",
+      "RCV000076299",
+      "RCV000115382",
+      "RCV000122796",
+      "RCV000148488",
+      "RCV000166670",
+      "RCV000193403",
+      "RCV000200761"
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9911544">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000548.3(TSC2):c.5025G&gt;A (p.Pro1675=) AND Tuberous sclerosis syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-05-03" DateLastUpdated="2016-01-01" ID="116760">
+    <ClinVarAccession Acc="RCV000043270" Version="2" Type="RCV" DateUpdated="2016-01-01" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion provided</ReviewStatus>
+      <Description>not provided</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9350409">
+        <Attribute integerValue="3" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="50002">
+      <Measure Type="single nucleotide variant" ID="59164">
+        <Name>
+          <ElementValue Type="Preferred">NM_000548.3(TSC2):c.5025G&gt;A (p.Pro1675=)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.005313414446</Attribute>
+          <XRef DB="dbSNP" ID="35118875" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0042(A)</Attribute>
+          <XRef DB="dbSNP" ID="35118875" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.5025G&gt;A">LRG_487t1:c.5025G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.5025G&gt;A">NM_000548.3:c.5025G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.43593G&gt;A">LRG_487:g.43593G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.43593G&gt;A">NG_005895.1:g.43593G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.2087898G&gt;A" integerValue="38">NC_000016.10:g.2087898G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.2137899G&gt;A" integerValue="37">NC_000016.9:g.2137899G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, non-validated">p.(=)</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.P1675P:CCG&gt;CCA</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Pro1675=">LRG_487p1:p.Pro1675=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Pro1675=">NP_000539.2:p.Pro1675=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">Exon 38</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology" />
+          <XRef ID="NM_000548.3:c.5025G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>16p13.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="2087898" stop="2087898" display_start="2087898" display_stop="2087898" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="2137899" stop="2137899" display_start="2137899" display_stop="2137899" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">tuberous sclerosis 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">TSC2</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-02-22" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC2</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-02-22" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC2</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="2047935" stop="2088711" display_start="2047935" display_stop="2088711" variantLength="40911" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="2097989" stop="2138712" display_start="2097989" display_stop="2138712" variantLength="40724" Strand="+" />
+          <XRef ID="7249" DB="Gene" />
+          <XRef Type="MIM" ID="191092" DB="OMIM" />
+          <XRef ID="HGNC:12363" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">15798777</ID>
+        </Citation>
+        <Citation Type="general">
+          <URL>tsc-project.partners.org/index.htm</URL>
+        </Citation>
+        <XRef ID="TSC2_00630" DB="Tuberous sclerosis database (TSC2)" />
+        <XRef Type="rs" ID="35118875" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000548.3(TSC2):c.5025G&gt;A (p.Pro1675=)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="8139">
+      <Trait ID="15993" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Tuberous sclerosis syndrome</ElementValue>
+          <XRef ID="7199000" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">TSC</ElementValue>
+          <XRef Type="MIM" ID="191100" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">TS</ElementValue>
+          <XRef Type="MIM" ID="191100" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Tuberous sclerosis complex (TSC) involves abnormalities of the skin (hypomelanotic macules, facial angiofibromas, shagreen patches, cephalic plaques, ungual fibromas); brain (cortical dysplasias, subependymal nodules and subependymal giant cell astrocytomas [SEGAs], seizures, intellectual disability/developmental delay, psychiatric illness); kidney (angiomyolipomas, cysts, renal cell carcinomas); heart (rhabdomyomas, arrhythmias); and lungs (lymphangioleiomyomatosis [LAM]). CNS tumors are the leading cause of morbidity and mortality; renal disease is the second leading cause of early death.</Attribute>
+          <XRef ID="NBK1220" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="OMIM phenotypic series">PS191100</Attribute>
+          <XRef Type="Phenotypic series" ID="PS191100" DB="OMIM" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301399</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Orphanet, 2007">
+          <URL>https://www.orpha.net/data/patho/Pro/en/Emergency_TuberousSclerosis.pdf</URL>
+          <CitationText>Orphanet, Tuberous sclerosis, 2007</CitationText>
+        </Citation>
+        <XRef ID="C0041341" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="115248">
+    <ClinVarSubmissionID localKey="TSC2_00630_TSC" submitter="Tuberous sclerosis database (TSC2)" submitterDate="2013-08-09" title="NM_000548.3:c.5025G&gt;A AND TSC" />
+    <ClinVarAccession Acc="SCV000067072" Version="3" Type="SCV" OrgID="500074" DateUpdated="2016-01-01" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion provided</ReviewStatus>
+      <Description>not provided</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Tuberous sclerosis database (TSC2)" ID="TSC2_00630" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Tuberous Sclerosis Database Assertion Criteria 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/krkkw3ff/tuberous_sclerosis_database_assertion_criteria_2015.docx</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">2</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000548.3:c.5025G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">p.(=)</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">Exon 38</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">TSC2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">15798777</ID>
+        </Citation>
+        <Citation Type="general">
+          <URL>tsc-project.partners.org/index.htm</URL>
+        </Citation>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">TSC</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

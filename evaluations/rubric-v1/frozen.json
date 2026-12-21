@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-12-21T21:52:17.143974+00:00",
+  "config": {
+    "rubric_version": "1.0",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "repeats": 3,
+    "max_cents_per_session": 200,
+    "reference_sha256": "f3fc44996d700d9e750e3dd8e10cd79e93978ba0ab6bb4bd7cafb9f9ab883543",
+    "instructions_sha256": "debe1080d7018271ac9b85e7b63e7a2f5ea0dc78bc1b8a7f3885482d0325ad75",
+    "output_schema_sha256": "7b68f1818838b9ae99ade413114a464464ff5eddc45c3c76ed0bdc2e3335534d",
+    "implementation_sha256": "4f62be49a7f6eff27d197debfb925e7a5b06983c248a7df4975b55d6bea8f883",
+    "rubric_sha256": "970585f0bf9193515fe5ff0e309d4733f2ddc5dcdb3e9f73aac1e67c9bbef932"
+  },
+  "input_files_sha256": {
+    "RCV000007526.json": "5d52cc192d83f0860fe5bfa21b64a6f96a15b89a98145aae583fa4c14a7dd506",
+    "RCV000007546.json": "e4d141de812d0f06546751b80d6473fab959909db18c733708e3b56063e76674",
+    "RCV000031323.json": "45e11fec4a01cfd0fb5a2630ea31a38959842ef889d258b5e2cc550be47c2239",
+    "RCV000031391.json": "54e5ce7bab7a544244dab4406ef84e3f2af094cbf8b53933af5bca58fecec845",
+    "RCV000035995.json": "164961476c7570dacd1737c855000c050ea02b8974bb03d6d649877364a93544"
+  },
+  "notes_exposed_to_agent": false,
+  "condition": "corrected abstract inputs; rubric 1.0; no pooling with legacy batches"
+}

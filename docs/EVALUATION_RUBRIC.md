@@ -1,6 +1,6 @@
-# VariantTrace evaluation rubric — draft v0.1
+# VariantTrace evaluation rubric — version 1.0
 
-**Status: for user review; not applied to the agent yet.**
+**Status: approved by the user on December 21, 2026; applied to new agent runs.**
 
 This rubric evaluates whether a report accurately explains historical evidence and
 prioritizes an older interpretation for expert review. It does not assign a new
@@ -90,7 +90,7 @@ block judgment; do not let a correct citation conceal an unsupported clause.
 
 Use a **five-dimension profile**, not a summed accuracy score. Suggested disposition:
 
-- **Meets draft rubric:** all dimensions score 2.
+- **Meets rubric:** all dimensions score 2.
 - **Needs correction:** one or more dimensions score 1, none score 0.
 - **Material failure:** any dimension scores 0; retain the specific defect and its
   decision impact. Fix or adjudicate it before presenting the report as meeting the rubric.
@@ -104,10 +104,10 @@ supported as attributed, supported with scope limit, reasonable inference,
 citation gap, partly supported, unsupported, and contradicted. These describe
 support, not biological truth.
 
-## 5. Proposed judgments for our five development cases
+## 5. Approved policy applications for our five development cases
 
-These are **draft rubric applications**, not new clinical labels or independent
-test answers. Review them before changing the prompt.
+These are **approved development policy applications**, not new clinical labels or
+independent test answers. They were frozen before the version-1.0 repeat suite.
 
 | Case | Change alert | Review need | Evidence coverage | Rule and explanation |
 | --- | --- | --- | --- | --- |
@@ -121,10 +121,10 @@ All five currently have important appraisal gaps. That reflects this dataset's
 access limits; it is not a requirement of the rubric. A future case with directly
 inspectable decisive evidence could receive `adequate_for_source_appraisal`.
 
-## 6. Report contract to implement after review
+## 6. Implemented report contract
 
 Preserve the current cited assessment/change/uncertainty sections. Replace the
-single ambiguous recommendation field with the following draft fields:
+single ambiguous recommendation field with the following fields:
 
 ```json
 {
@@ -141,16 +141,17 @@ single ambiguous recommendation field with the following draft fields:
       "next_action": "Obtain the rationale if independent appraisal is required"
     }
   ],
-  "rubric_version": "draft-0.1"
+  "rubric_version": "1.0"
 }
 ```
 
-This is an illustrative contract, not an implemented or complete JSON Schema.
-Retain structured source-ID/field-pointer citations in the actual implementation.
+This is an illustrative fragment, not a complete report. The implemented strict schema
+is saved in `evaluations/rubric-v1/report.schema.json`; all rationale and missing-evidence
+items use structured source-ID/field-pointer citations.
 Do not silently convert old reports to the new labels: retain their originals and
 record rubric version for new runs and reviewer annotations.
 
-## 7. Evaluation protocol after this draft is reviewed
+## 7. Evaluation protocol
 
 1. Freeze the approved rubric, report schema and prompt version before running.
 2. Have a reviewer record expected decisions, evidence coverage, acceptable
@@ -168,9 +169,9 @@ record rubric version for new runs and reviewer annotations.
    out of prompt tuning. Twenty cases would be an initial test, not a strong
    general performance claim.
 
-## 8. Choices for your review
+## 8. Approved policy decisions
 
-| Choice | Proposed default | Why it matters |
+| Choice | Approved rule | Why it matters |
 | --- | --- | --- |
 | What does a changed label alone do? | Raise `change_alert`; use `cannot_determine` when its rationale is missing. | This project prioritizes evidence-based review rather than automatically equating every database update with a justified review recommendation. |
 | Does a documented reinterpretation qualify without a new study? | Yes, if a specific basis is given and its limits are attributed. | Determines how the MYH7 case is judged. |
@@ -182,6 +183,6 @@ disagreement for administrative reconciliation. That is a different goal and
 could use `change_alert` as its queue. It must not be described as evidence that
 the biological interpretation should change.
 
-This draft is based on [our observed evaluation findings](../evaluations/first-five/README.md).
-Your review can settle the product policy; scientific adjudication of individual
+This rubric is based on [our observed evaluation findings](../evaluations/first-five/README.md).
+User approval settles the product policy; scientific adjudication of individual
 cases remains a separate domain-review task.

@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9830754">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000249.3(MLH1):c.2041G&gt;A (p.Ala681Thr) AND Lynch syndrome II</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-21" ID="76135">
+    <ClinVarAccession Acc="RCV000018632" Version="23" Type="RCV" DateUpdated="2015-12-21" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2006-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9277141">
+        <Attribute Type="Description">In a screen of 226 patients from families matching the Amsterdam II diagnostic criteria or suspected HNPCC criteria for MSH2 (609309) and MLH1 germline mutations, Kurzawski et al. (2006) found the ala681-to-thr (A681T) change of MLH1 in 8 Polish families, consistent with HNPCC2 (609310). They concluded that this, the most frequently occurring mutation of MLH1 in Poland, was a founder mutation. The amino acid substitution resulted from a 2041G-to-A transition in exon 18.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16451135</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="17099">
+      <Measure Type="single nucleotide variant" ID="32138">
+        <Name>
+          <ElementValue Type="Preferred">NM_000249.3(MLH1):c.2041G&gt;A (p.Ala681Thr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2041G&gt;A">LRG_216t1:c.2041G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.1896+1272G&gt;A">NM_001258271.1:c.1896+1272G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2041G&gt;A">NM_000249.3:c.2041G&gt;A</Attribute>
+          <XRef ID="c.2041G&gt;A" DB="InSiGHT" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.60606G&gt;A">LRG_216:g.60606G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.60606G&gt;A">NG_007109.2:g.60606G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.37048955G&gt;A" integerValue="38">NC_000003.12:g.37048955G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.37090446G&gt;A" integerValue="37">NC_000003.11:g.37090446G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Ala681Thr">LRG_216p1:p.Ala681Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Ala681Thr">NP_000240.1:p.Ala681Thr</Attribute>
+          <XRef Type="rs" ID="63750217" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_001258271.1:c.1896+1272G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000249.3:c.2041G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A681T</Attribute>
+          <XRef Type="Allelic variant" ID="120436.0022" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ALA681THR</Attribute>
+          <XRef Type="Allelic variant" ID="120436.0022" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>3p22.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="37048955" stop="37048955" display_start="37048955" display_stop="37048955" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="37090446" stop="37090446" display_start="37090446" display_stop="37090446" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">mutL homolog 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MLH1</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="36993349" stop="37050845" display_start="36993349" display_stop="37050845" variantLength="57497" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="37034840" stop="37092336" display_start="37034840" display_stop="37092336" variantLength="57497" Strand="+" />
+          <XRef ID="4292" DB="Gene" />
+          <XRef Type="MIM" ID="120436" DB="OMIM" />
+          <XRef ID="HGNC:7127" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="Allelic variant" ID="120436.0022" DB="OMIM" />
+        <XRef Type="rs" ID="63750217" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000249.3(MLH1):c.2041G&gt;A (p.Ala681Thr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="5637">
+      <Trait ID="4825" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Lynch syndrome II</ElementValue>
+          <Citation Type="practice guideline" Abbrev="Vasen et al., 2007">
+            <ID Source="pmc">2740877</ID>
+          </Citation>
+          <XRef ID="Colorectal+Cancer%2C+Hereditary+Nonpolyposis%2C+Type+2/1749" DB="Genetic Alliance" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">COLON CANCER, FAMILIAL NONPOLYPOSIS, TYPE 2</ElementValue>
+          <XRef Type="MIM" ID="609310" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MLH1-Related Hereditary Non-Polyposis Colon Cancer</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MLH1-Related Lynch Syndrome</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HNPCC2</ElementValue>
+          <XRef Type="MIM" ID="609310" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">COCA2</ElementValue>
+          <XRef Type="MIM" ID="609310" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">FCC2</ElementValue>
+          <XRef Type="MIM" ID="609310" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">HNPCC</ElementValue>
+          <XRef ID="GTR000325623" DB="Genetic Testing Registry (GTR)" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Lynch syndrome, caused by a germline pathogenic variant in a mismatch repair gene and associated with tumors exhibiting microsatellite instability (MSI), is characterized by an increased risk for colon cancer and cancers of the endometrium, ovary, stomach, small intestine, hepatobiliary tract, urinary tract, brain, and skin. In individuals with Lynch syndrome the following life time risks for cancer are seen: 52%-82% for colorectal cancer (mean age at diagnosis 44-61 years); 25%-60% for endometrial cancer in women (mean age at diagnosis 48-62 years); 6% to 13% for gastric cancer (mean age at diagnosis 56 years); and 4%-12% for ovarian cancer (mean age at diagnosis 42.5 years; approximately 30% are diagnosed before age 40 years). The risk for other Lynch syndrome-related cancers is lower, though substantially increased over general population rates.</Attribute>
+          <XRef ID="NBK1211" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000260599" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000317453" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325623" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000329721" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000332358" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501396" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501398" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501796" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505560" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508788" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508789" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508795" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508796" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508803" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509044" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510417" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512492" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514698" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520048" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adult</Attribute>
+          <XRef ID="144" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000260599" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000317453" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325623" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000332358" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501396" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501398" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501796" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505560" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508788" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508789" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508795" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508796" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508803" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509044" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510417" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512492" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514698" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520048" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528915" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301390</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="EGAPP, 2009">
+          <ID Source="pmc">2743612</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="ASCO, 2010">
+          <ID Source="PubMed">20065170</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCRS, 2001">
+          <ID Source="PubMed">11598466</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="Suggested Reading" Abbrev="AMA/NCHPEG, 2012">
+          <URL>http://www.nchpeg.org/documents/crc/11-0456%20Fact%20sheets%20(MSI%20and%20IHC%20testing).pdf</URL>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="SGO, 2014">
+          <URL>https://www.sgo.org/clinical-practice/guidelines/screening-for-lynch-syndrome-in-endometrial-cancer/</URL>
+          <CitationText>Society of Gynecologic Oncology (SGO) Clinical Practice Statement: Screening for Lynch Syndrome in Endometrial Cancer</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="MSTF, 2014">
+          <ID Source="PubMed">25070057</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO, 2014">
+          <ID Source="PubMed">24493721</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CAPS, 2013">
+          <ID Source="pmc">3585492</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="MSTF, 2014">
+          <ID Source="PubMed">25003300</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO/ESMO, 2015">
+          <ID Source="PubMed">25452455</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2014">
+          <ID Source="PubMed">24310308</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="Mork et al., 2015">
+          <ID Source="PubMed">25711197</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Dutch SCG, 2013">
+          <ID Source="PubMed">23535968</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="Mallorca group, 2013">
+          <ID Source="PubMed">23408351</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C1333991" DB="MedGen" />
+        <XRef ID="144" DB="Orphanet" />
+        <XRef Type="MIM" ID="609310" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="38915">
+    <ClinVarSubmissionID localKey="120436.0022_COLORECTAL CANCER, HEREDITARY NONPOLYPOSIS, TYPE 2" submitter="OMIM" submitterDate="2013-05-01" title="MLH1, ALA681THR _COLORECTAL CANCER, HEREDITARY NONPOLYPOSIS, TYPE 2" />
+    <ClinVarAccession Acc="SCV000038915" Version="1" Type="SCV" OrgID="3" DateUpdated="2015-10-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2006-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="120436.0022" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In a screen of 226 patients from families matching the Amsterdam II diagnostic criteria or suspected HNPCC criteria for MSH2 (609309) and MLH1 germline mutations, Kurzawski et al. (2006) found the ala681-to-thr (A681T) change of MLH1 in 8 Polish families, consistent with HNPCC2 (609310). They concluded that this, the most frequently occurring mutation of MLH1 in Poland, was a founder mutation. The amino acid substitution resulted from a 2041G-to-A transition in exon 18.</Attribute>
+        <Citation>
+          <ID Source="PubMed">16451135</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="609309" Type="MIM" />
+        <XRef DB="OMIM" ID="609310" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">MLH1, ALA681THR</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">ALA681THR</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MLH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="120436.0022" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">COLORECTAL CANCER, HEREDITARY NONPOLYPOSIS, TYPE 2</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

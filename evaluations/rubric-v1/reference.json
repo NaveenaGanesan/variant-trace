@@ -1,0 +1,62 @@
+{
+  "rubric_version": "1.0",
+  "frozen_at": "2026-12-21T21:49:14.972127+00:00",
+  "status": "User-approved development policy applications; not independently expert-adjudicated clinical truth",
+  "cases": [
+    {
+      "rcv_accession": "RCV000007526",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "decisive_sources": [
+        "old",
+        "new"
+      ],
+      "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+    },
+    {
+      "rcv_accession": "RCV000007546",
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "decisive_sources": [
+        "old",
+        "new"
+      ],
+      "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+    },
+    {
+      "rcv_accession": "RCV000031323",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "decisive_sources": [
+        "old",
+        "new"
+      ],
+      "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+    },
+    {
+      "rcv_accession": "RCV000031391",
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "decisive_sources": [
+        "old",
+        "new"
+      ],
+      "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+    },
+    {
+      "rcv_accession": "RCV000035995",
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "decisive_sources": [
+        "old",
+        "new"
+      ],
+      "reference_basis": "Approved rubric section 5; needs domain adjudication before use as clinical reference"
+    }
+  ]
+}

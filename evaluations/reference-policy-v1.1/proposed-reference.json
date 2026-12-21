@@ -1,0 +1,860 @@
+{
+  "policy_version": "1.1-draft",
+  "status": "proposed_not_active",
+  "basis": "Coding-agent source review after viewing test results; not independent clinical adjudication",
+  "original_reference_file": "evaluations/separate-test/reference.json",
+  "original_reference_sha256": "4fd2f8ed928289bb9ab10341d09ef3e9349535289121aed112916db7a7b9c64e",
+  "original_run_rescored": false,
+  "original_references_changed": false,
+  "prompt_changed": false,
+  "reviewer": "coding agent",
+  "unresolved_cases_covered": 9,
+  "clinical_expert_review": "pending",
+  "cases": [
+    {
+      "rcv_accession": "RCV000058266",
+      "gene": "KCNH2",
+      "rule_id": "P1",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope and removes its asserted classification. That explains the assertion/provenance change without documenting a biological refutation. Alert and provenance reconciliation remain warranted; biological re-review is not specifically supported within the inspected sources.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "7628a756c01ece114e0c26e84f69618362301c2f79d851992d495a6ac6730317"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "692a655e244d41f1f487e3ffb2ac6893c21278dbb5af98a5170cc66921acf91f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "7628a756c01ece114e0c26e84f69618362301c2f79d851992d495a6ac6730317"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "d5fa39469ae65cd01879216bad154f8ecd52b4d2946accab5ff54054f640f9bc"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0",
+          "value_sha256": "95d34c53e35cf6dda6aa8d07bfdb6ff330b631ba0f10da4e2dd05176976a5e38"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Underlying clinical evidence and interpretation behind the older label are not independently appraisable.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain the archived submitter rationale if clinical appraisal is required; reconcile assertion scope through the alert."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000058266.json",
+      "frozen_source_sha256": "7a6eeef15fae5583360f546e781e9795f8843f640c918b5c836f41f737cd1c47",
+      "original_reference_entry_sha256": "fcd517a61bd57ab68779e07b31b6984f550987a8727d5ff19d280a500d64b218",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "gene": "KCNQ1",
+      "rule_id": "P1",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope and removes its asserted classification. That explains the assertion/provenance change without documenting a biological refutation. Alert and provenance reconciliation remain warranted; biological re-review is not specifically supported within the inspected sources.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "be6347639e05db05067aa8de2ae27243633b067d8ee19e088e920432526fff42"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "db4a8a0069f1984e1421d7931e0849ed9b4a4f6ddcc918a3a1c350f0d1e49f8b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "be6347639e05db05067aa8de2ae27243633b067d8ee19e088e920432526fff42"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "39b065912ea6c5bdf8f130f9848659a2bc3b12b323d537aed42b71ffcfc2ecc7"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0",
+          "value_sha256": "80764bae3774f8e685cf98c4b2aef12f6fa8482c5c38782572e7aa281c970528"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Underlying clinical evidence and interpretation behind the older label are not independently appraisable.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain the archived submitter rationale if clinical appraisal is required; reconcile assertion scope through the alert."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000057688.json",
+      "frozen_source_sha256": "3b7379c9071d35af11f09d706b5e52225222f3fea8d3a1dc99622c42ef93c999",
+      "original_reference_entry_sha256": "a930a28540d7baf82dee4108d8ee04cf34851843dbf07263cdcc8303df04bdd9",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "gene": "KCNQ1",
+      "rule_id": "P1",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope and removes its asserted classification. That explains the assertion/provenance change without documenting a biological refutation. Alert and provenance reconciliation remain warranted; biological re-review is not specifically supported within the inspected sources.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "943ad960b644643dc5c62e64fe0413e4c5361016e636f76b1853d44f7a44cee7"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "3e016f1c7089a9c785ffc6973df44f0702b24322956685a85cd5f35745e8673a"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "943ad960b644643dc5c62e64fe0413e4c5361016e636f76b1853d44f7a44cee7"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "3523065830030383e382683a8b131990a8964d0cdaea60ef7b33d698f45248ca"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0",
+          "value_sha256": "95d34c53e35cf6dda6aa8d07bfdb6ff330b631ba0f10da4e2dd05176976a5e38"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Underlying clinical evidence and interpretation behind the older label are not independently appraisable.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain the archived submitter rationale if clinical appraisal is required; reconcile assertion scope through the alert."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000057626.json",
+      "frozen_source_sha256": "638e8cc92a7fceaae38d4dc51515ece98cbb3c4303a911a1d495bd5fc452ceb1",
+      "original_reference_entry_sha256": "02f96a91858e8bfa8ab46b7e32ea9c6e845d6669ae7e2ce03ee174257b344dce",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "gene": "KCNH2",
+      "rule_id": "P1",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope and removes its asserted classification. That explains the assertion/provenance change without documenting a biological refutation. Alert and provenance reconciliation remain warranted; biological re-review is not specifically supported within the inspected sources.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "bec39015c64e25dd667ec31ad39d2fe0348f3c7555745a811469891a9606544b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "d5104fa54f1315edfa53d8c2156a3e616506ca288c38da9517cd5204a5f9a292"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "bec39015c64e25dd667ec31ad39d2fe0348f3c7555745a811469891a9606544b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "4fc2d2270e6b5b21b4a832b187afaa2aa637efe0677fb8300df8c8d5f7404097"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "832587ee9933e3d1bf8c3ba94ca105a8f4ca15d5031e1bbab0504448bcc8b893"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0",
+          "value_sha256": "95d34c53e35cf6dda6aa8d07bfdb6ff330b631ba0f10da4e2dd05176976a5e38"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Underlying clinical evidence and interpretation behind the older label are not independently appraisable.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain the archived submitter rationale if clinical appraisal is required; reconcile assertion scope through the alert."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000058262.json",
+      "frozen_source_sha256": "be5080858a27e012f1f5f98dcac07bd79438b2777425635f81bba9268d1240d6",
+      "original_reference_entry_sha256": "752d33ced9f966b7f716a02cfe2dc6c7a5ae1047b0bf61b6154738c62bfcdc7d",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "gene": "MLH1",
+      "rule_id": "P2",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "All represented submissions are same-direction despite the new aggregate conflict label. The added SCV supplies no specific new biological rationale. Missing rationale limits appraisal; a label difference or newly listed paper ID alone does not document a material biological increment.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "828661a7c5897d09d230c8f6ab28e9c529fab3967ed0ae625f1507934076678d"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "4595ed7f495682b33174dac36765c28b86da572905c7b15e6e2b79ee4b5dc770"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "4eb8b0d7a1342866a741725e512d3ad4d5455b52c7c8b6ad7afd166a9674b9ed"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "828661a7c5897d09d230c8f6ab28e9c529fab3967ed0ae625f1507934076678d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "4595ed7f495682b33174dac36765c28b86da572905c7b15e6e2b79ee4b5dc770"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ae17850d6498a9031c7a393d234b5685f2bf4cae80f89ebd4057ac6cab2936e3"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions",
+          "value_sha256": "53462c149f45c038da505f1d2655a199f14dcb31033c5ae4c5febce1cacb9a38"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Variant-specific underlying evidence and weighting for the represented assertions, especially the added SCV.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain submitter evidence if appraisal is required; retain aggregate-label reconciliation as an alert/provenance task."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000018632.json",
+      "frozen_source_sha256": "1da2de2e21d9d62eee61ad3c5e4354912840075013ca6cc9ac6a7f95ed977b62",
+      "original_reference_entry_sha256": "647acfcf670b97b4adc9435fac4f8ca3141d9f27e8fe0b8e3b212eb532155d79",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "gene": "ATP7B",
+      "rule_id": "P2",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "All represented submissions are same-direction despite the new aggregate conflict label. The added SCV supplies no specific new biological rationale. Missing rationale limits appraisal; a label difference or newly listed paper ID alone does not document a material biological increment.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "fc96d5eb1e9ff137200e979191c1464126aafd2d022c52537807d94c03e2342d"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "b50bdba106e8e932e42c2251f44d794f2fa830f46f9c0a88b6a32cba587cf5c3"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "ed0ef57a452894d3805860e8853135228ea8a3014a3dfc192d480e72039e90ae"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "fc96d5eb1e9ff137200e979191c1464126aafd2d022c52537807d94c03e2342d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "b50bdba106e8e932e42c2251f44d794f2fa830f46f9c0a88b6a32cba587cf5c3"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "bfc27485a2af4a911f4e0f7331812314534e5ebe5d02ec88a03fa70e422b18b1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions",
+          "value_sha256": "53462c149f45c038da505f1d2655a199f14dcb31033c5ae4c5febce1cacb9a38"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Variant-specific underlying evidence and weighting for the represented assertions, especially the added SCV.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain submitter evidence if appraisal is required; retain aggregate-label reconciliation as an alert/provenance task."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000029365.json",
+      "frozen_source_sha256": "da773aad6cecfc17c512f642fb5bd8f3e7d7c776f01ab9355302a343c7995539",
+      "original_reference_entry_sha256": "107c57b5d579d0b0b64ad4a7bd588bbc28c46916269b832f9efc37ce2f897845",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "gene": "MEFV",
+      "rule_id": "P2",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "All represented submissions are same-direction despite the new aggregate conflict label. The added SCV supplies no specific new biological rationale. Missing rationale limits appraisal; a label difference or newly listed paper ID alone does not document a material biological increment.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "d3f085f809f937044674ea0e6a4a7e301d1e7c976c38ffeffda8ec84fa9d327d"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "ce71f602506daadd855c26b29498e51a89b76719b3270a0549b0f5e3c4037227"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "72a06b1f76f445b16023dc294ba055225431421952e3c93d5f6196a0eb5f5281"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "d3f085f809f937044674ea0e6a4a7e301d1e7c976c38ffeffda8ec84fa9d327d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "ce71f602506daadd855c26b29498e51a89b76719b3270a0549b0f5e3c4037227"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "05ee69a6709c435fa47e986860e021bf75b72c9e82111cd8838dc54722a09f80"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions",
+          "value_sha256": "53462c149f45c038da505f1d2655a199f14dcb31033c5ae4c5febce1cacb9a38"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Variant-specific underlying evidence and weighting for the represented assertions, especially the added SCV.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain submitter evidence if appraisal is required; retain aggregate-label reconciliation as an alert/provenance task."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000030182.json",
+      "frozen_source_sha256": "6bac03551a3b1f4aec57926eb20444b73a103d0962c0c88511cb02995c23ef1f",
+      "original_reference_entry_sha256": "7e5a9dbd101f902ec6c3e3fcd01c11f8aafdddc7660dba139cef72e913d42da0",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "gene": "FBN1",
+      "rule_id": "P2",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "no_clear_reason",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true
+      },
+      "reason": "All represented submissions are same-direction despite the new aggregate conflict label. The added SCV supplies no specific new biological rationale. Missing rationale limits appraisal; a label difference or newly listed paper ID alone does not document a material biological increment. The frozen abstracts do not establish an added target-specific finding; an unnamed splice mutation must not be assigned to this allele.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "b6c8019099b728f9665a05d0ece74f2129aabb5c4779dfd22802c0f5ba9a8e53"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "2d9418ef5b90517f3b4d04d27851402220c3d14993569fb64f6d16f35d66b600"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "df9c4c0f0cf1619469721cf45a5db47a27d53fb2b38b4b06806eb2c8e3f386a8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "b6c8019099b728f9665a05d0ece74f2129aabb5c4779dfd22802c0f5ba9a8e53"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "2d9418ef5b90517f3b4d04d27851402220c3d14993569fb64f6d16f35d66b600"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "de5b098b9f8a9687122d968821436df8f2a3ab2a9e348e23b8f8b0308c139f7d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids",
+          "value_sha256": "faf25f59a51b17fe3d1e74ff8fd037bddde3857382e48508bbd7dfff36ec13d0"
+        },
+        {
+          "source_id": "PMID:11700157",
+          "pointer": "/abstract",
+          "value_sha256": "25e6c11c25efbb834f5886e50bde005660189cf58b3c1e9db114e3a497c6709a"
+        },
+        {
+          "source_id": "PMID:11700157",
+          "pointer": "/access_level",
+          "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+        },
+        {
+          "source_id": "PMID:15241795",
+          "pointer": "/abstract",
+          "value_sha256": "023a420654b24596a706ec72a85685558758bbe4efd44a377c230943a2726643"
+        },
+        {
+          "source_id": "PMID:15241795",
+          "pointer": "/access_level",
+          "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+        },
+        {
+          "source_id": "PMID:18087243",
+          "pointer": "/abstract",
+          "value_sha256": "f6567c73f0d77cc810852ac17e9116a27d4e0bdc85cd427a5cd206da84e9734d"
+        },
+        {
+          "source_id": "PMID:18087243",
+          "pointer": "/access_level",
+          "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+        },
+        {
+          "source_id": "PMID:19293843",
+          "pointer": "/abstract",
+          "value_sha256": "11a43f7bb426a8937c886a5dc0b3ee4abc88b4cdf6b9ddf5be8af38f84b4be01"
+        },
+        {
+          "source_id": "PMID:19293843",
+          "pointer": "/access_level",
+          "value_sha256": "3eb9a08fbbd3dcc266af39cb2209a96ae026645a3e2c52602f58293b2d9a6f11"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Variant-specific underlying evidence and weighting for the represented assertions, especially the added SCV.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain submitter evidence if appraisal is required; retain aggregate-label reconciliation as an alert/provenance task."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000029737.json",
+      "frozen_source_sha256": "ec519d92262323d8cc3f09936fa6075014c7ae2256fb10bb967b6a9f09ba19b4",
+      "original_reference_entry_sha256": "206650c9cd470a78cb3c16d628151fa8c82f6868822f3831c0d8884aa3dfdba4",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "gene": "MSH2",
+      "rule_id": "P3",
+      "status": "proposed_not_active",
+      "post_test_authorship": true,
+      "proposed_decisions": {
+        "review_need": "review_warranted",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false
+      },
+      "reason": "The older rationale is canonical donor-site disruption. The new same-direction SCV additionally attributes observations of the indexed variant in affected individuals to specific publications and supplies an alias. Under proposed P3 that concrete clinical increment merits expert inspection. The records do not independently verify the observations; the inconsistent comparator coordinate is excluded from the supporting basis.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "db3202904d9a7f539aae8829164be3d4c05553b8dc9069171300333d9c3f61ed"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id",
+          "value_sha256": "a2dd68ce0066dbe783f50fade6bd1fcec485bc2fd3d182d4800b2bfce0fffc1a"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "9d7cd8677ac443ad187d9147130f6e1dcafacb23b4a53a907b8b5a1816b7276d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "db3202904d9a7f539aae8829164be3d4c05553b8dc9069171300333d9c3f61ed"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id",
+          "value_sha256": "a2dd68ce0066dbe783f50fade6bd1fcec485bc2fd3d182d4800b2bfce0fffc1a"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "88cb92d47d831bffd00cdd081766903dad2ca7d02dc734cf8788a2932defe7bc"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0",
+          "value_sha256": "a7137c1ba66b6254f2843fc79f8d22a59b84c86c89e2bf8bc455d9018b059055"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0",
+          "value_sha256": "6d4714b0c321f2624caa779fb13db56406b1cf1f89cb891bf6654d33d0a0e191"
+        }
+      ],
+      "missing_evidence": [
+        {
+          "item": "Variant-level clinical observations, independence, ascertainment and mapping of the indexed allele in the cited publications.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Obtain variant tables or primary case data and verify c.1661+1G>A/IVS10+1G>A correspondence before assigning biological weight."
+        },
+        {
+          "item": "Mapping of the different substitution described as c.1667+1G>T.",
+          "effect": "limits_appraisal_not_triage",
+          "next_action": "Verify transcript and nucleotide mapping; exclude the comparator argument until its relationship to the indexed allele is established."
+        }
+      ],
+      "frozen_source_file": "output/separate-test/20261221T222450239050Z/inputs/RCV000076216.json",
+      "frozen_source_sha256": "fc94f724e1091d9775a3d2e228032f996bb3cbb99c09094cea75522c76b472a9",
+      "original_reference_entry_sha256": "1f65c516e488f08cceb8867834eaaeaac511bd91d808d38e0b15bc14bfdd5b14",
+      "clinical_expert_review": "pending",
+      "user_policy_review": "pending"
+    }
+  ],
+  "post_repair_bibliographic_checks": [
+    {
+      "rcv_accession": "RCV000122796",
+      "pmid": "24728327",
+      "title": "Germline variation in cancer-susceptibility genes in a healthy, ancestrally diverse cohort: implications for individual genome sequencing.",
+      "access_level": "abstract",
+      "first_publication_date": "2014-04-11",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24728327/",
+      "retrieved_at": "2026-12-21T22:52:32.070899+00:00",
+      "response_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+      "local_source_file": "output/citation-repair/20261221T225430781329Z/RCV000122796/evidence.json",
+      "local_source_sha256": "899e867fc30d3b7714abeb87201abb194a92fb32091a71de798baed55a0f6599",
+      "appraisal": "Citation linkage confirmed; target-specific claim not independently established from metadata/abstract alone. Author/title/year matching is not biological evidence."
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "pmid": "12624141",
+      "title": "Cancer risk in 348 French MSH2 or MLH1 gene carriers.",
+      "access_level": "metadata_only",
+      "first_publication_date": "2003-03-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12624141/",
+      "retrieved_at": "2026-12-21T22:52:32.070899+00:00",
+      "response_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+      "local_source_file": "output/citation-repair/20261221T225430781329Z/RCV000076216/evidence.json",
+      "local_source_sha256": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+      "appraisal": "Citation linkage confirmed; target-specific claim not independently established from metadata/abstract alone. Author/title/year matching is not biological evidence."
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "pmid": "16034045",
+      "title": "Immunohistochemistry identifies carriers of mismatch repair gene defects causing hereditary nonpolyposis colorectal cancer.",
+      "access_level": "abstract",
+      "first_publication_date": "2005-07-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16034045/",
+      "retrieved_at": "2026-12-21T22:52:32.070899+00:00",
+      "response_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+      "local_source_file": "output/citation-repair/20261221T225430781329Z/RCV000076216/evidence.json",
+      "local_source_sha256": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+      "appraisal": "Citation linkage confirmed; target-specific claim not independently established from metadata/abstract alone. Author/title/year matching is not biological evidence."
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "pmid": "17569143",
+      "title": "Germline MLH1 and MSH2 mutational spectrum including frequent large genomic aberrations in Hungarian hereditary non-polyposis colorectal cancer families: implications for genetic testing.",
+      "access_level": "abstract",
+      "first_publication_date": "2007-05-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17569143/",
+      "retrieved_at": "2026-12-21T22:52:32.070899+00:00",
+      "response_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+      "local_source_file": "output/citation-repair/20261221T225430781329Z/RCV000076216/evidence.json",
+      "local_source_sha256": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+      "appraisal": "Citation linkage confirmed; target-specific claim not independently established from metadata/abstract alone. Author/title/year matching is not biological evidence."
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "pmid": "21642682",
+      "title": "Cancer risks associated with germline mutations in MLH1, MSH2, and MSH6 genes in Lynch syndrome.",
+      "access_level": "abstract",
+      "first_publication_date": "2011-06-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21642682/",
+      "retrieved_at": "2026-12-21T22:52:32.070899+00:00",
+      "response_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+      "local_source_file": "output/citation-repair/20261221T225430781329Z/RCV000076216/evidence.json",
+      "local_source_sha256": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+      "appraisal": "Citation linkage confirmed; target-specific claim not independently established from metadata/abstract alone. Author/title/year matching is not biological evidence."
+    }
+  ]
+}

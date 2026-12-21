@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from clinvar_archive import write_json
-from investigation_agent import EvidenceStore, Investigation, canonicalize_report, validate_report
+from investigation_agent import EvidenceStore, RubricInvestigation, canonicalize_report, parse_report, validate_report
 
 
 def audit(directory, batch):
@@ -17,13 +17,13 @@ def audit(directory, batch):
         if not (output / "report.json").exists():
             results.append({"rcv_accession": accession, "status": "missing_report"})
             continue
-        report = Investigation.model_validate_json((output / "report.json").read_text())
+        report = parse_report((output / "report.json").read_text())
         store = EvidenceStore(directory, accession)
         store.sources = json.loads((output / "evidence.json").read_text())
         # Validate stored record sources against the verified input dataset as well.
         if any(store.sources.get(snapshot) != store.records[snapshot] for snapshot in ("old", "new")):
             raise ValueError("saved evidence differs from verified record inputs")
-        original = Investigation.model_validate_json((output / "sandbox-report.json").read_text())
+        original = parse_report((output / "sandbox-report.json").read_text())
         canonical, _ = canonicalize_report(original, store)
         if canonical != report:
             raise ValueError("saved report differs from the original beyond permitted pointer normalization")
@@ -31,10 +31,18 @@ def audit(directory, batch):
         run = json.loads((output / "run.json").read_text())
         if run["status"] != "completed":
             raise ValueError("report exists for an incomplete run")
-        results.append({"rcv_accession": accession, "status": checks["status"],
-                        "recommendation": report.recommendation,
-                        "development_note_recommendation": notes[accession]["recommendation"],
-                        "recommendation_agrees": report.recommendation == notes[accession]["recommendation"],
+        if isinstance(report, RubricInvestigation):
+            references = json.loads((Path(__file__).resolve().parent / "evaluations/rubric-v1/reference.json").read_text())
+            reference = next(r for r in references["cases"] if r["rcv_accession"] == accession)
+            decisions = {key: getattr(report, key) for key in ("review_need", "evidence_coverage", "change_alert")}
+            decision_fields = {"rubric_version": report.rubric_version, **decisions,
+                               "reference_decisions": {key: reference[key] for key in decisions},
+                               "reference_agrees": all(value == reference[key] for key, value in decisions.items())}
+        else:
+            decision_fields = {"recommendation": report.recommendation,
+                               "development_note_recommendation": notes[accession]["recommendation"],
+                               "recommendation_agrees": report.recommendation == notes[accession]["recommendation"]}
+        results.append({"rcv_accession": accession, "status": checks["status"], **decision_fields,
                         "citations_resolved": checks["citations_resolved"],
                         "elapsed_seconds": run["elapsed_seconds"], "usage": run.get("usage"),
                         "claim_support_review": "pending manual assessment"})
@@ -48,7 +56,8 @@ def audit(directory, batch):
     for row in results:
         accession = row["rcv_accession"]
         label = f"[{accession}]({accession}/report.md)" if row["status"] != "missing_report" else accession
-        lines.append(f"| {label} | {row['status']} | {row.get('recommendation', '—')} | {row.get('development_note_recommendation', '—')} |")
+        reference = row.get("reference_decisions", {}).get("review_need", row.get("development_note_recommendation", "—"))
+        lines.append(f"| {label} | {row['status']} | {row.get('review_need', row.get('recommendation', '—'))} | {reference} |")
     lines += ["", *result["limitations"], ""]
     (batch / "README.md").write_text("\n".join(lines))
     return result

@@ -1,0 +1,107 @@
+{
+  "reports": [
+    {
+      "run": 1,
+      "rcv_accession": "RCV000035995",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-1/RCV000035995/report.json",
+      "original_sha256": "43fbdc258370aa03789f60fdf48a2325ebbfb0b3a8264dbdba5bd150088eed4b",
+      "corrected_file": "run-1-RCV000035995.json",
+      "corrected_sha256": "89c1d0fae583dfb6d1294b7bf18289224dbe569c09b7215fa119baf09c91297d",
+      "changes": [
+        {
+          "pointer": "/uncertainties/0/text",
+          "before": "The supplied evidence does not reveal case independence, pedigree structure, segregation strength, control denominators, or exact weighting used for the upgrade. No full text was available, and the paper retrievals are current bibliographic records rather than historical evidence snapshots.",
+          "after": "The supplied evidence does not reveal case independence, pedigree structure, segregation strength, control denominators, or exact weighting used for the upgrade. No full text was retrieved, and the paper retrievals are current bibliographic records rather than historical evidence snapshots.",
+          "edit": "Scoped the access statement to what was retrieved"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    },
+    {
+      "run": 1,
+      "rcv_accession": "RCV000007526",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-1/RCV000007526/report.json",
+      "original_sha256": "4c9433e6af7bb37e0d7b390e1c525ab438cc2065e79e969186381176e4544e2a",
+      "corrected_file": "run-1-RCV000007526.json",
+      "corrected_sha256": "45ad545a5e993051a31503fa5956c73b25a631e8b3da6a05d00e73edb7bd2c38",
+      "changes": [
+        {
+          "pointer": "/previous_assessment/0/text",
+          "edit": "Added verified condition-name citation",
+          "source_id": "new",
+          "source_pointer": "/condition_name"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    },
+    {
+      "run": 1,
+      "rcv_accession": "RCV000007546",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-1/RCV000007546/report.json",
+      "original_sha256": "69b136eeefcc2730f0ca340ebf9e7fd4da535501b1e7b0db7b447014d96bebdb",
+      "corrected_file": "run-1-RCV000007546.json",
+      "corrected_sha256": "965370d91df4b8d2ebaf786a78e1d7fbd2e5c7c34e8c14bd13bd7a0b2b1ffa7b",
+      "changes": [
+        {
+          "pointer": "/evidence_changes/0/text",
+          "edit": "Added verified condition-name citation",
+          "source_id": "new",
+          "source_pointer": "/condition_name"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    },
+    {
+      "run": 2,
+      "rcv_accession": "RCV000035995",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-2/RCV000035995/report.json",
+      "original_sha256": "018427a37e3e9a6d069ff0c338bfab607691ef50d8e852b0e73fca1fc0b569a5",
+      "corrected_file": "run-2-RCV000035995.json",
+      "corrected_sha256": "08fe8d5741978df1d3e147f49b50496f5cad57e935036aaf2f5b5bcdcc98d3fd",
+      "changes": [
+        {
+          "pointer": "/evidence_changes/0/text",
+          "edit": "Added verified condition-name citation",
+          "source_id": "new",
+          "source_pointer": "/condition_name"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    },
+    {
+      "run": 2,
+      "rcv_accession": "RCV000007526",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-2/RCV000007526/report.json",
+      "original_sha256": "403c93e8dad6502b4920ba1faad6fff56530ff1b76cd97a99b990edaf7b1f8b6",
+      "corrected_file": "run-2-RCV000007526.json",
+      "corrected_sha256": "11437586ef32993258f913efd8434036dec2d1c9a1eb14d064822c51c4bd8a12",
+      "changes": [
+        {
+          "pointer": "/evidence_changes/0/text",
+          "edit": "Added verified condition-name citation",
+          "source_id": "new",
+          "source_pointer": "/condition_name"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    },
+    {
+      "run": 3,
+      "rcv_accession": "RCV000007546",
+      "original_path": "output/rubric-v1/20261221T215217123633Z/run-3/RCV000007546/report.json",
+      "original_sha256": "872f91093cb52feb514c6aefc8ec94c1b320caf43a3d45c16716280fc630f726",
+      "corrected_file": "run-3-RCV000007546.json",
+      "corrected_sha256": "7fdb6d4e7e81d299d7533542560f8c635e5b085b956fc077c75f2b67617672f6",
+      "changes": [
+        {
+          "pointer": "/previous_assessment/1/text",
+          "edit": "Added verified condition-name citation",
+          "source_id": "new",
+          "source_pointer": "/condition_name"
+        }
+      ],
+      "status": "edited_copy_not_model_output"
+    }
+  ],
+  "original_scores_changed": false
+}

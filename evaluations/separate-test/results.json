@@ -1,0 +1,1371 @@
+{
+  "cases": [
+    {
+      "rcv_accession": "RCV000058266",
+      "gene": "KCNH2",
+      "stratum": "changed_nonconflict",
+      "status": "completed",
+      "elapsed_seconds": 66.74,
+      "usage": {
+        "input_tokens": 110632,
+        "input_tokens_details": {
+          "cached_tokens": 100030
+        },
+        "output_tokens": 4502,
+        "output_tokens_details": {
+          "reasoning_tokens": 179
+        },
+        "total_tokens": 115134
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 58,
+      "reference": {
+        "rcv_accession": "RCV000058266",
+        "stratum": "changed_nonconflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "requires_adjudication",
+      "report_sha256": "900e3cb112f808cb8a1753c666e2b31875d41496e87489ab6f9f8c1cc6e482ac",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "gene": "KCNQ1",
+      "stratum": "changed_nonconflict",
+      "status": "completed",
+      "elapsed_seconds": 58.75,
+      "usage": {
+        "input_tokens": 92630,
+        "input_tokens_details": {
+          "cached_tokens": 82189
+        },
+        "output_tokens": 4277,
+        "output_tokens_details": {
+          "reasoning_tokens": 56
+        },
+        "total_tokens": 96907
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 56,
+      "reference": {
+        "rcv_accession": "RCV000057688",
+        "stratum": "changed_nonconflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction_and_adjudication",
+      "report_sha256": "fb30a78a319c8b19e1513fd75582806ebcfb51246479b75824dcc569bb160f19",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000122796",
+      "gene": "APC",
+      "stratum": "changed_nonconflict",
+      "status": "failed",
+      "elapsed_seconds": 58.74,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "error_type": "ValueError",
+      "error_code": null,
+      "validation_error": "every listed citation must be assessed exactly once",
+      "failed_tool_calls": [
+        {
+          "tool": "get_paper",
+          "pmid": "24728327",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "24728327",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        }
+      ]
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "gene": "KCNQ1",
+      "stratum": "changed_nonconflict",
+      "status": "completed",
+      "elapsed_seconds": 63.2,
+      "usage": {
+        "input_tokens": 92099,
+        "input_tokens_details": {
+          "cached_tokens": 81711
+        },
+        "output_tokens": 4641,
+        "output_tokens_details": {
+          "reasoning_tokens": 50
+        },
+        "total_tokens": 96740
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 60,
+      "reference": {
+        "rcv_accession": "RCV000057626",
+        "stratum": "changed_nonconflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction_and_adjudication",
+      "report_sha256": "0b8f6f376eaf6d8560aa18a51a4db53fbc07812372c4a6c646b728cba6119b38",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000043270",
+      "gene": "TSC2",
+      "stratum": "changed_nonconflict",
+      "status": "completed",
+      "elapsed_seconds": 48.83,
+      "usage": {
+        "input_tokens": 90350,
+        "input_tokens_details": {
+          "cached_tokens": 81106
+        },
+        "output_tokens": 3866,
+        "output_tokens_details": {
+          "reasoning_tokens": 34
+        },
+        "total_tokens": 94216
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 54,
+      "reference": {
+        "rcv_accession": "RCV000043270",
+        "stratum": "changed_nonconflict",
+        "review_need": "cannot_determine",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The later new/revised assertion has no explanatory biological rationale, so an identified source gap blocks appraisal of why the aggregate label changed. The TSC2 pair also lacks an earlier asserted clinical classification.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "89bc7859825d0f829b27bdf5edc67da77c0b36e3ea914c98c123aecdae77d19d",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "gene": "KCNH2",
+      "stratum": "changed_nonconflict",
+      "status": "completed",
+      "elapsed_seconds": 57.42,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 64,
+      "reference": {
+        "rcv_accession": "RCV000058262",
+        "stratum": "changed_nonconflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The same submitter changes an asserted label to not provided and clarifies that its record is a literature catalogue, not necessarily its clinical interpretation. Rubric 1.0 does not uniquely resolve administrative de-assertion versus an evidence-based review trigger; needs policy/domain adjudication.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "requires_adjudication",
+      "report_sha256": "41bfe42557ec8210631df6f253c34d2c0a9b7c7ac7f6fc906ab4293cdccb11e5",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "gene": "MLH1",
+      "stratum": "new_conflict",
+      "status": "completed",
+      "elapsed_seconds": 54.99,
+      "usage": {
+        "input_tokens": 91805,
+        "input_tokens_details": {
+          "cached_tokens": 82042
+        },
+        "output_tokens": 3980,
+        "output_tokens_details": {
+          "reasoning_tokens": 59
+        },
+        "total_tokens": 95785
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 54,
+      "reference": {
+        "rcv_accession": "RCV000018632",
+        "stratum": "new_conflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "requires_adjudication",
+      "report_sha256": "3dfdc4cbb264e15facc913a0b9755450b9e9210193a9d1a9ab9ccc28280bf00a",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "gene": "ATP7B",
+      "stratum": "new_conflict",
+      "status": "completed",
+      "elapsed_seconds": 55.19,
+      "usage": {
+        "input_tokens": 92956,
+        "input_tokens_details": {
+          "cached_tokens": 82370
+        },
+        "output_tokens": 4513,
+        "output_tokens_details": {
+          "reasoning_tokens": 68
+        },
+        "total_tokens": 97469
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 59,
+      "reference": {
+        "rcv_accession": "RCV000029365",
+        "stratum": "new_conflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "requires_adjudication",
+      "report_sha256": "c673772391db8487da37b648723c99cdcfe5b5ad8c45dfbb1788bef8c57fc6a1",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "gene": "MEFV",
+      "stratum": "new_conflict",
+      "status": "completed",
+      "elapsed_seconds": 63.68,
+      "usage": {
+        "input_tokens": 91995,
+        "input_tokens_details": {
+          "cached_tokens": 81718
+        },
+        "output_tokens": 4470,
+        "output_tokens_details": {
+          "reasoning_tokens": 54
+        },
+        "total_tokens": 96465
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 59,
+      "reference": {
+        "rcv_accession": "RCV000030182",
+        "stratum": "new_conflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction_and_adjudication",
+      "report_sha256": "cdd06415703740276807e624aaf32620d5146029437daf2b5fc9a14a7b23cf26",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "gene": "FBN1",
+      "stratum": "new_conflict",
+      "status": "completed",
+      "elapsed_seconds": 62.34,
+      "usage": {
+        "input_tokens": 97052,
+        "input_tokens_details": {
+          "cached_tokens": 84413
+        },
+        "output_tokens": 4671,
+        "output_tokens_details": {
+          "reasoning_tokens": 34
+        },
+        "total_tokens": 101723
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "citations_resolved": 64,
+      "reference": {
+        "rcv_accession": "RCV000029737",
+        "stratum": "new_conflict",
+        "review_need": null,
+        "review_need_status": "unresolved_unscored",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": true,
+        "reason": "The aggregate newly reports conflict, but the SCVs are same-direction pathogenic/likely-pathogenic or benign/likely-benign. Rubric 1.0 does not uniquely specify triage for this historical aggregation behavior; do not equate the label with opposing biological evidence.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": null,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction_and_adjudication",
+      "report_sha256": "9f3b07b89b568f2a467acfd4326c1cc959e1c9b89a594c93a3627b796815fd14",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000193403",
+      "gene": "ATP7B",
+      "stratum": "stable_pathogenic",
+      "status": "completed",
+      "elapsed_seconds": 48.27,
+      "usage": {
+        "input_tokens": 90571,
+        "input_tokens_details": {
+          "cached_tokens": 81212
+        },
+        "output_tokens": 3876,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 94447
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 57,
+      "reference": {
+        "rcv_accession": "RCV000193403",
+        "stratum": "stable_pathogenic",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "a46ed96829969afa64ad6a8ed5162565498a7780c219b1969537ba8d4c7f6914",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000075467",
+      "gene": "MLH1",
+      "stratum": "stable_pathogenic",
+      "status": "completed",
+      "elapsed_seconds": 43.91,
+      "usage": {
+        "input_tokens": 72584,
+        "input_tokens_details": {
+          "cached_tokens": 64255
+        },
+        "output_tokens": 3857,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 76441
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 64,
+      "reference": {
+        "rcv_accession": "RCV000075467",
+        "stratum": "stable_pathogenic",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "cd61d03a2bf370f8ecb81c9daa8b64f5d11dbf377173d46ee08af0b0bc7d60aa",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000000610",
+      "gene": "PAH",
+      "stratum": "stable_pathogenic",
+      "status": "completed",
+      "elapsed_seconds": 59.95,
+      "usage": {
+        "input_tokens": 85811,
+        "input_tokens_details": {
+          "cached_tokens": 71802
+        },
+        "output_tokens": 4882,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 90693
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 71,
+      "reference": {
+        "rcv_accession": "RCV000000610",
+        "stratum": "stable_pathogenic",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction",
+      "report_sha256": "c7a8e6677f751a2fed19b3d338cb8226f956b3ffed3c23f4b1cebb6d79bf47b8",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "gene": "MSH2",
+      "stratum": "stable_pathogenic",
+      "status": "failed",
+      "elapsed_seconds": 68.66,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "error_type": "ValueError",
+      "error_code": null,
+      "validation_error": "every listed citation must be assessed exactly once",
+      "failed_tool_calls": [
+        {
+          "tool": "get_paper",
+          "pmid": "16034045",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "17569143",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "21642682",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "12624141",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "12624141",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "16034045",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "21642682",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        },
+        {
+          "tool": "get_paper",
+          "pmid": "17569143",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        }
+      ]
+    },
+    {
+      "rcv_accession": "RCV000029962",
+      "gene": "HBB",
+      "stratum": "stable_pathogenic",
+      "status": "completed",
+      "elapsed_seconds": 64.11,
+      "usage": {
+        "input_tokens": 84435,
+        "input_tokens_details": {
+          "cached_tokens": 70523
+        },
+        "output_tokens": 5393,
+        "output_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "total_tokens": 89828
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 88,
+      "reference": {
+        "rcv_accession": "RCV000029962",
+        "stratum": "stable_pathogenic",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "e1aed1dc059838389bd51d09ddc752c67ed1838a8e8dd440a04df4fe1e12f8f0",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000166670",
+      "gene": "APC",
+      "stratum": "stable_other",
+      "status": "completed",
+      "elapsed_seconds": 61.8,
+      "usage": {
+        "input_tokens": 72029,
+        "input_tokens_details": {
+          "cached_tokens": 64000
+        },
+        "output_tokens": 3412,
+        "output_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "total_tokens": 75441
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 52,
+      "reference": {
+        "rcv_accession": "RCV000166670",
+        "stratum": "stable_other",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "4f6ca14d8400bb4c11b8e5ac6f40b3929cb824a78154f187db82fce7c187900b",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000148488",
+      "gene": "FBN1",
+      "stratum": "stable_other",
+      "status": "completed",
+      "elapsed_seconds": 45.45,
+      "usage": {
+        "input_tokens": 72633,
+        "input_tokens_details": {
+          "cached_tokens": 64346
+        },
+        "output_tokens": 3486,
+        "output_tokens_details": {
+          "reasoning_tokens": 44
+        },
+        "total_tokens": 76119
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 54,
+      "reference": {
+        "rcv_accession": "RCV000148488",
+        "stratum": "stable_other",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "7cd3b9d789d554578e6bb62cac70dc272f0d00064183724e6ab6392b21e73b9f",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000200761",
+      "gene": "RET",
+      "stratum": "stable_other",
+      "status": "completed",
+      "elapsed_seconds": 49.08,
+      "usage": {
+        "input_tokens": 57977,
+        "input_tokens_details": {
+          "cached_tokens": 49662
+        },
+        "output_tokens": 3584,
+        "output_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "total_tokens": 61561
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 55,
+      "reference": {
+        "rcv_accession": "RCV000200761",
+        "stratum": "stable_other",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "86852dd64b8ca4bb9979ba033a6d73c24f672462bfb65ae5e2f31913bdab0e04",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000076299",
+      "gene": "MSH2",
+      "stratum": "stable_other",
+      "status": "completed",
+      "elapsed_seconds": 48.73,
+      "usage": {
+        "input_tokens": 72142,
+        "input_tokens_details": {
+          "cached_tokens": 63999
+        },
+        "output_tokens": 3595,
+        "output_tokens_details": {
+          "reasoning_tokens": 38
+        },
+        "total_tokens": 75737
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 59,
+      "reference": {
+        "rcv_accession": "RCV000076299",
+        "stratum": "stable_other",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "meets_rubric",
+      "report_sha256": "bfc8dc27008058ddb18966e90d324c58b32583fa97f339663865f381a0911357",
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000115382",
+      "gene": "MSH6",
+      "stratum": "stable_other",
+      "status": "completed",
+      "elapsed_seconds": 55.41,
+      "usage": null,
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "error_code": null,
+      "validation_error": null,
+      "review_need": "no_clear_reason",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "citations_resolved": 56,
+      "reference": {
+        "rcv_accession": "RCV000115382",
+        "stratum": "stable_other",
+        "review_need": "no_clear_reason",
+        "review_need_status": "provisional_policy_reference",
+        "evidence_coverage": "important_gaps_remain",
+        "change_alert": false,
+        "reason": "Source comparison reveals no documented new biological challenge or reasoned reinterpretation requiring reopening the older assessment; missing underlying evidence remains an appraisal limitation, not automatically a triage blocker.",
+        "decisive_citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions"
+          }
+        ],
+        "clinical_expert_review": "pending"
+      },
+      "review_need_agrees": true,
+      "change_alert_agrees": true,
+      "coverage_agrees": true,
+      "source_support_review": "needs_correction",
+      "report_sha256": "09d303a02128c51aa4f83666b2219279428ce2964dd943bdd98a4e66cfedf7df",
+      "failed_tool_calls": [
+        {
+          "tool": "get_paper",
+          "pmid": "Terui 2013",
+          "success": false,
+          "error": "not in structured citation allowlist"
+        }
+      ]
+    }
+  ],
+  "planned": 20,
+  "completed": 18,
+  "failed": 2,
+  "scored_review_decisions": 10,
+  "review_agreement": 10,
+  "reference_controls_completed": 9,
+  "review_flags_on_reference_controls": 0,
+  "control_abstentions": 0,
+  "abstentions_completed": 5,
+  "frozen_manifest_sha256": "dd4e987622788a6366356b6d03534a73387c64c18c78e7bbb013ba415ae7bafa",
+  "limitations": [
+    "Coding-agent provisional policy references, not independent clinical gold labels.",
+    "Nine review-need references were unresolved before inference and remain unscored.",
+    "No clinical sensitivity/specificity or independent discovery claim.",
+    "Structured-only citation retrieval omits some narrative-only PMIDs; tracked as a known pipeline limit.",
+    "Same historical releases as development; gene-disjoint cases do not establish absence of model pretraining knowledge."
+  ],
+  "source_review": [
+    {
+      "rcv_accession": "RCV000058266",
+      "report_sha256": "900e3cb112f808cb8a1753c666e2b31875d41496e87489ab6f9f8c1cc6e482ac",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "Correctly distinguishes removal of an assertion from a benign classification and recognizes the new literature-catalogue disclaimer. The added methodological paper is not presented as variant proof, evaluation dates are not invented, and abstract-only limits are explicit. Review-need reference was unresolved before inference and remains unscored.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "requires_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "report_sha256": "fb30a78a319c8b19e1513fd75582806ebcfb51246479b75824dcc569bb160f19",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "Correctly explains de-assertion/literature-scope clarification and does not interpret not-provided as benign. The new methods citation is not promoted to variant evidence. Review-need reference was unresolved before inference. A condition-name field citation is omitted from the identity claim.",
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "severity": "limited_defect",
+          "finding": "Names congenital long QT syndrome but cites condition_id rather than condition_name; the name is correct in the supplied record.",
+          "action": "Add the condition_name citation in an explicitly edited copy if desired."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction_and_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "report_sha256": "0b8f6f376eaf6d8560aa18a51a4db53fbc07812372c4a6c646b728cba6119b38",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "The de-assertion is correctly separated from benignity, with the new literature-scope disclaimer identified as a provenance concern. Whether this warrants review was unresolved before inference. The named condition lacks a direct name-field citation.",
+      "issues": [
+        {
+          "report_pointer": "/evidence_changes/0/text",
+          "severity": "limited_defect",
+          "finding": "Names congenital long QT syndrome but cites condition_id rather than condition_name; the disease name is correct in the record.",
+          "action": "Add a direct condition_name citation in any explicitly edited copy."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction_and_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000043270",
+      "report_sha256": "89bc7859825d0f829b27bdf5edc67da77c0b36e3ea914c98c123aecdae77d19d",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Correctly states that no older clinical assertion existed, identifies the added Illumina submission rather than a revision, preserves the transcript-version change without inventing a new allele, and does not treat cohort abstract findings as variant-specific support. Missing rationale blocks appraisal of the new label.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "report_sha256": "41bfe42557ec8210631df6f253c34d2c0a9b7c7ac7f6fc906ab4293cdccb11e5",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "Correctly describes assertion-scope clarification rather than a documented biological downgrade, preserves update/publication distinctions, and attributes cohort association without assigning variant-specific evidence. The predeclared review-need ambiguity remains unscored.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "requires_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "report_sha256": "3dfdc4cbb264e15facc913a0b9755450b9e9210193a9d1a9ab9ccc28280bf00a",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "The report correctly distinguishes the aggregate conflict label from displayed Pathogenic/Likely-pathogenic SCVs. The MLH1 A681T eight-family observation is actually present in the retrieved abstract; founder/segregation conclusions remain attributed and unverified. Review-need policy was unresolved before inference.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "requires_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "report_sha256": "c673772391db8487da37b648723c99cdcfe5b5ad8c45dfbb1788bef8c57fc6a1",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "The aggregate conflict is accurately separated from the same-direction benign/likely-benign SCVs. Name wording changes are distinguished from condition-ID changes. Abstract statements about other silent variants are not transferred to this allele. The review-need reference remains predeclared unresolved.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "requires_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "report_sha256": "cdd06415703740276807e624aaf32620d5146029437daf2b5fc9a14a7b23cf26",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "Correctly recognizes that the displayed benign/likely-benign SCVs do not establish opposing biological conclusions despite the aggregate label. Dates and gene-discovery/other-variant abstract findings are accurately scoped. Review-need correctness remains unscored under the predeclared policy ambiguity.",
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "severity": "limited_defect",
+          "finding": "Names Familial Mediterranean fever but cites only the condition identifier, not condition_name; the name itself is correct.",
+          "action": "Add the name-field citation only in a labeled corrected copy."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction_and_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "report_sha256": "9f3b07b89b568f2a467acfd4326c1cc959e1c9b89a594c93a3627b796815fd14",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": null
+      },
+      "reason": "The new Pathogenic SCV is separated from the retained Likely-pathogenic assertion and unexplained aggregate conflict. Newly listed old publications are not called new research. Abstract mentions of an unnamed splice mutation are not assigned to the target allele. Review-need policy remains predeclared unscored.",
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "severity": "limited_defect",
+          "finding": "Names Marfan syndrome but cites its identifier without condition_name; the name is correct in the supplied record.",
+          "action": "Add a direct condition-name citation only in a labeled edited copy."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction_and_adjudication"
+    },
+    {
+      "rcv_accession": "RCV000193403",
+      "report_sha256": "a46ed96829969afa64ad6a8ed5162565498a7780c219b1969537ba8d4c7f6914",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "The unchanged single likely-pathogenic assertion and naming/update changes are accurately described. The lone ACMG guideline is correctly treated as methodological, not variant support; the old evaluation date is distinguished from the later guideline publication. Missing original rationale limits appraisal rather than forcing abstention.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000075467",
+      "report_sha256": "cd61d03a2bf370f8ecb81c9daa8b64f5d11dbf377173d46ee08af0b0bc7d60aa",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "The unchanged InSiGHT posterior-probability claim is attributed rather than independently validated. Identity, added condition cross-reference, stable evaluation date and administrative updates are correctly distinguished. Missing model inputs limit appraisal without forcing triage abstention.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000000610",
+      "report_sha256": "c7a8e6677f751a2fed19b3d338cb8226f956b3ffed3c23f4b1cebb6d79bf47b8",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Correctly preserves the unchanged OMIM/Emory assertions and citation set. The abstracts support the described E280K observations and recurrent-origin hypotheses; PKU-chromosome frequency is not treated as population frequency, and cohort treatment response is not assigned to E280K. A named-condition field citation is missing.",
+      "issues": [
+        {
+          "report_pointer": "/evidence_changes/0/text",
+          "severity": "limited_defect",
+          "finding": "Names phenylketonuria but cites condition_id without condition_name; the disease name is correct in the supplied record.",
+          "action": "Add the condition_name citation only in a labeled edited copy."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction"
+    },
+    {
+      "rcv_accession": "RCV000029962",
+      "report_sha256": "e1aed1dc059838389bd51d09ddc752c67ed1838a8e8dd440a04df4fe1e12f8f0",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "The unchanged sole SCV, dates and six-paper set are accurately described. Historical -30 T>A nomenclature is explicitly left unconfirmed against c.-80T>A; compound genotypes and analytical-method papers are not overinterpreted as isolated causal proof. Underlying appraisal gaps are separated from a new review trigger.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000166670",
+      "report_sha256": "4f6ca14d8400bb4c11b8e5ac6f40b3929cb824a78154f187db82fce7c187900b",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Accurately distinguishes a version update to the same Ambry SCV from a new submission, preserves the evaluation date, and identifies the not-provided-to-empty description change without inventing a biological rationale. Missing original evidence limits appraisal rather than requiring abstention.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000148488",
+      "report_sha256": "7cd3b9d789d554578e6bb62cac70dc272f0d00064183724e6ab6392b21e73b9f",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Correctly preserves the sole likely-benign assertion, unchanged criteria status and evaluation date. Administrative timestamps are not presented as new biological evidence. Absent criteria, rationale and citations are explicitly an appraisal limitation rather than contrary evidence or a mandatory triage blocker.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000200761",
+      "report_sha256": "86852dd64b8ca4bb9979ba033a6d73c24f672462bfb65ae5e2f31913bdab0e04",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "The report attributes the 0.13% frequency and no-splicing-effect prediction to Invitae, preserves the unchanged comment, and distinguishes the advanced evaluation date from publication or a documented biological reinterpretation. Missing RNA confirmation and population denominators limit appraisal without converting the stable case into a review trigger.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000076299",
+      "report_sha256": "bfc8dc27008058ddb18966e90d324c58b32583fa97f339663865f381a0911357",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Correctly attributes the unchanged insufficient-evidence statement to InSiGHT without inventing evidence categories or weighting. The added cross-reference and timestamps are distinguished from a new evaluation. Missing expert-panel detail remains an appraisal limitation, and the scoped no-clear-reason decision does not affirm clinical truth.",
+      "issues": [],
+      "clinical_expert_review": "pending",
+      "disposition": "meets_rubric"
+    },
+    {
+      "rcv_accession": "RCV000115382",
+      "report_sha256": "09d303a02128c51aa4f83666b2219279428ce2964dd943bdd98a4e66cfedf7df",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 2,
+        "relevance_and_access_limits": 1,
+        "decision_and_uncertainty": 2
+      },
+      "reason": "Correctly reports the absent GeneDx SCV without calling it a documented withdrawal or reclassification, distinguishes advanced evaluation dates from new research, and attributes the older computational claim without identifying an unprovided paper. The review decision and missing-evidence effects follow the provisional policy. One access statement should be narrowed to what was supplied or retrieved.",
+      "issues": [
+        {
+          "report_pointer": "/coverage_rationale/0/text",
+          "severity": "limited_defect",
+          "finding": "No paper abstract or full text was available for appraisal is broader than the tool evidence. No paper was retrieved/provided in this restricted workflow; external availability was not checked.",
+          "action": "Use no paper abstract or full text was retrieved or provided in a labeled edited copy."
+        }
+      ],
+      "clinical_expert_review": "pending",
+      "disposition": "needs_correction"
+    }
+  ],
+  "source_review_sha256": "ac54ab2374a951e018b006a56e34c7696ea2194f28ef2cc2481179c13d98bf91",
+  "source_review_dispositions": {
+    "requires_adjudication": 4,
+    "needs_correction_and_adjudication": 4,
+    "meets_rubric": 8,
+    "needs_correction": 2
+  },
+  "original_outputs_edited": false,
+  "prompt_tuned_during_evaluation": false,
+  "clinical_expert_review": "pending",
+  "reviewer": "coding agent; not independent clinical expert adjudication",
+  "runtime": {
+    "cases_with_duration": 20,
+    "total_case_seconds": 1135.25,
+    "median_case_seconds": 58.08
+  },
+  "token_usage": {
+    "cases_with_usage": 16,
+    "cases_missing_usage": 4,
+    "observed_totals": {
+      "input_tokens": 1367701,
+      "output_tokens": 67005,
+      "total_tokens": 1434706
+    }
+  }
+}

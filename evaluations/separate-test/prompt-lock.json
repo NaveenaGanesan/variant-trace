@@ -1,0 +1,9 @@
+{
+  "rubric_version": "1.0",
+  "instructions_sha256": "debe1080d7018271ac9b85e7b63e7a2f5ea0dc78bc1b8a7f3885482d0325ad75",
+  "output_schema_sha256": "7b68f1818838b9ae99ade413114a464464ff5eddc45c3c76ed0bdc2e3335534d",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "selection_protocol_sha256": "78344fc4be08fe0ba582a520f7850c073f0deb3eacc9873b066827c0f7ab84ea",
+  "model_facing_changes": false
+}

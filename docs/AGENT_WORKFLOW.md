@@ -38,6 +38,55 @@ review-recommendation ambiguity, and source inspection found an abstract-cleanin
 bug. Future runs use an HTML parser and record instruction/schema/implementation
 hashes; frozen original and repeat artifacts were preserved.
 
+## Rubric version 1.0
+
+The user approved the rubric on December 21, 2026. New generation uses the strict
+`RubricInvestigation` schema: `review_need`, `evidence_coverage`, `change_alert`,
+separate cited rationales, and missing items with their effects and next actions.
+`Investigation` remains the legacy artifact model; `parse_report` dispatches by
+version rather than rewriting old reports.
+
+Structural validation rejects an unexplained blocking-gap/decision contradiction,
+coverage inconsistent with reported missing items, a missed classification-change
+alert, and unsupported source references. These checks cannot prove that a
+described gap is genuinely decisive or that a rationale is scientifically sound.
+
+`rubric_suite.py` freezes corrected source payloads, approved development references,
+rubric/instruction/schema/implementation hashes, model and reasoning settings
+before generation. It executes three trials for each of the five cases, with
+each trial in a separate hosted session. Case-specific expected decisions are
+used only in the subsequent audit and never exposed through the retrieval tools.
+Resuming preserves successful cases and reads persisted server state for an
+interrupted turn; it does not silently submit that task again.
+
+## Citation repair after the separate test
+
+`citation_inventory.py` is the shared identifier inventory used by deterministic
+reports, bibliography retrieval, the agent allowlist and report validation. It
+retains structured IDs and extracts explicit PMID lists and PubMed links from
+comments/descriptions. It preserves record-relative JSON pointers and character
+offsets; author/year strings, gene coordinates and unmarked numbers do not become
+retrieval permissions. IDs are deduplicated while individual mentions are retained.
+
+The `get_record` envelope includes the inventory next to its unchanged `data`
+record. Inventory pointers refer to fields inside that record, not to the envelope.
+`get_paper` returns `cited_by` provenance alongside access metadata. Citation linkage
+does not establish that a paper supports the variant-specific assertion. A paper
+assessment still requires retrieval and a citation to that paper; citing only the
+submitter's comment cannot masquerade as a paper appraisal. Retrieval failures
+and repeat cache calls are logged.
+
+New runs save `citation-inventory.json` and record the citation-policy version and
+implementation hash. Suite freezes include that hash. Recovery refuses to apply
+a different implementation to an old run. Independent cache metadata can live in
+the cache directory, allowing regression retrieval without replacing a frozen
+dataset's bibliography.
+
+The [repair regression](../evaluations/citation-repair/README.md) made no new model
+runs and preserved original failures. The [policy clarification draft](REFERENCE_POLICY_PROPOSAL.md)
+is for review only and is not supplied to the agent. The approved rubric and
+prompt/schema/tool-description wording have not changed for this repair.
+
 ## Execution
 
 1. Validate the input extraction hash against the archive manifest. Re-parse saved

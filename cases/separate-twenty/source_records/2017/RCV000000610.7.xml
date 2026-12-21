@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16351770">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000277.1(PAH):c.838G&gt;A (p.Glu280Lys) AND Phenylketonuria</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2016-12-07" ID="58113">
+    <ClinVarAccession Acc="RCV000000610" Version="7" Type="RCV" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-07-15">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15612053">
+        <Attribute Type="Description">Lyonnet et al. (1989) found a change of glu280-to-lys (E280K) in a child with a variant form of phenylketonuria (PKU; 261600). The enzyme showed partial residual activity. The mutation was linked to a rare RFLP haplotype at the PAH locus found in South Europe and North Africa. In studies to the time of publication, the genotype-haplotype association was both inclusive and exclusive. Okano et al. (1990) demonstrated the E280K mutation in association with haplotype 1 in a patient in Denmark. Lyonnet et al. (1989) found this mutation in association with haplotype 38, representing about 10% of all PKU alleles in North Africa. Okano et al. (1990) suggested that this was a recurrent mutation. The site of the mutation involves a CpG dinucleotide.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1971144</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2564729</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="15612053">
+        <Attribute Type="Description">From analysis of the PAH mutation database, Byck et al. (1997) demonstrated that the E280K allele accounts for 1.5% of PKU chromosomes worldwide. It occurs on 4 different haplotypes in Europeans and on haplotypes 1 and 2 in Quebec. Whereas a single recombination event could explain the 2 haplotype associations in Quebec, the mutation involves a CpG dinucleotide, a recognized mutation hotspot. By analyzing multiallelic markers 5-prime and 3-prime to the E280K allele on 12 mutant and 30 normal chromosomes, Byck et al. (1997) concluded that recurrent mutation is the likely origin of E280K in Quebec. Byck et al. (1997) found 48 CpG sites (sense and antisense strands) in the PAH gene. Of these, 7 were devoid of known mutations, 16 harbored 'PKU' alleles involving CpG doublets, and the remainder contained mutations that did not involve a C-to-T or G-to-A substitution in the doublet. These hypermutable CpG sites were found to harbor 32 different mutations in association with at least 66 different haplotypes and resulting hyperphenylalaninemia.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">9101291</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15612133">
+        <Attribute integerValue="17" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="580">
+      <Measure Type="single nucleotide variant" ID="15619">
+        <Name>
+          <ElementValue Type="Preferred">NM_000277.1(PAH):c.838G&gt;A (p.Glu280Lys)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00004(T)</Attribute>
+          <XRef DB="dbSNP" ID="62508698" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs62508698" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.000153775181</Attribute>
+          <XRef DB="dbSNP" ID="62508698" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.838G&gt;A" Accession="NM_000277" Version="1" Type="HGVS, coding, RefSeq">NM_000277.1:c.838G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.69784G&gt;A" Accession="NG_008690" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008690.1:g.69784G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.102852819C&gt;T" Accession="NC_000012" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000012.12:g.102852819C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.103246597C&gt;T" Accession="NC_000012" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000012.11:g.103246597C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.E280K:GAA&gt;AAA</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu280Lys" Accession="P00439" Type="HGVS, protein">P00439:p.Glu280Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu280Lys" Accession="NP_000268" Version="1" Type="HGVS, protein, RefSeq">NP_000268.1:p.Glu280Lys</Attribute>
+          <XRef ID="CM890094" DB="HGMD" />
+          <XRef Type="rs" ID="62508698" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000277.1:Ex7</Attribute>
+          <XRef ID="CM890094" DB="HGMD" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000277.1:c.838G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E280K</Attribute>
+          <XRef Type="Allelic variant" ID="612349.0004" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">GLU280LYS</Attribute>
+          <XRef Type="Allelic variant" ID="612349.0004" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>12q23.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="102852819" stop="102852819" display_start="102852819" display_stop="102852819" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="103246597" stop="103246597" display_start="103246597" display_stop="103246597" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">phenylalanine hydroxylase</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">PAH</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="102838326" stop="102917603" display_start="102838326" display_stop="102917603" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="103232103" stop="103311380" display_start="103232103" display_stop="103311380" variantLength="79278" Strand="-" />
+          <XRef ID="5053" DB="Gene" />
+          <XRef Type="MIM" ID="612349" DB="OMIM" />
+          <XRef ID="HGNC:8582" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef ID="P00439#VAR_000980" DB="UniProtKB" />
+        <XRef Type="Allelic variant" ID="612349.0004" DB="OMIM" />
+        <XRef Type="rs" ID="62508698" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000277.1(PAH):c.838G&gt;A (p.Glu280Lys)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="159">
+      <Trait ID="3795" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Phenylketonuria</ElementValue>
+          <XRef ID="Phenylketonuria/5714" DB="Genetic Alliance" />
+          <XRef ID="154735006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Phenylketonurias</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Classic phenylketonuria</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">PKU</ElementValue>
+          <XRef Type="MIM" ID="261600" DB="OMIM" />
+          <XRef ID="7383" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Phenylalanine hydroxylase (PAH) deficiency results in intolerance to the dietary intake of the essential amino acid phenylalanine and produces a spectrum of disorders. The risk of adverse outcome varies based on the degree of PAH deficiency. Without effective therapy, most individuals with severe PAH deficiency, known as classic PKU, develop profound and irreversible intellectual disability. Affected individuals on an unrestricted diet who have phenylalanine levels above normal but below 1200 μmol/L (20 mg/dL) are at much lower risk for impaired cognitive development in the absence of treatment.</Attribute>
+          <XRef ID="NBK1504" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000260641" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000271419" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000311734" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330994" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501648" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502151" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505064" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505124" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000506557" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507953" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509046" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552033" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000260641" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330994" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505064" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505124" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000506557" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507953" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509046" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="716" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">phenylketonuria</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301677</ID>
+          <ID Source="BookShelf">NBK1504</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="USPSTF, 2008">
+          <ID Source="pmc">2267416</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21915151</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2014">
+          <ID Source="PubMed">24385074</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2014">
+          <ID Source="pmc">3918542</ID>
+        </Citation>
+        <Citation Type="Suggested Reading" Abbrev="Camp et al., 2014">
+          <ID Source="PubMed">24667081</ID>
+        </Citation>
+        <XRef ID="C0031485" DB="MedGen" />
+        <XRef ID="716" DB="Orphanet" />
+        <XRef Type="MIM" ID="261600" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="20760">
+    <ClinVarSubmissionID localKey="612349.0004_PHENYLKETONURIA" submitter="OMIM" submitterDate="2016-10-20" title="PAH, GLU280LYS_PHENYLKETONURIA" />
+    <ClinVarAccession Acc="SCV000020760" Version="3" Type="SCV" OrgID="3" DateUpdated="2016-10-23" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="1997-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="612349.0004" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">Lyonnet et al. (1989) found a change of glu280-to-lys (E280K) in a child with a variant form of phenylketonuria (PKU; 261600). The enzyme showed partial residual activity. The mutation was linked to a rare RFLP haplotype at the PAH locus found in South Europe and North Africa. In studies to the time of publication, the genotype-haplotype association was both inclusive and exclusive. Okano et al. (1990) demonstrated the E280K mutation in association with haplotype 1 in a patient in Denmark. Lyonnet et al. (1989) found this mutation in association with haplotype 38, representing about 10% of all PKU alleles in North Africa. Okano et al. (1990) suggested that this was a recurrent mutation. The site of the mutation involves a CpG dinucleotide.</Attribute>
+        <Citation>
+          <ID Source="PubMed">2564729</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1971144</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="261600" Type="MIM" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">From analysis of the PAH mutation database, Byck et al. (1997) demonstrated that the E280K allele accounts for 1.5% of PKU chromosomes worldwide. It occurs on 4 different haplotypes in Europeans and on haplotypes 1 and 2 in Quebec. Whereas a single recombination event could explain the 2 haplotype associations in Quebec, the mutation involves a CpG dinucleotide, a recognized mutation hotspot. By analyzing multiallelic markers 5-prime and 3-prime to the E280K allele on 12 mutant and 30 normal chromosomes, Byck et al. (1997) concluded that recurrent mutation is the likely origin of E280K in Quebec. Byck et al. (1997) found 48 CpG sites (sense and antisense strands) in the PAH gene. Of these, 7 were devoid of known mutations, 16 harbored 'PKU' alleles involving CpG doublets, and the remainder contained mutations that did not involve a C-to-T or G-to-A substitution in the doublet. These hypermutable CpG sites were found to harbor 32 different mutations in association with at least 66 different haplotypes and resulting hyperphenylalaninemia.</Attribute>
+        <Citation>
+          <ID Source="PubMed">9101291</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">PAH, GLU280LYS</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU280LYS</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">PAH</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="612349.0004" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">PHENYLKETONURIA</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="192480">
+    <ClinVarSubmissionID localKey="1687_100998" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Emory Genetics Laboratory,Emory University" submitterDate="2016-11-03" />
+    <ClinVarAccession Acc="SCV000110388" Version="5" Type="SCV" OrgID="500060" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-07-15">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">23500595</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2564729</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Emory Genetics Laboratory" ID="1687" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">EGL Classification Definitions</Attribute>
+      <Citation>
+        <URL>http://geneticslab.emory.edu/emvclass/EGLClassificationDefinitions.php</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Gender>mixed</Gender>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="17" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SingleHeterozygote" integerValue="17" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="Location">NM_000277.1:Ex7</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="12" alternateAllele="T" referenceAllele="C" start="103246597" stop="103246597" variantLength="1" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">PAH</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="HGMD" ID="CM890094" />
+        <XRef DB="dbSNP" ID="62508698" Type="rsNumber" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="261600" Type="MIM" />
+      </Trait>
+    </TraitSet>
+    <Citation Type="general">
+      <ID Source="PubMed">23757202</ID>
+    </Citation>
+    <Citation>
+      <URL>http://geneticslab.emory.edu/emvclass/emvclass.php?approved_symbol=PAH</URL>
+    </Citation>
+  </ClinVarAssertion>
+</ClinVarSet>
+

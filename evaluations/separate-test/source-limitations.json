@@ -1,0 +1,47 @@
+{
+  "identified_before_inference": true,
+  "inline_pmids_not_in_structured_allowlist": [
+    {
+      "rcv_accession": "RCV000122796",
+      "source_id": "old",
+      "pointer": "/submissions/0/comments/0",
+      "pmid": "24728327"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "source_id": "new",
+      "pointer": "/submissions/1/comments/0",
+      "pmid": "12624141"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "source_id": "new",
+      "pointer": "/submissions/1/comments/0",
+      "pmid": "16034045"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "source_id": "new",
+      "pointer": "/submissions/1/comments/0",
+      "pmid": "21642682"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "source_id": "new",
+      "pointer": "/submissions/1/comments/0",
+      "pmid": "17569143"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "source_id": "new",
+      "pointer": "/submissions/1/comments/0",
+      "pmid": "21642682"
+    }
+  ],
+  "policy": "Retain the existing extraction/retrieval behavior for this frozen test; log refused inline-only citation requests as retrieval limitations rather than silently changing the tool or prompt.",
+  "notes": [
+    "Historical aggregate conflicts are not necessarily biologically opposing SCV assessments.",
+    "Four changed-label cases are literature-catalogue de-assertions; one starts without a clinical assertion.",
+    "Prespecified selection was retained after inspecting these issues; no model outcomes were used to reselect cases."
+  ]
+}

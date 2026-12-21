@@ -9,12 +9,14 @@ import urllib.request
 
 from clinvar_archive import digest, write_json
 from case_reports import load_records, pmids
+from citation_inventory import POLICY_VERSION, citation_inventory
 
 
-def retrieve(directory, cache):
+def retrieve(directory, cache, metadata_path=None):
     directory, cache = Path(directory), Path(cache)
-    identifiers = sorted(set().union(*(pmids(r) for year in ("2016", "2017")
-                         for r in load_records(directory / f"{year}.jsonl").values())), key=int)
+    records = [(str(year), r) for year in (2016, 2017)
+               for r in load_records(directory / f"{year}.jsonl").values()]
+    identifiers = sorted(set().union(*(pmids(r) for _, r in records)), key=int)
     if not identifiers or len(identifiers) > 100:
         raise ValueError("retrieval supports 1–100 PMIDs per development dataset")
     query = "SRC:MED AND (" + " OR ".join(f"EXT_ID:{p}" for p in identifiers) + ")"
@@ -33,12 +35,15 @@ def retrieve(directory, cache):
                 "response_sha256": digest(response_path),
                 "limitations": "Current bibliographic metadata, not a historical evidence snapshot. "
                 "Abstract retrieval does not establish variant-specific relevance or permit independent classification.",
+                "citation_policy": POLICY_VERSION,
+                "citation_inventory": [{"year": year, "rcv_accession": r["rcv_accession"],
+                                        "citations": citation_inventory(r)} for year, r in records],
                 "papers": [{"pmid": p, "title": returned[p].get("title"),
                             "doi": returned[p].get("doi"),
                             "first_publication_date": returned[p].get("firstPublicationDate"),
                             "abstract_available": bool(returned[p].get("abstractText")),
                             "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{p}/"} for p in identifiers]}
-    write_json(directory / "literature.json", metadata)
+    write_json(Path(metadata_path) if metadata_path else directory / "literature.json", metadata)
     return len(identifiers)
 
 
@@ -46,8 +51,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
     parser.add_argument("--cache", type=Path, default=Path("data/literature"))
+    parser.add_argument("--metadata", type=Path, help="Write a separate bibliography without replacing the dataset metadata")
     args = parser.parse_args()
-    print(f"Retrieved metadata for {retrieve(args.directory, args.cache)} PubMed citations")
+    print(f"Retrieved metadata for {retrieve(args.directory, args.cache, args.metadata)} PubMed citations")
 
 
 if __name__ == "__main__":

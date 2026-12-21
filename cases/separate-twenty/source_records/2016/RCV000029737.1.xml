@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9871262">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000138.4(FBN1):c.4460-8G&gt;A AND Marfan syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-29" ID="87240">
+    <ClinVarAccession Acc="RCV000029737" Version="1" Type="RCV" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>2</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9312754">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9312755">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="36075">
+      <Measure Type="single nucleotide variant" ID="44739">
+        <Name>
+          <ElementValue Type="Preferred">NM_000138.4(FBN1):c.4460-8G&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.4460-8G&gt;A">LRG_778t1:c.4460-8G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.4460-8G&gt;A">NM_000138.4:c.4460-8G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.182247G&gt;A">LRG_778:g.182247G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.182247G&gt;A">NG_008805.2:g.182247G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.48468542C&gt;T" integerValue="38">NC_000015.10:g.48468542C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.48760739C&gt;T" integerValue="37">NC_000015.9:g.48760739C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_000138.4:c.4460-8G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>15q21.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="15" Accession="NC_000015.10" start="48468542" stop="48468542" display_start="48468542" display_stop="48468542" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="15" Accession="NC_000015.9" start="48760739" stop="48760739" display_start="48760739" display_stop="48760739" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">fibrillin 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">FBN1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2014-06-04" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=FBN1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2014-06-04" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=FBN1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="15" Accession="NC_000015.10" start="48408305" stop="48645787" display_start="48408305" display_stop="48645787" variantLength="237483" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="15" Accession="NC_000015.9" start="48700502" stop="48937984" display_start="48700502" display_stop="48937984" variantLength="237483" Strand="-" />
+          <XRef ID="2200" DB="Gene" />
+          <XRef Type="MIM" ID="134797" DB="OMIM" />
+          <XRef ID="HGNC:3603" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">11700157</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15241795</ID>
+        </Citation>
+        <XRef Type="rs" ID="193922204" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000138.4(FBN1):c.4460-8G&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="5402">
+      <Trait ID="2645" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Marfan syndrome</ElementValue>
+          <XRef ID="marfan-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="6975" DB="Office of Rare Diseases" />
+          <XRef ID="19346006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MARFAN SYNDROME, TYPE I</ElementValue>
+          <XRef Type="MIM" ID="154700" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Marfan's syndrome</ElementValue>
+          <XRef ID="Marfan+syndrome/4466" DB="Genetic Alliance" />
+          <XRef ID="19346006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Marfan syndrome, classic</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">MFS</ElementValue>
+          <XRef Type="MIM" ID="154700" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">MFS1</ElementValue>
+          <XRef Type="MIM" ID="154700" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000260569" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000329388" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500240" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500382" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500398" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500400" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500433" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500477" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500817" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505642" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511224" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519036" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519266" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519381" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520495" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520873" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520874" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522242" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523358" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523359" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523829" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525816" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525817" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525925" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528383" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528496" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528536" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528650" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">All ages</Attribute>
+          <XRef ID="284963" DB="Orphanet" />
+          <XRef ID="558" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-5 / 10 000</Attribute>
+          <XRef ID="558" DB="Orphanet" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301510</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2010">
+          <ID Source="pmc">2987429</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2012">
+          <ID Source="PubMed">22237449</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AAP, 1996">
+          <ID Source="PubMed">8909500</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CSANZ, 2007">
+          <ID Source="PubMed">17188935</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AHA, 2004">
+          <ID Source="PubMed">15184297</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Orphanet, 2007">
+          <URL>https://www.orpha.net/data/patho/Pro/en/Emergency_Marfan.pdf</URL>
+          <CitationText>Orphanet, Marfan Syndrome, 2007</CitationText>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="Suggested Reading" Abbrev="Loeys et al., 2010">
+          <ID Source="PubMed">20591885</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CCS, 2014">
+          <ID Source="PubMed">24882528</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ESC, 2014">
+          <ID Source="PubMed">25173340</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C0024796" DB="MedGen" />
+        <XRef ID="284963" DB="Orphanet" />
+        <XRef ID="558" DB="Orphanet" />
+        <XRef Type="MIM" ID="154700" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="56540">
+    <ClinVarSubmissionID localKey="FBN1_4460-8G_A_081511" submitter="LabCorp" title="FBN1:c.4460-8G&gt;A and Marfan Syndrome" />
+    <ClinVarAccession Acc="SCV000052390" Version="1" Type="SCV" OrgID="500026" DateUpdated="2015-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>likely pathogenic</Description>
+    </ClinicalSignificance>
+    <CustomAssertionScore Type="QOD" Value="-1" />
+    <CustomAssertionScore Type="aFXN" Value="NA" />
+    <CustomAssertionScore Type="pFXN" Value="0" />
+    <CustomAssertionScore Type="pbGP" Value="NA" />
+    <CustomAssertionScore Type="tbGP" Value="-1" />
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal dominant</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/pttb9itm/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">11700157</ID>
+        </Citation>
+        <Comment>Variant found in 14 yr old pt with classic MFS with major involvement of skeletal system, Ocular system and cardiovascular systtem, no involvement of pulmonary system , minor involvement of skin, no family history; unclear whether controls were tested for this variant.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Comment>6 year old boy with ectopia lentis, aortic root dilation, and some skeletal features; he is being re-evaluated for both the cardio and skeletal features in November 2011 to be certain; but docs strongly suspect MFS; in addition, his parents were tested for this variant and they did not carry it so the mutation is a de novo mutation.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>FBN1:c.6997+17C&gt;G</Name>
+          <Zygosity>SingleHeterozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>FBN1:c.1415G&gt;A</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000138.4:c.4460-8G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Description">intronic mutation</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">FBN1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">11700157</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15241795</ID>
+        </Citation>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Marfan Syndrome</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">MFS</ElementValue>
+        </Symbol>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

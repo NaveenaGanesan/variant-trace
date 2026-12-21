@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9582788">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000238.3(KCNH2):c.872T&gt;C (p.Met291Thr) AND Congenital long QT syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-10-21" DateLastUpdated="2015-12-05" ID="151919">
+    <ClinVarAccession Acc="RCV000058266" Version="2" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9025190">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="67537">
+      <Measure Type="single nucleotide variant" ID="78433">
+        <Name>
+          <ElementValue Type="Preferred">NM_000238.3(KCNH2):c.872T&gt;C (p.Met291Thr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.872T&gt;C">LRG_288t1:c.872T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.872T&gt;C">LRG_288t2:c.872T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.872T&gt;C">NM_000238.3:c.872T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.872T&gt;C">NM_172056.2:c.872T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.24824T&gt;C">LRG_288:g.24824T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.24824T&gt;C">NG_008916.1:g.24824T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.150958103A&gt;G" integerValue="38">NC_000007.14:g.150958103A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.150655191A&gt;G" integerValue="37">NC_000007.13:g.150655191A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Met291Thr">LRG_288p1:p.Met291Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Met291Thr">LRG_288p2:p.Met291Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Met291Thr">NP_000229.1:p.Met291Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Met291Thr">NP_742053.1:p.Met291Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000238.3:c.872T&gt;C" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">M291T</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>7q36.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="7" Accession="NC_000007.14" start="150958103" stop="150958103" display_start="150958103" display_stop="150958103" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="7" Accession="NC_000007.13" start="150655191" stop="150655191" display_start="150655191" display_stop="150655191" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">potassium channel, voltage gated eag related subfamily H, member 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">KCNH2</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="7" Accession="NC_000007.14" start="150944955" stop="150978313" display_start="150944955" display_stop="150978313" variantLength="33374" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="7" Accession="NC_000007.13" start="150642043" stop="150675401" display_start="150642043" display_stop="150675401" variantLength="33359" Strand="-" />
+          <XRef ID="3757" DB="Gene" />
+          <XRef Type="MIM" ID="152427" DB="OMIM" />
+          <XRef ID="HGNC:6251" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">19716085</ID>
+        </Citation>
+        <XRef Type="rs" ID="199472881" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000238.3(KCNH2):c.872T&gt;C (p.Met291Thr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13751">
+      <Trait ID="18758" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Congenital long QT syndrome</ElementValue>
+          <XRef ID="442917000" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Familial long QT syndrome</ElementValue>
+          <XRef ID="768" DB="Orphanet" />
+        </Name>
+        <XRef ID="C1141890" DB="MedGen" />
+        <XRef ID="768" DB="Orphanet" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="150082" SubmissionName="LQT_201201">
+    <ClinVarSubmissionID localKey="LRG_288t1:c.872T&gt;C|MedGen:C1141890" submitter="Cardiovascular Biomedical Research Unit Royal Brompton &amp; Harefield NHS Foundation Trust" submitterDate="2014-02-25" />
+    <ClinVarAccession Acc="SCV000089786" Version="2" Type="SCV" OrgID="500163" DateUpdated="2015-06-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">19716085</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">LRG_288t1:c.872T&gt;C</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Congenital long QT syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C1141890" Type="CUI" />
+      </Trait>
+    </TraitSet>
+    <Comment>Long QT syndrome</Comment>
+  </ClinVarAssertion>
+</ClinVarSet>
+

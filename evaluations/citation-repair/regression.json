@@ -1,0 +1,242 @@
+{
+  "scope": "Existing-case retrieval/validation regression; not a new model evaluation",
+  "model_inference_runs": 0,
+  "clinical_grading_performed": false,
+  "original_failures_rescored": false,
+  "cases_checked": 20,
+  "unique_papers_retrieved": 30,
+  "newly_retrievable_pmids": [
+    "12624141",
+    "16034045",
+    "17569143",
+    "21642682",
+    "24728327"
+  ],
+  "original_artifacts_unchanged": 490,
+  "citation_policy": "structured-and-explicit-narrative-v1",
+  "instructions_sha256": "debe1080d7018271ac9b85e7b63e7a2f5ea0dc78bc1b8a7f3885482d0325ad75",
+  "output_schema_sha256": "7b68f1818838b9ae99ade413114a464464ff5eddc45c3c76ed0bdc2e3335534d",
+  "implementation_sha256": "cdfd61923921ff2d8ccd2e34266e847a46bcd4e098088fdc51e70f3aad3e2fc2",
+  "citation_implementation_sha256": "9b83bf52963f0c0ebc6acac808c982638fbe1066f3553dc64bbeb492fac50acc",
+  "metadata_sha256": "a30876083f6374061c24baace890b1d0e6a7dda2262adef2f9636c6abe3754dd",
+  "raw_bibliography_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+  "local_artifacts": "output/citation-repair/20261221T225708342926Z",
+  "cases": [
+    {
+      "rcv_accession": "RCV000000610",
+      "cited_pmids": [
+        "1971144",
+        "2564729",
+        "9101291",
+        "23500595",
+        "23757202"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "63accd59d7eef8e2d5394aba8760387055d722e97dd79c907243617c3fbf1e65",
+      "inventory_sha256": "5a5cd3840923f86a34f2e4093da72ccfe8bb4ab537a57803c3b55bb0ea96e4fa"
+    },
+    {
+      "rcv_accession": "RCV000057626",
+      "cited_pmids": [
+        "19716085",
+        "22581653"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "fb33079c63a526a9feb32ee1192ee1059434535287e5111c2e0a70c976f8b324",
+      "inventory_sha256": "c9839535ffc5262a8c12332b29cbedfafb85b97c76795c371f61129f55fbbd94"
+    },
+    {
+      "rcv_accession": "RCV000057688",
+      "cited_pmids": [
+        "16414944",
+        "22581653"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "24754ccd260edcde0fcebd5da2cfe800d3c4220644436e7019bd004462e5ad2a",
+      "inventory_sha256": "5d3d82b461ed77946fa4661b8ccb0d08a10db82a049ea06b7edf5678509ff51e"
+    },
+    {
+      "rcv_accession": "RCV000058262",
+      "cited_pmids": [
+        "19716085",
+        "22581653"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "f45ea359b5317a780f84f5f0211f4f33fec30e5698bc314231358419eea23529",
+      "inventory_sha256": "c9839535ffc5262a8c12332b29cbedfafb85b97c76795c371f61129f55fbbd94"
+    },
+    {
+      "rcv_accession": "RCV000058266",
+      "cited_pmids": [
+        "19716085",
+        "22581653"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "14564799bd5a434794b7767d875424df5277988f551b0e25e60bac27e1fe016b",
+      "inventory_sha256": "c9839535ffc5262a8c12332b29cbedfafb85b97c76795c371f61129f55fbbd94"
+    },
+    {
+      "rcv_accession": "RCV000115382",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "7c4fc3a4136e41c4358906127246060f4278b0051dffe6c3bb247524a6c42a81",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000166670",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "0f9b688a7c1478122a7aedec5f77b4e9acffe92f2da8afe7b78e80b5f3909792",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000193403",
+      "cited_pmids": [
+        "25741868"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "4b8f9594b82db972a2ed60508e85980c3cd691dced6bcef3cd4d29a48ea78bd3",
+      "inventory_sha256": "a487725fcc4a4632cd586eba3f64d9066aa889f6e93454e49dcb038decb4b364"
+    },
+    {
+      "rcv_accession": "RCV000200761",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "e29fa514ba6eea2ecb72f69992c5136e02f6246f7e54a531e7c44d0a1d1d54e3",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000148488",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "c259d14edd352d1545afda0465aa2a3413fc3658f36b83a410e01bf8a5c115fc",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000018632",
+      "cited_pmids": [
+        "16451135"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "23565d0b66c190f3a64d709376a3a12893b4dac41da54c4ea3412e8befc9b23e",
+      "inventory_sha256": "ce36821ce7e77bb89a0f6dae1d5df522b0060a57b43d95660489d72781d2e1c2"
+    },
+    {
+      "rcv_accession": "RCV000122796",
+      "cited_pmids": [
+        "24728327"
+      ],
+      "newly_retrievable_pmids": [
+        "24728327"
+      ],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "899e867fc30d3b7714abeb87201abb194a92fb32091a71de798baed55a0f6599",
+      "inventory_sha256": "56c7ecca54a9f9a030dfb0e1991fb362f4884784c0c1390310f96ada18bb2d01"
+    },
+    {
+      "rcv_accession": "RCV000075467",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "d151c32d0c22e403cb08484133a14a7ec7f4334c65cd8804786655ca3e1a122a",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "cited_pmids": [
+        "12624141",
+        "16034045",
+        "17569143",
+        "21642682"
+      ],
+      "newly_retrievable_pmids": [
+        "12624141",
+        "16034045",
+        "17569143",
+        "21642682"
+      ],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+      "inventory_sha256": "f7c935704991575c6d2d788b5b02090e3d9e74bcb675ad9f79337a39b58c0270"
+    },
+    {
+      "rcv_accession": "RCV000076299",
+      "cited_pmids": [],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "1a8e67dc2ac911431af4930c7eb0e3dd2b63c3d511aa0e94407c2276bf777668",
+      "inventory_sha256": "0730501c687ef0b0e86eb6fad681d045f9e7b492c575051c25eacb74bc35ab27"
+    },
+    {
+      "rcv_accession": "RCV000029365",
+      "cited_pmids": [
+        "8533760",
+        "16088907"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "9396bab49fbc255d28e193c221cd5438f552b34efa6224d4fa1b3c04bed2f55d",
+      "inventory_sha256": "084c01a9edeec979801bc06889727cfb2021800056f7973902ce34acf780f69f"
+    },
+    {
+      "rcv_accession": "RCV000029737",
+      "cited_pmids": [
+        "11700157",
+        "15241795",
+        "18087243",
+        "19293843"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "05602634d6c266ffaec39ac2700aacafe590a8713006722bbe9e8a423ca5e36c",
+      "inventory_sha256": "4f20bd5b56903ef895327b78c4ea066dfc3e30770e679f571c7ef96a00213dde"
+    },
+    {
+      "rcv_accession": "RCV000029962",
+      "cited_pmids": [
+        "1390250",
+        "1917531",
+        "3382401",
+        "16311287",
+        "20704537",
+        "20854126"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "edf2e0a29bb1f5d4592a6f02ddf72afbc6fcbcea55d0c3d8f16ad4f0d826b371",
+      "inventory_sha256": "a91910403ba13be2f951ac23ee4f6117acda4dcf6d0e46ad01ce05db4711cb8b"
+    },
+    {
+      "rcv_accession": "RCV000030182",
+      "cited_pmids": [
+        "9288758",
+        "10364520"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "da51f91ddcd6e1e235d438c4c8c92d3ba91470c1b2d7593e5945c5652056220e",
+      "inventory_sha256": "b4041dcb67c6e5474e58148e3696afbc30b40c0dbc9e4328124585c7e6cef7f5"
+    },
+    {
+      "rcv_accession": "RCV000043270",
+      "cited_pmids": [
+        "15798777"
+      ],
+      "newly_retrievable_pmids": [],
+      "structural_fixture_validation": "passed",
+      "evidence_sha256": "235f6d079b4ef1686e4f3f734ead28c8f440cd891a21c43236d90780cc4b48dd",
+      "inventory_sha256": "e9e25120ccbaede012d8f4fdadccc4849e298c63b0bcc9699a2f0d5d088b9026"
+    }
+  ]
+}

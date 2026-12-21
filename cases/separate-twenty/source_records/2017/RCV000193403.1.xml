@@ -1,0 +1,241 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15974076">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000053.3(ATP7B):c.1772G&gt;A (p.Gly591Asp) AND Wilson disease</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-05" DateLastUpdated="2016-12-06" ID="462685">
+    <ClinVarAccession Acc="RCV000193403" Version="1" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-28">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15390152">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="210482">
+      <Measure Type="single nucleotide variant" ID="208049">
+        <Name>
+          <ElementValue Type="Preferred">NM_000053.3(ATP7B):c.1772G&gt;A (p.Gly591Asp)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.1772G&gt;A" Accession="NM_000053" Version="3" Type="HGVS, coding, RefSeq">NM_000053.3:c.1772G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.51526G&gt;A" Accession="NG_008806" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008806.1:g.51526G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.51964969C&gt;T" Accession="NC_000013" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000013.11:g.51964969C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.52539105C&gt;T" Accession="NC_000013" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000013.10:g.52539105C&gt;T</Attribute>
+          <XRef ID="37" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Gly591Asp" Accession="P35670" Type="HGVS, protein">P35670:p.Gly591Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Gly591Asp" Accession="NP_000044" Version="2" Type="HGVS, protein, RefSeq">NP_000044.2:p.Gly591Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000053.3:c.1772G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">G591D</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>13q14.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="13" Accession="NC_000013.11" start="51964969" stop="51964969" display_start="51964969" display_stop="51964969" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="13" Accession="NC_000013.10" start="52539105" stop="52539105" display_start="52539105" display_stop="52539105" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">ATPase copper transporting beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">ATP7B</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="13" Accession="NC_000013.11" start="51932669" stop="52012130" display_start="51932669" display_stop="52012130" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="13" Accession="NC_000013.10" start="52506804" stop="52585629" display_start="52506804" display_stop="52585629" variantLength="78826" Strand="-" />
+          <XRef ID="540" DB="Gene" />
+          <XRef Type="MIM" ID="606882" DB="OMIM" />
+          <XRef ID="HGNC:870" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef ID="P35670#VAR_044456" DB="UniProtKB" />
+        <XRef Type="rs" ID="797045402" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000053.3(ATP7B):c.1772G&gt;A (p.Gly591Asp)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1056">
+      <Trait ID="6125" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Wilson disease</ElementValue>
+          <XRef ID="wilson-disease" DB="Genetics Home Reference" />
+          <XRef ID="7893" DB="Office of Rare Diseases" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Wilson's disease</ElementValue>
+          <XRef ID="Wilson+disease/7506" DB="Genetic Alliance" />
+          <XRef ID="88518009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hepatolenticular degeneration</ElementValue>
+          <XRef ID="7893" DB="Office of Rare Diseases" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">WD</ElementValue>
+          <XRef Type="MIM" ID="277900" DB="OMIM" />
+          <XRef ID="7893" DB="Office of Rare Diseases" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">WND</ElementValue>
+          <XRef Type="MIM" ID="277900" DB="OMIM" />
+          <XRef ID="7893" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Wilson disease is a disorder of copper metabolism that can present with hepatic, neurologic, or psychiatric disturbances, or a combination of these, in individuals ranging from age three years to older than 50 years; symptoms vary among and within families. Liver disease includes recurrent jaundice, simple acute self-limited hepatitis-like illness, autoimmune-type hepatitis, fulminant hepatic failure, or chronic liver disease. Neurologic presentations include movement disorders (tremors, poor coordination, loss of fine-motor control, chorea, choreoathetosis) or rigid dystonia (mask-like facies, rigidity, gait disturbance, pseudobulbar involvement). Psychiatric disturbance includes depression, neurotic behaviors, disorganization of personality, and, occasionally, intellectual deterioration. Kayser-Fleischer rings, frequently present, result from copper deposition in Descemet's membrane of the cornea and reflect a high degree of copper storage in the body.</Attribute>
+          <XRef ID="NBK1512" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000260623" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000295690" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000313617" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327805" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500144" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501125" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000503091" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507952" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508735" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509712" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515523" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520457" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521900" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528288" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528632" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528928" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530035" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530097" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552033" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552345" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Childhood</Attribute>
+          <XRef ID="905" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000260623" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501125" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000503091" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507952" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508735" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509712" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515523" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520457" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521900" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528288" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528632" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528928" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530035" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530097" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552345" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="905" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">Wilson disease is an autosomal recessive disorder with a prevalence of 1/30,000, and a carrier frequency of 1/90.</Attribute>
+          <Citation Type="general">
+            <CitationText>Cox DW, Roberts E. (Updated 24 Jan 2006). Wilson Disease. In: GeneReviews at GeneTests: Medical Genetics Information Resource. Copyright, University of Washington, Seattle. 1997-2011. Available at http://www.genetests.com. Accessed 25 Jan 2011.</CitationText>
+          </Citation>
+          <XRef ID="GTR000295690" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500144" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">wilson_disease</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301685</ID>
+          <ID Source="BookShelf">NBK1512</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AASLD, 2008">
+          <ID Source="PubMed">18506894</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="EFNS, 2011">
+          <ID Source="PubMed">20482602</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C0019202" DB="MedGen" />
+        <XRef ID="905" DB="Orphanet" />
+        <XRef Type="MIM" ID="277900" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="458377">
+    <ClinVarSubmissionID localKey="NM_000053.3(ATP7B):c.1772G&gt;A|Wilson disease" submitter="Genetic Services Laboratory, University of Chicago" submitterDate="2015-09-15" />
+    <ClinVarAccession Acc="SCV000246743" Version="1" Type="SCV" OrgID="1238" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-28">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Genetic services laboratory" ID="NM_000053.3(ATP7B):c.1772G&gt;A" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000053.3:c.1772G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">ATP7B</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Wilson disease</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

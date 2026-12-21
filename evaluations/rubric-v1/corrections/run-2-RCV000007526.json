@@ -1,0 +1,436 @@
+{
+  "rubric_version": "1.0",
+  "rcv_accession": "RCV000007526",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate was Pathogenic, reviewed by an expert panel, with last evaluation dated 2013-03-28.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    },
+    {
+      "text": "OMIM reported Q493X in a patient with cystic fibrosis. CFTR2 attributed its pathogenic SCV assessment to clinical, functional and penetrance analysis. Invitae supplied no classification; this is not a conflicting assessment.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/1/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/2/classification"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is preserved: CFTR c.1477C>T (p.Gln493Ter), variation 7107, allele 22146, and cystic fibrosis (MedGen:C0010674) match across snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The same three SCV accessions, versions, assessments, evaluation dates and substantive descriptions/comments remain. There is no new submission or documented reinterpretation; update dates advance and Invitae's trailing whitespace disappears.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    },
+    {
+      "text": "RCV update dates advance from 2015-12-11 to 2016-12-17, while aggregate classification, review status and evaluation date remain unchanged. These update dates do not establish a new evaluation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    },
+    {
+      "text": "The citation union remains PMIDs 2236053, 23974870 and 18456578; none is newly listed. Their publication dates are 1990, 2013 and 2008 respectively, so no newly published research is documented by this update.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:18456578",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No substantive submitter disagreement emerges. The consensus abstract cautions against using genotype alone for diagnosis or prognosis, but supplies no Q493X-specific finding challenging the older classification.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "PMID:18456578",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Neither research abstract identifies Q493X-specific results. The historical patient association and clinical/functional/penetrance basis remain attributed submitter claims rather than independently appraised variant-level findings.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "text": "Retrieved papers provide current abstracts/metadata, not historical full-text evidence snapshots. Their publication dates, SCV evaluation dates and record update dates describe different events.",
+      "citations": [
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:18456578",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected evidence, the older basis remains unchallenged: substantive SCV rationales and cited sources are unchanged, with no new disagreement or variant-specific finding. Administrative updates supply no clear reason for expert re-review. This does not independently validate pathogenicity.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The records support comparison and triage, but the underlying patient observation and CFTR2 clinical, functional and penetrance assertions cannot be fully appraised from abstracts lacking variant-level results. These material gaps limit appraisal without blocking the no-clear-reason decision.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "No classification change, identity change or substantive change in submitter disagreement is documented. The aggregate remains Pathogenic and the SCV assessments remain unchanged.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-specific clinical, functional and penetrance data supporting the CFTR2 assertion, including applicable tables and assay details, are unavailable.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "For substantive validation, obtain the cited study's variant-level results and historical CFTR2 rationale; inspect phenotype, functional measurements and penetrance evidence for Q493X.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23974870",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Original Q493X patient-level evidence underlying OMIM's report is unavailable beyond its summary; the abstract does not identify this variant.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the original variant-specific report and inspect the reported genotype, phenotype and any family evidence before independently validating the association.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:2236053",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "2236053",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Variant relevance is established by OMIM's explicit Q493X attribution. The abstract describes CFTR mutation discovery in families, including nonsense variants, but does not independently establish Q493X-specific patient or functional findings.",
+        "citations": [
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions"
+          },
+          {
+            "source_id": "PMID:2236053",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "23974870",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes cohort-based clinical, functional and penetrance evaluation of CFTR variants. It supports the general evidence framework cited by CFTR2 but does not identify Q493X-specific results; its inclusion in any reported category cannot be verified here.",
+        "citations": [
+          {
+            "source_id": "PMID:23974870",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/pmids"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "18456578",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "This consensus discusses interpreting CF mutation testing and integrating clinical and functional evidence. The abstract provides no variant-specific pathogenicity result; Invitae cites it without supplying a classification.",
+        "citations": [
+          {
+            "source_id": "PMID:18456578",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/2/pmids"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/2/classification"
+          }
+        ]
+      }
+    }
+  ]
+}

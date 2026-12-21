@@ -1,0 +1,379 @@
+{
+  "rubric_version": "1.0",
+  "rcv_accession": "RCV000035995",
+  "previous_classification": "Likely pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate reflected one LMM submission, SCV000059647.3. LMM reported seven individuals with HCM, segregation in five relatives, absence from large population studies, conservation, and computational prediction; it retained uncertainty and requested additional studies.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is stable: both snapshots concern MYH7 c.715G>A (p.Asp239Asn), variation 43100, and primary familial hypertrophic cardiomyopathy (MedGen:C0949658).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "SCV000059647 advanced from version 3 to 4 and from likely pathogenic to pathogenic; the RCV aggregate followed. This is a revised interpretation by the existing submitter, with no added submission or changed review status.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "The later rationale explicitly bases pathogenicity for autosomal dominant HCM on segregation, absence from controls, and predicted protein impact. Counts remain seven cases and five relatives, now described as affected. The same four PMIDs are listed; these records document reinterpretation without demonstrating new research or additional observations.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    },
+    {
+      "text": "Evaluation dates changed from 2014-06-13 to 2015-09-10; SCV update dates were 2015-11-11 and 2016-10-05, and RCV update dates were 2015-12-05 and 2016-12-06. These are distinct from publication dates. The added OMIM condition cross-reference is administrative.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_xrefs"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_xrefs"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "Neither snapshot contains submitter disagreement. However, unchanged counts and citations provide no documented increase in independent evidence. Population absence and prediction remain supporting submitter claims; the stated 94% tool accuracy does not establish this variant's pathogenicity.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The records do not explain the exact weighting or threshold that justified removing the earlier uncertainty. Available papers do not independently establish the claimed variant-specific case counts, segregation, or unpublished LMM observations.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:17438619",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:20031618",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:21896538",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The later comment provides a specific reinterpretation of existing segregation, population, and computational evidence as sufficient for pathogenicity, materially strengthening the older qualified interpretation. Experts should inspect segregation informativeness, case independence, control ascertainment, prediction weighting, and the classification threshold. This warrants review without endorsing the later clinical classification or requiring a new study.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The submitter's rationale permits review triage, but its underlying variant-specific observations cannot be fully appraised: one paper provides only metadata, the clinical abstracts lack variant-level findings, and LMM cites unpublished data.",
+      "citations": [
+        {
+          "source_id": "PMID:17438619",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:20031618",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:21896538",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification changed from likely pathogenic to pathogenic, mirrored by the same SCV's revision; this meets the classification-change alert criterion.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-level clinical tables, pedigrees, and unpublished LMM case data supporting seven cases and five segregating relatives.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "For expert review, obtain the cited clinical reports' variant-level material and LMM case/pedigree documentation; assess overlap and informative segregation.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:17438619",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:20031618",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:21896538",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Detailed population denominators, computational validation applicability, and evidence weighting behind the revised threshold.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the contemporaneous LMM assessment worksheet, control dataset details, and prediction validation evidence, including the comment's Jordan 2011 reference.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "17438619",
+      "relevance": "unclear",
+      "assessment": {
+        "text": "Metadata identifies a 2007 MYH7 report but supplies no abstract. Variant-specific support attributed by LMM cannot be verified from the title alone.",
+        "citations": [
+          {
+            "source_id": "PMID:17438619",
+            "pointer": "/title"
+          },
+          {
+            "source_id": "PMID:17438619",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:17438619",
+            "pointer": "/access_level"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "20031618",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The 2009 pediatric HCM study describes sarcomere-gene findings, including MYH7. Its abstract does not identify Asp239Asn or verify its segregation; variant-specific relevance remains submitter-attributed.",
+        "citations": [
+          {
+            "source_id": "PMID:20031618",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:20031618",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "21896538",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The 2011 end-stage HCM study includes MYH7 findings and family screening. Aggregate abstract results cannot be assigned to Asp239Asn or used to verify its claimed five segregating relatives.",
+        "citations": [
+          {
+            "source_id": "PMID:21896538",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:21896538",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24033266",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "This 2013 paper outlines a general variant-assessment framework. Its abstract provides no Asp239Asn-specific finding or independent confirmation of the stated prediction accuracy; it was already listed in the older record.",
+        "citations": [
+          {
+            "source_id": "PMID:24033266",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:24033266",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/pmids"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/pmids"
+          }
+        ]
+      }
+    }
+  ]
+}
