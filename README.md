@@ -6,6 +6,18 @@ ClinVar XML extractor, and five real historical development cases with cited
 reports. Requires Python 3.11 or newer. The baseline reports use explicit review
 notes. A separate OpenAI agent investigates source records with those notes withheld.
 
+## Open the case explorer
+
+```sh
+python3 demo_server.py
+```
+
+Open **http://127.0.0.1:8000** to explore the saved 50-case dataset. Search and
+filter cases, compare dated records, inspect citations, read evidence gaps, and
+switch between original and corrected reports. No API key or model inference is
+required. The static server exposes only the demo directory on localhost.
+See [demo setup and verification](web/README.md).
+
 ## Run the investigation agent
 
 ```sh

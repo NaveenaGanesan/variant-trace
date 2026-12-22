@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore historical variant evidence, trace source citations, and understand what changed."
+    />
+    <title>Case explorer · VariantTrace</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#case-detail">Skip to selected case</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="./" aria-label="VariantTrace home">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 32 32"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="32" height="32" rx="9" fill="currentColor" />
+            <path
+              d="M9 10v8a4 4 0 0 0 4 4h10M9 10h14M23 10v4a4 4 0 0 1-4 4H9"
+              stroke="white"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+            <circle cx="9" cy="10" r="2.4" fill="#b8e4d8" />
+            <circle cx="23" cy="22" r="2.4" fill="#b8e4d8" />
+          </svg>
+          <span>VariantTrace</span>
+        </a>
+        <span class="header-divider"></span
+        ><span class="header-section">Case explorer</span>
+        <div class="header-actions">
+          <span class="demo-badge"><span></span>Research demo</span
+          ><button class="quiet-button" id="about-button" type="button">
+            How it works <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="page">
+      <section class="page-heading" aria-labelledby="page-title">
+        <div>
+          <div class="eyebrow">EVIDENCE, IN CONTEXT</div>
+          <h1 id="page-title">Every change has a story.</h1>
+          <p>
+            Explore what changed in a variant’s evidence—and trace the reasoning
+            back to its source.
+          </p>
+        </div>
+        <div
+          class="dataset-stats"
+          id="dataset-stats"
+          aria-label="Dataset summary"
+        ></div>
+      </section>
+      <section class="workspace" aria-label="Case explorer">
+        <aside class="browser" aria-label="Browse cases">
+          <div class="browser-heading">
+            <h2>Cases <span id="total-count" class="count-label">50</span></h2>
+            <span class="snapshot-range"
+              >2016 <span aria-hidden="true">→</span> 2017</span
+            >
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="8.5" cy="8.5" r="5.5" />
+              <path d="m13 13 4 4" /></svg
+            ><label class="sr-only" for="search"
+              >Search gene, variant, condition or accession</label
+            ><input
+              id="search"
+              type="search"
+              placeholder="Search genes, variants, conditions…"
+              autocomplete="off"
+              spellcheck="false"
+            /><kbd aria-hidden="true">/</kbd>
+          </div>
+          <div class="filters">
+            <label class="sr-only" for="decision-filter"
+              >Filter by review decision</label
+            ><select id="decision-filter">
+              <option value="all">All decisions</option>
+              <option value="review_warranted">Review warranted</option>
+              <option value="cannot_determine">Cannot determine</option>
+              <option value="no_clear_reason">No clear reason</option></select
+            ><label class="change-filter"
+              ><input id="change-filter" type="checkbox" /><span
+                >Label changed</span
+              ></label
+            >
+          </div>
+          <div class="list-meta">
+            <span id="result-count" aria-live="polite">Loading cases…</span
+            ><span>GENE A–Z</span>
+          </div>
+          <nav class="case-navigation" aria-label="Case list">
+            <ul id="case-list" class="case-list"></ul>
+          </nav>
+          <div class="browser-footer">
+            <span class="tiny-dot"></span>Saved reports · read-only
+          </div>
+        </aside>
+        <section
+          class="case-detail"
+          id="case-detail"
+          aria-label="Selected case"
+          tabindex="-1"
+        >
+          <div class="loading-state">
+            <span class="loader"></span>
+            <p>Loading the evidence trail…</p>
+          </div>
+        </section>
+      </section>
+      <footer class="page-footer">
+        <span>Historical ClinVar snapshots · January 2016 & January 2017</span
+        ><span>Evidence explanations, with their limits visible.</span>
+      </footer>
+    </main>
+    <dialog
+      id="source-dialog"
+      class="source-dialog"
+      aria-labelledby="dialog-title"
+    >
+      <div id="dialog-content"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <noscript
+      ><p class="noscript">
+        Enable JavaScript to explore the saved case reports.
+      </p></noscript
+    >
+  </body>
+</html>

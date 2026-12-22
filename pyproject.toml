@@ -27,6 +27,8 @@ variant-trace-verify-citations = "verify_citation_repair:main"
 variant-trace-batch = "evaluation_batch:main"
 variant-trace-prepare-fifty = "prepare_fifty:main"
 variant-trace-correct-batch = "correct_batch_reports:main"
+variant-trace-demo = "demo_server:main"
+variant-trace-build-demo = "build_demo:main"
 
 [tool.setuptools]
-py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review", "rubric_suite", "evaluate_rubric_suite", "correct_reports", "prepare_separate_test", "separate_test", "evaluate_separate_test", "citation_inventory", "verify_citation_repair", "evaluation_batch", "prepare_fifty", "publish_batch_review", "correct_batch_reports"]
+py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review", "rubric_suite", "evaluate_rubric_suite", "correct_reports", "prepare_separate_test", "separate_test", "evaluate_separate_test", "citation_inventory", "verify_citation_repair", "evaluation_batch", "prepare_fifty", "publish_batch_review", "correct_batch_reports", "build_demo", "demo_server"]

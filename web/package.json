@@ -1,0 +1,11 @@
+{
+  "name": "variant-trace-demo-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node ../scripts/test_demo.mjs"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.12"
+  }
+}

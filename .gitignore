@@ -1,8 +1,12 @@
 __pycache__/
 .venv/
 data/
+!web/data/
+web/data/*
+!web/data/cases.json
 output/
 *.egg-info/
+node_modules/
 .DS_Store
 .env
 .env.*
