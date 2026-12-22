@@ -1,5 +1,10 @@
 # First milestone implementation
 
+This document records the original five-case milestone. For current policy-1.1
+setup, the 50-case demo and software checks, use the [main README](../README.md).
+See [historical workflows](HISTORICAL_WORKFLOWS.md) for later evaluations and
+reproduction constraints. The follow-up steps below are historical planning notes.
+
 ## Implemented
 
 - Standard-library CLI with explicit snapshot dates and SHA-256 provenance.

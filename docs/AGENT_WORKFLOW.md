@@ -1,5 +1,10 @@
 # Investigation agent workflow
 
+Current investigations use policy 1.1 and `CurrentInvestigation`; the current batch
+runner is `evaluation_batch.py`. See the [main README](../README.md) for setup and
+[historical workflows](HISTORICAL_WORKFLOWS.md) before using older frozen runners.
+The five-case and rubric-1.0 sections below describe earlier implementation stages.
+
 ## Implementation brief
 
 Confirmed inputs: five condition-specific historical record pairs, archived XML
@@ -38,10 +43,10 @@ review-recommendation ambiguity, and source inspection found an abstract-cleanin
 bug. Future runs use an HTML parser and record instruction/schema/implementation
 hashes; frozen original and repeat artifacts were preserved.
 
-## Rubric version 1.0
+## Rubric version 1.0 (historical)
 
-The user approved the rubric on December 21, 2026. New generation uses the strict
-`RubricInvestigation` schema: `review_need`, `evidence_coverage`, `change_alert`,
+The user approved the rubric on December 21, 2026. Generation at that stage used
+the strict `RubricInvestigation` schema: `review_need`, `evidence_coverage`, `change_alert`,
 separate cited rationales, and missing items with their effects and next actions.
 `Investigation` remains the legacy artifact model; `parse_report` dispatches by
 version rather than rewriting old reports.

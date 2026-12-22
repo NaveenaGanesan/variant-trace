@@ -13,6 +13,10 @@ python3 demo_server.py
 Open **http://127.0.0.1:8000**. The server binds to localhost and serves only this
 directory. Choose a different port with `--port 8001` if needed.
 
+An installed wheel includes the same assets and saved bundle. Run
+`variant-trace-demo` from any directory after installing it; a checkout, agent
+dependencies and local model outputs are not required to view the packaged demo.
+
 ## Included
 
 - Search genes, variants, conditions and RCV accessions.
@@ -34,7 +38,8 @@ payloads remain in ignored local output. No full-text appraisal is implied.
 
 ## Rebuild the data bundle
 
-Rebuilding requires the original local reports in `output/fifty-v1.1/single-pass/`:
+Rebuilding requires a project checkout and the original local reports in
+`output/fifty-v1.1/single-pass/`:
 
 ```sh
 python3 build_demo.py
@@ -54,6 +59,9 @@ logs, credentials or arbitrary repository files.
 npm ci --prefix web --ignore-scripts
 npm test --prefix web
 ```
+
+See the [project checks](../README.md#checks) for dependency setup and the isolated
+wheel smoke test. GitHub Actions runs these checks on pushes and pull requests.
 
 DOM checks exercise the real UI script in a simulated document, including search,
 filters, source panels, report versions, deep links and untrusted source-string

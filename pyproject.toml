@@ -31,4 +31,10 @@ variant-trace-demo = "demo_server:main"
 variant-trace-build-demo = "build_demo:main"
 
 [tool.setuptools]
+packages = ["variant_trace_demo"]
+package-dir = {variant_trace_demo = "web"}
+include-package-data = false
 py-modules = ["variant_trace", "clinvar_archive", "case_reports", "literature", "investigation_agent", "audit_investigations", "evaluate_reports", "fulltext_review", "rubric_suite", "evaluate_rubric_suite", "correct_reports", "prepare_separate_test", "separate_test", "evaluate_separate_test", "citation_inventory", "verify_citation_repair", "evaluation_batch", "prepare_fifty", "publish_batch_review", "correct_batch_reports", "build_demo", "demo_server"]
+
+[tool.setuptools.package-data]
+variant_trace_demo = ["index.html", "app.js", "styles.css", "favicon.svg", "data/cases.json"]
