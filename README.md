@@ -18,6 +18,17 @@ switch between original and corrected reports. No API key or model inference is
 required. The static server exposes only the demo directory on localhost.
 See [demo setup and verification](web/README.md).
 
+## UI preview
+
+Browse the saved cases, compare historical assessments, and read what changed.
+This example keeps the same classification while adding evidence that warrants review.
+
+![Case explorer showing search and filters, the MYBPC3 historical comparison, and cited reasoning](docs/images/case-explorer.png)
+
+Open a citation to inspect the exact saved source field behind a report statement.
+
+![Source inspector showing a 2017 ClinVar submitter comment and its field pointer](docs/images/source-evidence.png)
+
 ## Run the investigation agent
 
 ```sh

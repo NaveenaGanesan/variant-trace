@@ -58,4 +58,6 @@ npm test --prefix web
 DOM checks exercise the real UI script in a simulated document, including search,
 filters, source panels, report versions, deep links and untrusted source-string
 escaping. They do not verify browser rendering or responsive layout visually.
-The initial browser preview was blocked by the session's browser permissions.
+The main README includes screenshots captured from the running demo in headless
+Chromium at 1440 × 1100. The desktop overview and source panel were visually
+checked; a detailed browser walkthrough and mobile review remain outstanding.
