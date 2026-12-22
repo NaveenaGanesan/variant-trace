@@ -9,8 +9,8 @@ import json
 import os
 from pathlib import Path
 
-from clinvar_archive import digest, write_json
-from investigation_agent import Investigation, resolve_pointer
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.agent.investigation import Investigation, resolve_pointer
 
 SECTIONS = ("previous_assessment", "evidence_changes", "conflicting_or_weakening_evidence", "uncertainties", "rationale")
 VERDICTS = {"supported", "supported_as_attributed", "supported_with_scope_limit", "reasonable_inference",

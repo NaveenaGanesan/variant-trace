@@ -6,10 +6,10 @@ import hashlib
 import json
 from pathlib import Path
 
-from case_reports import load_records, pmids
-from clinvar_archive import extract, digest, write_json
+from variant_trace.paths import ROOT
+from variant_trace.reports.cases import load_records, pmids
+from variant_trace.sources.clinvar import extract, digest, write_json
 
-ROOT = Path(__file__).resolve().parent
 DIRECTORY = ROOT / "cases/separate-twenty"
 STRATA = (("changed_nonconflict", 6), ("new_conflict", 4), ("stable_pathogenic", 5), ("stable_other", 5))
 EXCLUDED_GENES = {"BRCA1", "BRCA2", "CFTR", "LDLR", "MYH7", "SCN5A"}

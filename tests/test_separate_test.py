@@ -4,9 +4,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from clinvar_archive import digest
-from evaluate_separate_test import evaluate
-from prepare_separate_test import select, STRATA
+from variant_trace.sources.clinvar import digest
+from variant_trace.evaluation.legacy.separate_review import evaluate
+from variant_trace.datasets.separate import select, STRATA
 
 
 class SelectionTests(unittest.TestCase):
@@ -63,7 +63,7 @@ class ReviewIntegrityTests(unittest.TestCase):
     def audit(self, reports):
         notes = self.root / "reviews.json"
         notes.write_text(json.dumps({"reports": reports}))
-        with patch("evaluate_separate_test.summarize", return_value=self.summary):
+        with patch("variant_trace.evaluation.legacy.separate_review.summarize", return_value=self.summary):
             evaluate(self.root, notes, self.root / "published")
 
     def test_review_must_cover_every_completed_report(self):

@@ -6,10 +6,11 @@ import hashlib
 import json
 from pathlib import Path
 
-from audit_investigations import audit
-from clinvar_archive import digest, write_json
-from citation_inventory import POLICY_VERSION
-from investigation_agent import (DEFAULT_DATA, ROOT, RUBRIC_VERSION, INSTRUCTIONS, EvidenceStore,
+from variant_trace.paths import AGENT_SOURCE, CITATION_SOURCE, ROOT
+from variant_trace.reports.audit import audit
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.sources.citations import POLICY_VERSION
+from variant_trace.agent.investigation import (DEFAULT_DATA, RUBRIC_VERSION, INSTRUCTIONS, EvidenceStore,
                                  RubricInvestigation, parse_report, recover_case, run_case)
 
 REFERENCE = ROOT / "evaluations/rubric-v1/reference.json"
@@ -20,9 +21,9 @@ def freeze_config(model, repeats, max_cents):
             "max_cents_per_session": max_cents, "reference_sha256": digest(REFERENCE),
             "instructions_sha256": hashlib.sha256(INSTRUCTIONS.encode()).hexdigest(),
             "output_schema_sha256": hashlib.sha256(json.dumps(RubricInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest(),
-            "implementation_sha256": digest(ROOT / "investigation_agent.py"),
+            "implementation_sha256": digest(AGENT_SOURCE),
             "citation_policy": POLICY_VERSION,
-            "citation_implementation_sha256": digest(ROOT / "citation_inventory.py"),
+            "citation_implementation_sha256": digest(CITATION_SOURCE),
             "rubric_sha256": digest(ROOT / "docs/EVALUATION_RUBRIC.md")}
 
 
@@ -129,7 +130,7 @@ def main():
         print(f"Summarized {result['completed_reports']} reports")
         return
     if RUBRIC_VERSION != "1.0":
-        parser.error("This is the historical 1.0 suite; use evaluation_batch.py for policy 1.1 or restore the archived 1.0 implementation")
+        parser.error("This is the historical 1.0 suite; use variant-trace-batch for policy 1.1 or restore the archived 1.0 implementation")
     if args.repeats < 1 or args.max_cents < 1:
         parser.error("repeats and spending limits must be positive")
     suite = args.resume or ROOT / "output/rubric-v1" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")

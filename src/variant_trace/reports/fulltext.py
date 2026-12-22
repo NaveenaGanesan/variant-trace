@@ -9,7 +9,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from clinvar_archive import digest, write_json
+from variant_trace.sources.clinvar import digest, write_json
 
 TERMS = {
     "RCV000007526": ["Q493X", "Q493*", "Gln493Ter", "1477C"],

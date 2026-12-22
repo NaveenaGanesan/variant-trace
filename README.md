@@ -12,7 +12,7 @@ and inspect citations, evidence gaps, and labeled report corrections.
 Requires Python 3.11 or newer. From the project folder:
 
 ```sh
-python3 demo_server.py
+python3 scripts/serve_demo.py
 ```
 
 Open **http://127.0.0.1:8000**. No installation, API key, or model calls are needed.

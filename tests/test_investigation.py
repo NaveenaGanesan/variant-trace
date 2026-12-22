@@ -9,7 +9,7 @@ try:
     import pydantic
     if not hasattr(pydantic.BaseModel, "model_validate"):
         raise ImportError("Pydantic 2 required")
-    from investigation_agent import EvidenceStore, Investigation, canonicalize_report, clean_abstract, recover_case, resolve_pointer, validate_report
+    from variant_trace.agent.investigation import EvidenceStore, Investigation, canonicalize_report, clean_abstract, recover_case, resolve_pointer, validate_report
 except ImportError:
     EvidenceStore = None
 

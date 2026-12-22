@@ -6,9 +6,10 @@ import hashlib
 import json
 from pathlib import Path
 
-from clinvar_archive import digest, write_json
-from citation_inventory import POLICY_VERSION
-from investigation_agent import (ROOT, INSTRUCTIONS, EvidenceStore, RubricInvestigation,
+from variant_trace.paths import AGENT_SOURCE, CITATION_SOURCE, ROOT
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.sources.citations import POLICY_VERSION
+from variant_trace.agent.investigation import (INSTRUCTIONS, EvidenceStore, RubricInvestigation,
                                  parse_report, canonicalize_report, validate_report, run_case, recover_case)
 
 DATA = ROOT / "cases/separate-twenty"
@@ -21,8 +22,8 @@ def config():
     schema_hash = hashlib.sha256(json.dumps(RubricInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest()
     if (instruction_hash, schema_hash) != (lock["instructions_sha256"], lock["output_schema_sha256"]):
         raise ValueError("prompt or schema changed after test protocol lock")
-    return {**lock, "implementation_sha256": digest(ROOT / "investigation_agent.py"),
-            "citation_policy": POLICY_VERSION, "citation_implementation_sha256": digest(ROOT / "citation_inventory.py"),
+    return {**lock, "implementation_sha256": digest(AGENT_SOURCE),
+            "citation_policy": POLICY_VERSION, "citation_implementation_sha256": digest(CITATION_SOURCE),
             "reference_sha256": digest(EVALUATION / "reference.json"),
             "selection_sha256": digest(DATA / "selection.json"), "max_cents_per_session": 200}
 

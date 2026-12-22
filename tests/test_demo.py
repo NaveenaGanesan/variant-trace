@@ -8,8 +8,8 @@ import unittest
 from urllib.error import HTTPError
 from urllib.request import urlopen
 
-from build_demo import citations, resolve
-from case_reports import load_records
+from variant_trace.demo.export import citations, resolve
+from variant_trace.reports.cases import load_records
 
 ROOT = Path(__file__).resolve().parents[1]
 

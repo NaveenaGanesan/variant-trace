@@ -6,21 +6,27 @@ import hashlib
 import json
 from pathlib import Path
 
-from citation_inventory import POLICY_VERSION
-from clinvar_archive import digest, write_json
-from investigation_agent import (ROOT, INSTRUCTIONS, EvidenceStore, Investigation,
+from variant_trace.paths import AGENT_SOURCE, CITATION_SOURCE, ROOT
+from variant_trace.sources.citations import POLICY_VERSION
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.agent.investigation import (INSTRUCTIONS, EvidenceStore, Investigation,
                                  RubricInvestigation, resolve_pointer, validate_report)
 
 
-def verify_baseline(path):
+def verify_baseline(path, *, include_local_outputs=True):
+    """Check the original manifest; CI explicitly excludes ignored local outputs."""
     baseline = json.loads(Path(path).read_text())
+    checked = 0
     for name, expected in baseline["protected_sha256"].items():
+        if not include_local_outputs and Path(name).parts[0] == "output":
+            continue
         if digest(ROOT / name) != expected:
             raise ValueError(f"original artifact changed: {name}")
+        checked += 1
     for name, expected in baseline["code_sha256"].items():
         if digest(Path(path).parent / "frozen-code" / name) != expected:
             raise ValueError(f"archived original code changed: {name}")
-    return len(baseline["protected_sha256"])
+    return checked
 
 
 def verify(directory, cache, output, baseline):
@@ -88,8 +94,8 @@ def verify(directory, cache, output, baseline):
               "unique_papers_retrieved": len(observed), "newly_retrievable_pmids": sorted(observed - structured, key=int),
               "original_artifacts_unchanged": protected, "citation_policy": POLICY_VERSION,
               "instructions_sha256": prompt_hash, "output_schema_sha256": schema_hash,
-              "implementation_sha256": digest(ROOT / "investigation_agent.py"),
-              "citation_implementation_sha256": digest(ROOT / "citation_inventory.py"),
+              "implementation_sha256": digest(AGENT_SOURCE),
+              "citation_implementation_sha256": digest(CITATION_SOURCE),
               "metadata_sha256": digest(cache / "literature.json"),
               "raw_bibliography_sha256": digest(cache / "europe-pmc-response.json"),
               "local_artifacts": str(local.relative_to(ROOT)), "cases": rows}

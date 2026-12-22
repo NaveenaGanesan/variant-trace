@@ -7,8 +7,8 @@ import os
 from pathlib import Path
 from statistics import median
 
-from clinvar_archive import write_json, digest
-from evaluation_batch import summarize
+from variant_trace.sources.clinvar import write_json, digest
+from variant_trace.evaluation.batch import summarize
 
 DIMENSIONS = ("identity_and_chronology", "change_explanation", "claim_support_and_citations",
               "relevance_and_access_limits", "decision_and_uncertainty")

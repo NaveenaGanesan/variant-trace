@@ -5,8 +5,8 @@ import json
 import os
 from pathlib import Path
 
-from clinvar_archive import digest, write_json
-from investigation_agent import Citation, EvidenceStore, parse_report, render_report, resolve_pointer, validate_report
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.agent.investigation import Citation, EvidenceStore, parse_report, render_report, resolve_pointer, validate_report
 
 
 def changed_paths(before, after, prefix=""):

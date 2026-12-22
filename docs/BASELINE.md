@@ -5,7 +5,7 @@ separate from the model-driven investigation and requires no API key or Python
 dependencies. Run the synthetic example from a project checkout:
 
 ```sh
-python3 variant_trace.py fixtures/old.tsv fixtures/new.tsv \
+python3 scripts/compare_snapshots.py fixtures/old.tsv fixtures/new.tsv \
   --old-date 2024-01-01 --new-date 2025-01-01 \
   --synthetic --output output/demo.json
 ```

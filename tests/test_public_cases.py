@@ -1,7 +1,7 @@
 from pathlib import Path
 import unittest
 
-from case_reports import load_records, pmids, submission_diff, verify_record
+from variant_trace.reports.cases import load_records, pmids, submission_diff, verify_record
 
 
 DIRECTORY = Path(__file__).resolve().parents[1] / "cases/public-five"

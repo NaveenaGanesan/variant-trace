@@ -7,9 +7,9 @@ try:
     import pydantic
     if not hasattr(pydantic.BaseModel, "model_validate"):
         raise ImportError("Pydantic 2 required")
-    from investigation_agent import EvidenceStore, RubricInvestigation, CurrentInvestigation, parse_report, validate_report
-    from rubric_suite import prepare
-    from evaluate_rubric_suite import disposition
+    from variant_trace.agent.investigation import EvidenceStore, RubricInvestigation, CurrentInvestigation, parse_report, validate_report
+    from variant_trace.evaluation.legacy.rubric_suite import prepare
+    from variant_trace.evaluation.legacy.rubric_review import disposition
 except ImportError:
     EvidenceStore = None
 

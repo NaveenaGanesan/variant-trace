@@ -1,7 +1,7 @@
 # Investigation agent workflow
 
 Current investigations use policy 1.1 and `CurrentInvestigation`; the current batch
-runner is `evaluation_batch.py`. See the [development guide](DEVELOPMENT.md) for setup and
+command is `variant-trace-batch`. See the [development guide](DEVELOPMENT.md) for setup and
 [historical workflows](HISTORICAL_WORKFLOWS.md) before using older frozen runners.
 The five-case and rubric-1.0 sections below describe earlier implementation stages.
 
@@ -66,7 +66,7 @@ interrupted turn; it does not silently submit that task again.
 
 ## Citation repair after the separate test
 
-`citation_inventory.py` is the shared identifier inventory used by deterministic
+`variant_trace.sources.citations` is the shared identifier inventory used by deterministic
 reports, bibliography retrieval, the agent allowlist and report validation. It
 retains structured IDs and extracts explicit PMID lists and PubMed links from
 comments/descriptions. It preserves record-relative JSON pointers and character
@@ -98,7 +98,7 @@ New runs use policy 1.1 and `CurrentInvestigation`, with the same decision field
 and a version-1.1 tag. `RubricInvestigation` remains the version-1.0 reader; both
 are handled by `parse_report`. The [announced prompt diff](../evaluations/policy-v1.1/PROMPT_CHANGES.md)
 contains only the three general policy clarifications and version update.
-`evaluation_batch.py` freezes references, corrected inputs, code, model and schema
+`variant-trace-batch` freezes references, corrected inputs, code, model and schema
 before submitting cases, retains all failures, and never resubmits an already
 recorded case to improve its outcome. The two-case regression and 50-case test
 remain separate from the earlier version-1.0 experiments. Historical wrappers
@@ -134,7 +134,7 @@ It refuses to resubmit a turn whose outcome is unresolved or unsuccessful.
 
 ## Compare with development notes
 
-`audit_investigations.py` is a separate post-generation step. It rechecks saved
+`variant-trace-audit` is a separate post-generation step. It rechecks saved
 record evidence, resolves report citations, and compares recommendations with the
 written notes. Missing cases fail the audit. Recommendation agreement is reported
 descriptively; the notes are not expert-adjudicated reference labels.

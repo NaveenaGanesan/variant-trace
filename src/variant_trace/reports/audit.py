@@ -4,8 +4,9 @@ import argparse
 import json
 from pathlib import Path
 
-from clinvar_archive import write_json
-from investigation_agent import EvidenceStore, RubricInvestigation, canonicalize_report, parse_report, validate_report
+from variant_trace.paths import ROOT
+from variant_trace.sources.clinvar import write_json
+from variant_trace.agent.investigation import EvidenceStore, RubricInvestigation, canonicalize_report, parse_report, validate_report
 
 
 def audit(directory, batch):
@@ -32,7 +33,7 @@ def audit(directory, batch):
         if run["status"] != "completed":
             raise ValueError("report exists for an incomplete run")
         if isinstance(report, RubricInvestigation):
-            references = json.loads((Path(__file__).resolve().parent / "evaluations/rubric-v1/reference.json").read_text())
+            references = json.loads((ROOT / "evaluations/rubric-v1/reference.json").read_text())
             reference = next(r for r in references["cases"] if r["rcv_accession"] == accession)
             decisions = {key: getattr(report, key) for key in ("review_need", "evidence_coverage", "change_alert")}
             decision_fields = {"rubric_version": report.rubric_version, **decisions,
@@ -66,7 +67,7 @@ def audit(directory, batch):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("batch", type=Path)
-    parser.add_argument("--directory", type=Path, default=Path(__file__).resolve().parent / "cases/public-five")
+    parser.add_argument("--directory", type=Path, default=ROOT / "cases/public-five")
     args = parser.parse_args()
     result = audit(args.directory, args.batch)
     print(f"Audited {sum(r['status'] == 'passed' for r in result['cases'])} completed reports")

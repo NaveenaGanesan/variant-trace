@@ -5,7 +5,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 
-from clinvar_archive import extract, normalize
+from variant_trace.sources.clinvar import extract, normalize
 
 
 def xml(traits=None, measures=None):

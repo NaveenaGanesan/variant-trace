@@ -6,13 +6,13 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from citation_inventory import citation_inventory
-from case_reports import pmids
-from literature import retrieve
-from clinvar_archive import digest
+from variant_trace.sources.citations import citation_inventory
+from variant_trace.reports.cases import pmids
+from variant_trace.sources.literature import retrieve
+from variant_trace.sources.clinvar import digest
 
 try:
-    from investigation_agent import EvidenceStore, Investigation, resolve_pointer, validate_report
+    from variant_trace.agent.investigation import EvidenceStore, Investigation, resolve_pointer, validate_report
 except ImportError:
     EvidenceStore = None
 
@@ -61,7 +61,7 @@ class InventoryTests(unittest.TestCase):
             old_metadata = root / "literature.json"
             old_metadata.write_text("historical metadata retained")
             response = {"resultList": {"result": [{"id": p, "source": "MED"} for p in ["123", "456"]]}}
-            with patch("literature.urllib.request.urlopen", return_value=io.BytesIO(json.dumps(response).encode())) as api:
+            with patch("variant_trace.sources.literature.urllib.request.urlopen", return_value=io.BytesIO(json.dumps(response).encode())) as api:
                 count = retrieve(root, root / "cache", root / "cache/literature.json")
             self.assertEqual(count, 2)
             self.assertIn("EXT_ID%3A456", api.call_args.args[0])
@@ -95,7 +95,7 @@ class RetrievalContractTests(unittest.TestCase):
     def test_narrative_id_can_be_discovered_retrieved_and_validated(self):
         envelope = json.loads(self.store.get_record("old"))
         self.assertEqual({r["pmid"] for r in envelope["citation_inventory"]}, {"24728327"})
-        with patch("investigation_agent.urllib.request.urlopen", return_value=self.paper_response()) as api:
+        with patch("variant_trace.agent.investigation.urllib.request.urlopen", return_value=self.paper_response()) as api:
             result = json.loads(self.store.get_paper("24728327"))["data"]
             self.store.get_paper("24728327")
         self.assertEqual(api.call_count, 1)
@@ -107,7 +107,7 @@ class RetrievalContractTests(unittest.TestCase):
     def test_missing_retrieval_and_record_only_paper_appraisal_remain_invalid(self):
         with self.assertRaisesRegex(ValueError, "without retrieval"):
             validate_report(self.report(), self.store)
-        with patch("investigation_agent.urllib.request.urlopen", return_value=self.paper_response()):
+        with patch("variant_trace.agent.investigation.urllib.request.urlopen", return_value=self.paper_response()):
             self.store.get_paper("24728327")
         report = self.report()
         report.paper_assessments[0].assessment.citations[0].source_id = "old"
@@ -120,11 +120,11 @@ class RetrievalContractTests(unittest.TestCase):
             validate_report(report, self.store)
 
     def test_unlisted_id_is_rejected_before_network_and_failures_are_logged(self):
-        with patch("investigation_agent.urllib.request.urlopen") as api:
+        with patch("variant_trace.agent.investigation.urllib.request.urlopen") as api:
             with self.assertRaisesRegex(ValueError, "not cited"):
                 self.store.get_paper("12345678")
             api.assert_not_called()
-        with patch("investigation_agent.urllib.request.urlopen", return_value=self.paper_response("999")):
+        with patch("variant_trace.agent.investigation.urllib.request.urlopen", return_value=self.paper_response("999")):
             with self.assertRaisesRegex(ValueError, "not returned"):
                 self.store.get_paper("24728327")
         self.assertNotIn("PMID:24728327", self.store.sources)
@@ -136,7 +136,7 @@ class RetrievalContractTests(unittest.TestCase):
         raw.write_bytes(self.paper_response().read())
         (cache / "literature.json").write_text(json.dumps({"response_sha256": digest(raw),
             "retrieved_at": "synthetic-test", "query_url": "synthetic-cache-query"}))
-        with patch("investigation_agent.urllib.request.urlopen") as api:
+        with patch("variant_trace.agent.investigation.urllib.request.urlopen") as api:
             result = json.loads(self.store.get_paper("24728327"))["data"]
             api.assert_not_called()
         self.assertEqual(result["retrieved_at"], "synthetic-test")

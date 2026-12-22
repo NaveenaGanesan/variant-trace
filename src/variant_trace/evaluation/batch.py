@@ -7,9 +7,10 @@ import hashlib
 import json
 from pathlib import Path
 
-from citation_inventory import POLICY_VERSION
-from clinvar_archive import digest, write_json
-from investigation_agent import (ROOT, RUBRIC_VERSION, INSTRUCTIONS, CurrentInvestigation,
+from variant_trace.paths import AGENT_SOURCE, CITATION_SOURCE, ROOT
+from variant_trace.sources.citations import POLICY_VERSION
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.agent.investigation import (RUBRIC_VERSION, INSTRUCTIONS, CurrentInvestigation,
                                  EvidenceStore, run_case, parse_report, canonicalize_report, validate_report)
 
 
@@ -17,8 +18,8 @@ def configuration(directory, references, cache, protocol):
     return {"rubric_version": RUBRIC_VERSION, "model": "gpt-6-astra", "reasoning_effort": "low", "max_cents": 200,
             "instructions_sha256": hashlib.sha256(INSTRUCTIONS.encode()).hexdigest(),
             "output_schema_sha256": hashlib.sha256(json.dumps(CurrentInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest(),
-            "implementation_sha256": digest(ROOT / "investigation_agent.py"),
-            "citation_policy": POLICY_VERSION, "citation_implementation_sha256": digest(ROOT / "citation_inventory.py"),
+            "implementation_sha256": digest(AGENT_SOURCE),
+            "citation_policy": POLICY_VERSION, "citation_implementation_sha256": digest(CITATION_SOURCE),
             "runner_sha256": digest(Path(__file__)), "reference_sha256": digest(references),
             "protocol_sha256": digest(protocol), "rubric_sha256": digest(ROOT / "docs/EVALUATION_RUBRIC_V1_1.md"),
             "dataset_sha256": {str(y): digest(directory / f"{y}.jsonl") for y in (2016, 2017)},

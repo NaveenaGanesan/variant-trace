@@ -7,7 +7,7 @@ call. The bundled data works without the ignored local model artifacts.
 From the project root:
 
 ```sh
-python3 demo_server.py
+python3 scripts/serve_demo.py
 ```
 
 Open **http://127.0.0.1:8000**. The server binds to localhost and serves only this
@@ -42,7 +42,7 @@ Rebuilding requires a project checkout and the original local reports in
 `output/fifty-v1.1/single-pass/`:
 
 ```sh
-python3 build_demo.py
+.venv/bin/variant-trace-build-demo
 ```
 
 The exporter verifies record provenance, original/edited report hashes, unchanged

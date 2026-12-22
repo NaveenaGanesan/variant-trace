@@ -17,11 +17,11 @@ import urllib.request
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from case_reports import load_records, pmids, verify_record
-from clinvar_archive import digest, write_json
-from citation_inventory import POLICY_VERSION, citation_inventory
+from variant_trace.paths import CITATION_SOURCE, ROOT
+from variant_trace.reports.cases import load_records, pmids, verify_record
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.sources.citations import POLICY_VERSION, citation_inventory
 
-ROOT = Path(__file__).resolve().parent
 DEFAULT_DATA = ROOT / "cases/public-five"
 RUBRIC_VERSION = "1.1"
 
@@ -446,7 +446,7 @@ def run_case(client, directory, accession, output, model="gpt-6-astra", max_cent
              "output_schema_sha256": hashlib.sha256(json.dumps(CurrentInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest(),
              "implementation_sha256": digest(Path(__file__)),
              "citation_policy": POLICY_VERSION,
-             "citation_implementation_sha256": digest(ROOT / "citation_inventory.py")}
+             "citation_implementation_sha256": digest(CITATION_SOURCE)}
     completed = False
     recovered = False
     counts = Counter()
@@ -558,7 +558,7 @@ def recover_case(client, directory, destination):
     destination = Path(destination)
     state = json.loads((destination / "run.json").read_text())
     for key, expected in {"implementation_sha256": digest(Path(__file__)),
-                          "citation_implementation_sha256": digest(ROOT / "citation_inventory.py")}.items():
+                          "citation_implementation_sha256": digest(CITATION_SOURCE)}.items():
         if key in state and state[key] != expected:
             raise ValueError("run implementation changed; recover with its original code, not a repaired pipeline")
     sid, tid = state.get("session_id"), state.get("turn_id")

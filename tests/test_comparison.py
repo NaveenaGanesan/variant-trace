@@ -2,7 +2,7 @@ import tempfile
 from pathlib import Path
 import unittest
 
-from variant_trace import compare, read_snapshot
+from variant_trace.comparison import compare, read_snapshot
 
 
 def record(condition="MedGen:test", classification="Uncertain significance", **updates):

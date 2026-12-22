@@ -1,7 +1,7 @@
 from collections import Counter
 import unittest
 
-from prepare_fifty import STRATA, select
+from variant_trace.datasets.fifty import STRATA, select
 
 
 class FiftySelectionTests(unittest.TestCase):

@@ -4,14 +4,15 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from importlib.resources import as_file, files
-from pathlib import Path
+
+from variant_trace.paths import ROOT
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
-    source_directory = Path(__file__).resolve().parent / "web"
+    source_directory = ROOT / "web"
     assets = source_directory if source_directory.is_dir() else files("variant_trace_demo")
     with as_file(assets) as directory:
         if not (directory / "data/cases.json").exists():

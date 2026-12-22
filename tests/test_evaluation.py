@@ -7,8 +7,8 @@ try:
     import pydantic
     if not hasattr(pydantic.BaseModel, "model_validate"):
         raise ImportError("Pydantic 2 required")
-    from evaluate_reports import claim_hash, read_annotations
-    from investigation_agent import Claim
+    from variant_trace.reports.review import claim_hash, read_annotations
+    from variant_trace.agent.investigation import Claim
 except ImportError:
     Claim = None
 

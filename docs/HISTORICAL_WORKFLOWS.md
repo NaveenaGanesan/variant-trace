@@ -23,6 +23,10 @@ any future reruns; they cannot become an untouched test set again.
 
 ## Commands tied to older implementations
 
+The names below refer to the original root-level scripts. Their active counterparts
+now live under `src/variant_trace/evaluation/legacy/`; the archived code and frozen
+manifests retain the historical names. See the [package layout](DEVELOPMENT.md#project-map).
+
 `rubric_suite.py` and `evaluate_rubric_suite.py` describe the rubric-1.0 suite.
 `separate_test.py` and `evaluate_separate_test.py` describe the original 20-case
 test. `verify_citation_repair.py` describes the repair-time regression. They are

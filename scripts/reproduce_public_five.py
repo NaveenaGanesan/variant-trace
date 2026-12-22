@@ -5,11 +5,11 @@ import json
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from clinvar_archive import extract, fetch, write_json
-from case_reports import build
-from literature import retrieve
+from variant_trace.sources.clinvar import extract, fetch, write_json
+from variant_trace.reports.cases import build
+from variant_trace.sources.literature import retrieve
 
 
 def main():

@@ -7,9 +7,9 @@ from pathlib import Path
 import urllib.parse
 import urllib.request
 
-from clinvar_archive import digest, write_json
-from case_reports import load_records, pmids
-from citation_inventory import POLICY_VERSION, citation_inventory
+from variant_trace.sources.clinvar import digest, write_json
+from variant_trace.reports.cases import load_records, pmids
+from variant_trace.sources.citations import POLICY_VERSION, citation_inventory
 
 
 def retrieve(directory, cache, metadata_path=None):

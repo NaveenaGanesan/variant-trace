@@ -6,10 +6,10 @@ import json
 from pathlib import Path
 import re
 
-from case_reports import load_records, verify_record
-from clinvar_archive import digest, write_json
+from variant_trace.paths import ROOT
+from variant_trace.reports.cases import load_records, verify_record
+from variant_trace.sources.clinvar import digest, write_json
 
-ROOT = Path(__file__).resolve().parent
 SECTIONS = ("previous_assessment", "evidence_changes", "conflicting_or_weakening_evidence", "uncertainties",
             "review_need_rationale", "coverage_rationale", "change_alert_reason", "missing_evidence")
 

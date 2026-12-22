@@ -24,12 +24,12 @@ from viewing the demo and running software checks.
 
 ```sh
 # Inspect current CLI options without making API calls.
-.venv/bin/python investigation_agent.py --help
-.venv/bin/python evaluation_batch.py --help
+.venv/bin/variant-trace-investigate --help
+.venv/bin/variant-trace-batch --help
 ```
 
-`investigation_agent.py` supports individual development-case investigations.
-`evaluation_batch.py` is the current policy-1.1 batch runner, with explicit dataset,
+`variant-trace-investigate` supports individual development-case investigations.
+`variant-trace-batch` is the current policy-1.1 batch runner, with explicit dataset,
 reference, cache, protocol and output paths. Use a fresh output directory for a new
 experiment. Existing cases are development/regression material after inspection.
 Only resume a run with its exact original inputs, implementation and settings.
@@ -59,17 +59,45 @@ Python tests and preserved-artifact hashes, UI interaction checks, and source/wh
 builds with the isolated package smoke test. These checks require no API key or
 paid inference, and use only committed inputs after dependency installation.
 
+The preservation step checks all 109 baseline repository artifacts and eight
+archived source files. Its manifest also pins 381 ignored local `output/` files,
+which are explicitly excluded in CI. The default local `verify_baseline` call
+still requires all 490 original artifacts; missing or changed repository files
+and archived code always fail verification. The manifest is never rewritten.
+
 ## Project map
 
 | Location | Purpose |
 | --- | --- |
-| Root Python modules | Record extraction, comparison, retrieval, investigation and evaluation tools |
+| `src/variant_trace/` | Application code, grouped by responsibility (below) |
 | `web/` | Static case explorer, packaged assets and saved demo bundle |
 | `cases/` | Selected historical source extracts, normalized records and provenance |
 | `evaluations/` | Protocols, frozen configurations, references, results and labeled corrections |
 | `tests/`, `scripts/` | Software checks, package smoke test and reproduction helpers |
 | `docs/` | Rubrics, workflow documentation, historical context and screenshots |
 | Local `data/`, `output/` | Ignored downloads, caches, original model outputs and session traces |
+
+```text
+src/variant_trace/
+├── comparison.py     # Dependency-free snapshot comparison
+├── sources/          # ClinVar XML, citations and bibliography retrieval
+├── agent/            # Investigation tools, schemas and validation
+├── reports/          # Report generation, review and labeled corrections
+├── datasets/         # Deterministic cohort selection and preparation
+├── evaluation/       # Current batch runner
+│   └── legacy/       # Earlier runners with their frozen-run guards
+├── demo/             # Saved-data export and local server
+└── paths.py          # Shared checkout and source-code locations
+```
+
+Installed command names remain unchanged. From a checkout, `scripts/serve_demo.py`
+and `scripts/compare_snapshots.py` also run without installation. After changing
+the package layout, reinstall the editable package using the setup command above.
+
+Moving modules changes implementation hashes. Historical runs keep their original
+manifests and require the matching historical checkout for resume/audit; the new
+layout does not bypass those checks. Prompts, report schemas, sources and saved
+evaluation results are unchanged by the reorganization.
 
 The small public case sources compare ClinVar releases dated January 4, 2016 and
 January 4, 2017. Use condition-specific RCV identities across releases; added/removed

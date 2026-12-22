@@ -8,11 +8,11 @@ import json
 from pathlib import Path
 import re
 
-from case_reports import load_records
-from clinvar_archive import extract, write_json, digest
-from prepare_separate_test import coordinates
+from variant_trace.paths import ROOT
+from variant_trace.reports.cases import load_records
+from variant_trace.sources.clinvar import extract, write_json, digest
+from variant_trace.datasets.separate import coordinates
 
-ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "cases/fifty-v1.1"
 EVAL = ROOT / "evaluations/fifty-v1.1"
 GENES = set("ACADM ACADVL ACTC1 ALDH7A1 ALPL AR ARSA BCKDHA BCKDHB BTD CACNA1A CACNA1C CALM1 CDH1 CDKL5 COL1A1 COL1A2 COL3A1 CRYAB CYP21A2 DMD DSC2 DSG2 DSP ENG F8 F9 FAH FGFR2 FGFR3 FLCN GAA GALT GBA GLA GLDC HBA1 HBA2 HCN4 HEXA HFE HNF1A IDS IDUA JUP KCNJ2 LAMP2 LMNA MEN1 MTM1 MUTYH MYBPC3 NEXN NF1 NF2 OTC PHEX PKD1 PKD2 PKP2 PLN PLOD1 PTCH1 RB1 RYR2 SCN1A SCN2A SCN1B SCN4B SMN1 SOD1 STK11 TNNC1 TNNI3 TNNT2 TSC1 USH2A VHL WFS1 WT1".split())

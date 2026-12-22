@@ -5,9 +5,9 @@ import csv
 import json
 from pathlib import Path
 
-from clinvar_archive import digest, normalize, write_json
-from citation_inventory import citation_inventory
-from variant_trace import FIELDS, compare, provenance, read_snapshot
+from variant_trace.sources.clinvar import digest, normalize, write_json
+from variant_trace.sources.citations import citation_inventory
+from variant_trace.comparison import FIELDS, compare, provenance, read_snapshot
 import xml.etree.ElementTree as ET
 
 

@@ -31,9 +31,9 @@ jobs:
       - name: Verify preserved source and evaluation artifacts
         run: |
           python - <<'PY'
-          from verify_citation_repair import verify_baseline
-          count = verify_baseline('evaluations/citation-repair/baseline.json')
-          print(f'{count} protected artifacts unchanged')
+          from variant_trace.evaluation.legacy.citation_repair import verify_baseline
+          count = verify_baseline('evaluations/citation-repair/baseline.json', include_local_outputs=False)
+          print(f'{count} repository artifacts verified; archived sources also checked; ignored local outputs excluded')
           PY
 
   ui:
