@@ -128,6 +128,8 @@ def main():
         result = summarize(args.summarize)
         print(f"Summarized {result['completed_reports']} reports")
         return
+    if RUBRIC_VERSION != "1.0":
+        parser.error("This is the historical 1.0 suite; use evaluation_batch.py for policy 1.1 or restore the archived 1.0 implementation")
     if args.repeats < 1 or args.max_cents < 1:
         parser.error("repeats and spending limits must be positive")
     suite = args.resume or ROOT / "output/rubric-v1" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")

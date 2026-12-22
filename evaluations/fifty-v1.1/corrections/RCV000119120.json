@@ -1,0 +1,311 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000119120",
+  "previous_classification": "Likely benign",
+  "later_classification": "Benign",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate and its sole Invitae submission, SCV000153833.1, were likely benign. Invitae attributed this to a reported ESP EA frequency of 0.6%, considered high relative to the prevalence of CDH1-related conditions.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/accession"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is preserved: variation 127931, allele 133388, the genomic alleles and positions, and hereditary diffuse gastric cancer condition match. The transcript version changes from NM_004360.3 to NM_004360.4.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/locations"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/locations"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The same SCV advances from version 1 to 2 and changes from likely benign to benign; this is a revised existing assessment, not a new submission. The RCV aggregate follows that change, and review status changes to criteria provided, single submitter.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "The earlier population-frequency comment disappears without a replacement rationale. Neither snapshot lists variant or submission PMIDs, so there are no cited papers to retrieve and no documented new research to appraise.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    },
+    {
+      "text": "Evaluation dates move from 2014-03-27 to 2015-11-13. The later SCV update is 2016-10-29, the RCV update is 2016-12-27, and the release is 2017-01-04; these are distinct events and do not establish a research publication date.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/release_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "Both snapshots contain one submitter and no documented opposing assessment. The change increases confidence within the benign direction, but the later record supplies no biological evidence explaining that increase or challenging the earlier frequency-based basis.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "It is unclear whether the revised label reflects new evidence, reinterpretation of the reported population frequency, or another undocumented basis. Criteria-provided status alone does not identify the evidence or its weighting.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        }
+      ]
+    }
+  ],
+  "review_need": "cannot_determine",
+  "review_need_rationale": [
+    {
+      "text": "The classification change is unexplained. The unavailable rationale for SCV000153833.2 blocks deciding whether a specific finding or reinterpretation materially strengthens or challenges the older interpretation. Experts should obtain that rationale and inspect any population-frequency thresholds, disease-prevalence assumptions, or additional evidence actually used.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The older frequency-based argument is visible as a submitter claim, but the underlying evidence and weighting for the later benign assertion cannot be appraised: its comments are empty, its description is not provided, and it supplies no citations.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification and the existing SCV classification both change from likely benign to benign. This warrants an alert independently of the review-status change or the unresolved review decision.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "The rationale and supporting evidence for Invitae's revised benign assessment in SCV000153833.2.",
+      "effect": "blocks_review_decision",
+      "next_action": "Obtain the submitter's evaluation rationale and evidence documentation; compare it with the earlier ESP EA frequency argument to determine whether expert review is warranted.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/accession"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/version"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": []
+}

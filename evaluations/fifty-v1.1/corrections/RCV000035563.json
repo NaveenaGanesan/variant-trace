@@ -1,0 +1,399 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000035563",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern MYBPC3 c.3181C>T (p.Gln1061Ter) and primary familial hypertrophic cardiomyopathy; variant and condition identities are unchanged.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate was Pathogenic, supported by Blueprint SCV000188789 v2, with no assertion criteria provided, two citations, and no narrative rationale.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The later RCV remains Pathogenic but has criteria provided, multiple submitters, no conflicts. Blueprint v3 retains its classification and citations; LMM SCV000059213 v4 is newly present in this snapshot. This is added concordant submission evidence, not a documented reversal.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "LMM attributes six HCM probands, segregation in 12 affected or clinically suspicious relatives across five families, absence from 328 control chromosomes and ESP, and a predicted truncating effect with an established loss-of-function mechanism. These are submitter claims; the quantified segregation adds explicit support absent from the older narrative.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "PMID 24033266 is newly listed but is a 2013 methodology paper. The retained variant studies date to 2002 and 2012. These dates do not establish new research between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        },
+        {
+          "source_id": "PMID:24033266",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:24033266",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:22462493",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    },
+    {
+      "text": "The RCV update moves from 2015-12-17 to 2016-12-06; aggregate evaluation moves from 2014-11-07 to 2015-12-08. LMM's evaluation is dated 2012-07-12 despite its 2016 submission update. These are distinct from publication dates. An OMIM condition cross-reference is also added.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_xrefs"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_xrefs"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No opposing SCV classification appears. However, LMM combines affected and clinically suspicious relatives, and the cited founder studies may contain overlapping families. The available summaries do not establish independent observations or segregation strength.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22462493",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The 2002 abstract reports six families and 23 subjects; LMM describes six probands and 12 affected or suspicious relatives across five families, citing 2002 and Poutanen 2006. Their overlap and phenotype definitions cannot be reconciled from these summaries. A predicted protein consequence is not a demonstrated variant-specific functional result.",
+      "citations": [
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The material increment is LMM's explicit quantified familial segregation rationale, beyond the older SCV's unexplained assertion and the retained abstracts' less specific segregation summary. This supports expert review to strengthen and document the older basis. Experts should check pedigree segregation, affected-versus-suspicious status, founder-family overlap, and control ascertainment before weighting the evidence. The agreeing label, rarity, predicted truncation and methodology citation alone would be insufficient; no new independent cohort is established.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22462493",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:24033266",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The rationale is specific enough for review triage, but pedigree-level evidence and Blueprint's reasoning cannot be appraised. Retrieved papers provide abstracts only; LMM's precise segregation and control counts are not independently verified by them.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:22462493",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "The classification and variant-condition identity are unchanged, and all listed SCVs agree on Pathogenic. Added agreement and improved review status do not meet the change-alert threshold.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Pedigrees, phenotype definitions, control details and cohort overlap underlying LMM's segregation summary, including the text-mentioned Poutanen 2006 source without a supplied PMID.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited primary reports and pedigree tables; reconcile relatives, families and controls before assigning evidence strength.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:12110947",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:22462493",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Blueprint's variant-specific rationale and evidence weighting are absent in both snapshots.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the historical assessment and updated criteria application to distinguish retained reasoning from reassessment.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "12110947",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "The abstract identifies Gln1061X in six families (23 subjects) and suggests a founder effect. It gives collective segregation/control reasoning for several variants, without resolving the precise variant-specific pedigree counts claimed by LMM. Already cited in the older record.",
+        "citations": [
+          {
+            "source_id": "PMID:12110947",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/pmids/0"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/pmids/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22462493",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "The abstract reports MYBPC3-Q1061X in 35 of 306 unrelated Finnish HCM patients and 59 carrier relatives. This supplies variant-specific disease-cohort context, but carrier counts do not establish affected-relative segregation or independence from earlier families. Already cited in both snapshots.",
+        "citations": [
+          {
+            "source_id": "PMID:22462493",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/pmids/1"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/pmids/1"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24033266",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "The abstract describes a general framework for weighing variant evidence. It supplies no identifiable Gln1061Ter observations and cannot independently support pathogenicity; its addition documents methodology rather than new variant research.",
+        "citations": [
+          {
+            "source_id": "PMID:24033266",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/pmids/0"
+          }
+        ]
+      }
+    }
+  ]
+}

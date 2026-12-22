@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="17072027">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004360.4(CDH1):c.2637C&gt;T (p.Gly879=) AND Hereditary diffuse gastric cancer</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-11" DateLastUpdated="2016-12-27" ID="474582">
+    <ClinVarAccession Acc="RCV000199275" Version="3" Type="RCV" DateUpdated="2016-12-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-02-23">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="16245285">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="184005">
+      <Measure Type="single nucleotide variant" ID="184475">
+        <Name>
+          <ElementValue Type="Preferred">NM_004360.4(CDH1):c.2637C&gt;T (p.Gly879=)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00005(T)</Attribute>
+          <XRef DB="dbSNP" ID="141001592" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs141001592" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.2637C&gt;T" Accession="LRG_301t1" Type="HGVS, coding, LRG">LRG_301t1:c.2637C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.2637C&gt;T" Accession="NM_004360" Version="4" Type="HGVS, coding, RefSeq">NM_004360.4:c.2637C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.101196C&gt;T" Accession="LRG_301" Type="HGVS, genomic, LRG">LRG_301:g.101196C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.101196C&gt;T" Accession="NG_008021" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008021.1:g.101196C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.68833487C&gt;T" Accession="NC_000016" Version="10" Type="HGVS, genomic, top level" integerValue="38">NC_000016.10:g.68833487C&gt;T</Attribute>
+          <XRef ID="a85551" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.68867390C&gt;T" Accession="NC_000016" Version="9" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000016.9:g.68867390C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.2637C&gt;T" Accession="NM_004360" Version="3" Type="HGVS, previous">NM_004360.3:c.2637C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.G879G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Gly879=" Accession="LRG_301p1" Type="HGVS, protein">LRG_301p1:p.Gly879=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Gly879=" Accession="NP_004351" Version="1" Type="HGVS, protein, RefSeq">NP_004351.1:p.Gly879=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology" />
+          <XRef ID="NM_004360.4:c.2637C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>16q22.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="68833487" stop="68833487" display_start="68833487" display_stop="68833487" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="68867390" stop="68867390" display_start="68867390" display_stop="68867390" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">cadherin 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">CDH1</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="68737290" stop="68835542" display_start="68737290" display_stop="68835542" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="68771194" stop="68869443" display_start="68771194" display_stop="68869443" variantLength="98250" Strand="+" />
+          <XRef ID="999" DB="Gene" />
+          <XRef Type="MIM" ID="192090" DB="OMIM" />
+          <XRef ID="HGNC:1748" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="141001592" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004360.4(CDH1):c.2637C&gt;T (p.Gly879=)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="3314">
+      <Trait ID="1360" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary diffuse gastric cancer</ElementValue>
+          <XRef ID="Hereditary+diffuse+gastric+cancer/8514" DB="Genetic Alliance" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HDGC</ElementValue>
+          <XRef Type="MIM" ID="137215" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Hereditary diffuse gastric cancer (HDGC) is an autosomal dominant susceptibility for diffuse gastric cancer, a poorly differentiated adenocarcinoma that infiltrates into the stomach wall causing thickening of the wall (linitis plastica) without forming a distinct mass. Diffuse gastric cancer is also referred to as signet ring carcinoma or isolated cell-type carcinoma. The average age of onset of HDGC is 38 years, with a range of 14-69 years. The majority of the cancers in individuals with a CDH1 pathogenic variant occur before age 40 years. The estimated cumulative risk of gastric cancer by age 80 years is 80% for both men and women. Women also have a 39%-52% risk for lobular breast cancer.</Attribute>
+          <XRef ID="NBK1139" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000325566" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509348" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510438" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510439" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515770" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520071" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520866" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520867" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523331" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528058" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529143" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530028" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530118" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530120" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552108" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552184" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552185" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552440" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adult</Attribute>
+          <XRef ID="26106" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="26106" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301318</ID>
+          <ID Source="BookShelf">NBK1139</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACS, 2007">
+          <ID Source="PubMed">17392385</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="ASCO, 2010">
+          <ID Source="PubMed">20065170</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="IGCLC, 2010">
+          <ID Source="pmc">2991043</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Klujit et al., 2012">
+          <ID Source="PubMed">22388873</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <XRef ID="C1708349" DB="MedGen" />
+        <XRef ID="26106" DB="Orphanet" />
+        <XRef Type="MIM" ID="137215" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="469922">
+    <ClinVarSubmissionID localKey="NM_004360.3:c.2637C&gt;T|MedGen:C1708349" submittedAssembly="GRCh37" submitter="Invitae" submitterDate="2016-06-10" />
+    <ClinVarAccession Acc="SCV000254828" Version="3" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-02-23">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_004360.3:c.2637C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">CDH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C1708349" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

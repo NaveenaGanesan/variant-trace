@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15832669">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_002294.2(LAMP2):c.293G&gt;A (p.Trp98Ter) AND Danon disease</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-05-02" DateLastUpdated="2016-12-06" ID="109259">
+    <ClinVarAccession Acc="RCV000037412" Version="3" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-03-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="396">X-linked inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15265827">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+      <ObservedData ID="15265827">
+        <Attribute integerValue="1" Type="NumFamiliesWithVariant" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="44423">
+      <Measure Type="single nucleotide variant" ID="53590">
+        <Name>
+          <ElementValue Type="Preferred">NM_002294.2(LAMP2):c.293G&gt;A (p.Trp98Ter)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="LRG_749t1" Type="HGVS, coding, LRG">LRG_749t1:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="LRG_749t2" Type="HGVS, coding, LRG">LRG_749t2:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="LRG_749t3" Type="HGVS, coding, LRG">LRG_749t3:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="NM_001122606" Version="1" Type="HGVS, coding, RefSeq">NM_001122606.1:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="NM_002294" Version="2" Type="HGVS, coding, RefSeq">NM_002294.2:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.293G&gt;A" Accession="NM_013995" Version="2" Type="HGVS, coding, RefSeq">NM_013995.2:c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.18889G&gt;A" Accession="LRG_749" Type="HGVS, genomic, LRG">LRG_749:g.18889G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.18889G&gt;A" Accession="NG_007995" Version="1" Type="HGVS, genomic, RefSeqGene">NG_007995.1:g.18889G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.120455461C&gt;T" Accession="NC_000023" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000023.11:g.120455461C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.119589316C&gt;T" Accession="NC_000023" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000023.10:g.119589316C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, incomplete">c.293G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Trp98X</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.W98*:TGG&gt;TAG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="LRG_749p1" Type="HGVS, protein">LRG_749p1:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="LRG_749p2" Type="HGVS, protein">LRG_749p2:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="LRG_749p3" Type="HGVS, protein">LRG_749p3:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="NP_001116078" Version="1" Type="HGVS, protein, RefSeq">NP_001116078.1:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="NP_002285" Version="1" Type="HGVS, protein, RefSeq">NP_002285.1:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Trp98Ter" Accession="NP_054701" Version="1" Type="HGVS, protein, RefSeq">NP_054701.1:p.Trp98Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_002294.2:EXON 03</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">nonsense</Attribute>
+          <XRef ID="SO:0001587" DB="Sequence Ontology" />
+          <XRef ID="NM_002294.2:c.293G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">W98*</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>Xq24</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="X" Accession="NC_000023.11" start="120455461" stop="120455461" display_start="120455461" display_stop="120455461" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="X" Accession="NC_000023.10" start="119589316" stop="119589316" display_start="119589316" display_stop="119589316" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">lysosomal associated membrane protein 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LAMP2</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-05-03" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=LAMP2</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-05-03" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=LAMP2</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="X" Accession="NC_000023.11" start="120426148" stop="120469349" display_start="120426148" display_stop="120469349" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="X" Accession="NC_000023.10" start="119560002" stop="119603203" display_start="119560002" display_stop="119603203" variantLength="43202" Strand="-" />
+          <XRef ID="3920" DB="Gene" />
+          <XRef Type="MIM" ID="309060" DB="OMIM" />
+          <XRef ID="HGNC:6501" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="397516740" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_002294.2(LAMP2):c.293G&gt;A (p.Trp98Ter)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="2823">
+      <Trait ID="1699" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Danon disease</ElementValue>
+          <XRef ID="Danon+Disease/2114" DB="Genetic Alliance" />
+          <XRef ID="danon-disease" DB="Genetics Home Reference" />
+          <XRef ID="9730" DB="Office of Rare Diseases" />
+          <XRef ID="419097006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">PSEUDOGLYCOGENOSIS II</ElementValue>
+          <XRef Type="MIM" ID="300257" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GSD IIb</ElementValue>
+          <XRef Type="MIM" ID="300257" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">LYSOSOMAL GLYCOGEN STORAGE DISEASE WITHOUT ACID MALTASE DEFICIENCY</ElementValue>
+          <XRef Type="MIM" ID="300257" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Glycogen Storage Disease Type IIb</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">GSD2B</ElementValue>
+          <XRef Type="MIM" ID="300257" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="396">X-linked inheritance</Attribute>
+          <XRef ID="GTR000238742" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326182" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500443" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000503036" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000503041" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507942" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508749" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509948" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510873" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514924" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519384" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520051" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528521" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528648" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551442" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Childhood</Attribute>
+          <XRef ID="34587" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">&lt;1 / 1 000 000</Attribute>
+          <XRef ID="34587" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">danon_disease</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="ESC, 2014">
+          <ID Source="PubMed">25173338</ID>
+        </Citation>
+        <XRef ID="C0878677" DB="MedGen" />
+        <XRef ID="34587" DB="Orphanet" />
+        <XRef Type="MIM" ID="300257" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="102269">
+    <ClinVarSubmissionID localKey="28223921|OMIM:300257" submittedAssembly="GRCh37" submitter="Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine" submitterDate="2016-04-26" />
+    <ClinVarAccession Acc="SCV000061069" Version="3" Type="SCV" OrgID="21766" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-03-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">16565504</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">18312451</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Laboratory for Molecular Medicine" ID="28223921" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LMM Criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">24033266</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+        <FamilyData NumFamiliesWithVariant="1" />
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NM_002294.2:c.293G&gt;A</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">p.Trp98X</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="Location">NM_002294.2:EXON 03</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000023.10:g.119589316C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">LAMP2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="300257" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

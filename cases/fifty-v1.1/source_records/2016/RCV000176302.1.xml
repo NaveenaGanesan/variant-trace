@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9661081">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004006.2(DMD):c.2804-1G&gt;A AND Duchenne muscular dystrophy</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-06-26" DateLastUpdated="2015-12-05" ID="424878">
+    <ClinVarAccession Acc="RCV000176302" Version="1" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2012-11-01">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9124311">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+      <ObservedData ID="9124311">
+        <Attribute integerValue="0" Type="Homozygote" />
+      </ObservedData>
+      <ObservedData ID="9124311">
+        <Attribute integerValue="1" Type="Hemizygote" />
+      </ObservedData>
+      <ObservedData ID="9124311">
+        <Attribute integerValue="1" Type="SingleHeterozygote" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="94537">
+      <Measure Type="single nucleotide variant" ID="100437">
+        <Name>
+          <ElementValue Type="Preferred">NM_004006.2(DMD):c.2804-1G&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2804-1G&gt;A">LRG_199t1:c.2804-1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2804-1G&gt;A">NM_004006.2:c.2804-1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.872300G&gt;A">LRG_199:g.872300G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.872300G&gt;A">NG_012232.1:g.872300G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.32472310C&gt;T" integerValue="38">NC_000023.11:g.32472310C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.32490427C&gt;T" integerValue="37">NC_000023.10:g.32490427C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_004006.2:IVS21</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice acceptor variant</Attribute>
+          <XRef ID="SO:0001574" DB="Sequence Ontology" />
+          <XRef ID="NM_004006.2:c.2804-1G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>Xp21.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="X" Accession="NC_000023.11" start="32472310" stop="32472310" display_start="32472310" display_stop="32472310" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="X" Accession="NC_000023.10" start="32490427" stop="32490427" display_start="32490427" display_stop="32490427" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">dystrophin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">DMD</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-10-04" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DMD</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-10-04" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DMD</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="X" Accession="NC_000023.11" start="31119218" stop="33339608" display_start="31119218" display_stop="33339608" variantLength="2220388" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="X" Accession="NC_000023.10" start="31137344" stop="33357725" display_start="31137344" display_stop="33357725" variantLength="2220382" Strand="-" />
+          <XRef ID="1756" DB="Gene" />
+          <XRef Type="MIM" ID="300377" DB="OMIM" />
+          <XRef ID="HGNC:2928" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="398123909" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004006.2(DMD):c.2804-1G&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="3094">
+      <Trait ID="10877" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Duchenne muscular dystrophy</ElementValue>
+          <XRef ID="Duchenne+Muscular+Dystrophy/2340" DB="Genetic Alliance" />
+          <XRef ID="6291" DB="Office of Rare Diseases" />
+          <XRef ID="76670001" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MUSCULAR DYSTROPHY, DUCHENNE TYPE</ElementValue>
+          <XRef Type="MIM" ID="310200" DB="OMIM" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">DMD</ElementValue>
+          <XRef Type="MIM" ID="310200" DB="OMIM" />
+          <XRef ID="6291" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">The dystrophinopathies include a spectrum of muscle disease caused by pathogenic variants in DMD, which encodes the protein dystrophin. The mild end of the spectrum includes the phenotypes of asymptomatic increase in serum concentration of creatine phosphokinase (CK) and muscle cramps with myoglobinuria. The severe end of the spectrum includes progressive muscle diseases that are classified as Duchenne/Becker muscular dystrophy when skeletal muscle is primarily affected and as DMD-associated dilated cardiomyopathy (DCM) when the heart is primarily affected. Duchenne muscular dystrophy (DMD) usually presents in early childhood with delayed milestones, including delays in sitting and standing independently. Proximal weakness causes a waddling gait and difficulty climbing. DMD is rapidly progressive, with affected children being wheelchair dependent by age 13 years. Cardiomyopathy occurs in individuals with DMD after age 18 years. Few survive beyond the third decade, with respiratory complications and cardiomyopathy being common causes of death. Becker muscular dystrophy (BMD) is characterized by later-onset skeletal muscle weakness; some individuals remain ambulatory into their 20s. Despite the milder skeletal muscle involvement, heart failure from DCM is a common cause of morbidity and the most common cause of death in BMD. Mean age of death is in the mid-40s. DMD-associated DCM is characterized by left ventricular dilation and congestive heart failure. Females heterozygous for a DMD pathogenic variant are at increased risk for DCM.</Attribute>
+          <XRef ID="NBK1119" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="396">X-linked inheritance</Attribute>
+          <XRef ID="GTR000004412" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000076860" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000218599" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000304185" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319675" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319683" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327662" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330067" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500486" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507942" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508963" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509475" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515543" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515566" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000518960" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519268" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519341" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519343" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519344" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519345" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519384" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520051" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521910" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528527" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Childhood</Attribute>
+          <XRef ID="98896" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="98896" DB="Orphanet" />
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="AAN/CNS, 2005">
+          <ID Source="PubMed">15642897</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="AAP, 2005">
+          <ID Source="PubMed">16322188</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="DMD Management and Anesthesia - ACCP, 2007">
+          <ID Source="PubMed">18079231</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CDC DMD Care Considerations Working Group, 2010">
+          <ID Source="PubMed">19945913</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CDC DMD Care Considerations Working Group, 2010">
+          <ID Source="PubMed">19945914</ID>
+        </Citation>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301298</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CDC Respiratory Panel, 2010">
+          <ID Source="PubMed">20597083</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Orphanet, 2013">
+          <URL>https://www.orpha.net/data/patho/Pro/en/Emergency_DuchenneMuscularDystrophy-enPro13913.pdf</URL>
+          <CitationText>Orphanet, Duchenne muscular dystrophy, 2013</CitationText>
+        </Citation>
+        <XRef ID="C0013264" DB="MedGen" />
+        <XRef ID="98896" DB="Orphanet" />
+        <XRef Type="MIM" ID="310200" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="416250" SubmissionName="EGL003">
+    <ClinVarSubmissionID localKey="6667_100545" localKeyIsSubmitted="1" submitter="Emory Genetics Laboratory" submitterDate="2015-06-09" />
+    <ClinVarAccession Acc="SCV000227933" Version="1" Type="SCV" OrgID="500060" DateUpdated="2015-06-28" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2012-11-01">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Emory Genetics Laboratory" ID="6667" URL="http://geneticslab.emory.edu/emvclass/emvclass.php?approved_symbol=DMD" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">EGL Classification Definitions</Attribute>
+      <Citation>
+        <URL>http://geneticslab.emory.edu/emvclass/EGLClassificationDefinitions.php</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Gender>mixed</Gender>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Homozygote" integerValue="0" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Hemizygote" integerValue="1" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SingleHeterozygote" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="Location">NM_004006.2:IVS21</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="X" alternateAllele="T" referenceAllele="C" start="32490427" stop="32490427" variantLength="1" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">DMD</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Duchenne muscular dystrophy</ElementValue>
+        </Name>
+        <XRef DB="OMIM" ID="310200" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

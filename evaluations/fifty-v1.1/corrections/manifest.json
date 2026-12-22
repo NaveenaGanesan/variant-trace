@@ -1,0 +1,718 @@
+{
+  "reports": [
+    {
+      "rcv_accession": "RCV000018340",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "d7a4084d6c72cd36a8cb85745aa888ad4d2a726efe1541f84caa3099e690b6b2",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000018340/report.json",
+      "corrected_file": "RCV000018340.json",
+      "corrected_sha256": "0d00603974e19deefa79dbddcd8ab756f7e13d0bc8b1cfedef25b177f7ca8e1b",
+      "markdown_sha256": "99fa0b68be3f779209e11d286a14e93e8ff6aff5684df23ac768e472e121345b",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Arrhythmogenic right ventricular cardiomyopathy, type 8"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Arrhythmogenic right ventricular cardiomyopathy, type 8"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000199083",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "040275e337ec345a29421833a6f29b971a8a52a9a11e0a77c853ceb351809563",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000199083/report.json",
+      "corrected_file": "RCV000199083.json",
+      "corrected_sha256": "97126e9d61ecb0311ce4da924057d43a12dc2b041c610edc1564f6e9d75cf297",
+      "markdown_sha256": "1f79855f1592270ff847e6d3d3df94b7a78200e6ea160b6b87ac168713376de1",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Gorlin syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Gorlin syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "ddcdce24d1daaff7125e1fbc38cedf918019b357e7b1bfd23464ff2e773e835c",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000005409/report.json",
+      "corrected_file": "RCV000005409.json",
+      "corrected_sha256": "c05c9e2235c5ed28db83d9eb7f33f404094cc4c81f6bd18975b43dae6de3ea53",
+      "markdown_sha256": "1adf62e4f3511fc8c01837885f32465711160ad99c9f1f62357f779f735e1e83",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Focal cortical dysplasia of Taylor type 2B"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "dc568de426e2b4755616f1e59706fd2319c73389a26a48f6e5527c69795db824",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000087530/report.json",
+      "corrected_file": "RCV000087530.json",
+      "corrected_sha256": "5acfa25d9a6e33c97d2ec1f5ea2ace9a92fcaf2f3b6026b31495ab1a6818adbe",
+      "markdown_sha256": "f3d966a685872bfc5de0866d92bb40a81adaf984be33c58f71dfc4e0c3c7afcd",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Ehlers-Danlos syndrome, type 4"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Ehlers-Danlos syndrome, type 4"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "b3a465ced44e32d8882d0faa10f8b8748592df18619286245fdd4d7f7488143f",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000009474/report.json",
+      "corrected_file": "RCV000009474.json",
+      "corrected_sha256": "09ac2f98ee7c0727d70dce1415758f9c73e0a13ff3a92aad0ac0ceff318541a7",
+      "markdown_sha256": "4fcf08410cbbf0b3f96ccbf4866701ebde22fec394644a21685d0195f1f5eb41",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Andersen Tawil syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Andersen Tawil syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "8e6a84fe0f30ce7dd574afdbfab4db24694e307bc3554e2eeef00bd142f0bbe0",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000000364/report.json",
+      "corrected_file": "RCV000000364.json",
+      "corrected_sha256": "57ab3b3a8ed21fab81b82301810003a784941aa48499aa0b0883ead2fd3bf0b1",
+      "markdown_sha256": "c58b76fde8805303e6f3871300546f8c9cd712f1446bbdf92114753a55a3a38a",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/evidence_changes/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Neurofibromatosis, type 1"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Neurofibromatosis, type 1"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/evidence_changes/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "35461cadd226db2e13951f6b8417c3d19ba53fd9d1ab9223138545552f5e1490",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000035563/report.json",
+      "corrected_file": "RCV000035563.json",
+      "corrected_sha256": "8b7be960176fdf3abda25a56c3e355ce205d62b9506ec1b19fd9348a236d4134",
+      "markdown_sha256": "cd6f62f2e19f6df93730774a6feba9bc146436a63afed2e81ed5b36ed9e68574",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Primary familial hypertrophic cardiomyopathy"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Primary familial hypertrophic cardiomyopathy"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "8259f5fe78d0920bbdd7409127e25071174c14d51c4bf06dc4dca04daf58bc94",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000000387/report.json",
+      "corrected_file": "RCV000000387.json",
+      "corrected_sha256": "9a49277b5fb23f5dac8e07450b52cdc9fa02128072a1e366973b24ef1432c5f7",
+      "markdown_sha256": "e74c6a97cd230d947610fea13a365cad63bd8234dc3efb83d37ad39fef93fab3",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Neurofibromatosis, type 1"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Neurofibromatosis, type 1"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "b315f9c5e0a090a9189fe261ffcc038551dd14063b9fe458dc16084807119fba",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000191934/report.json",
+      "corrected_file": "RCV000191934.json",
+      "corrected_sha256": "ec6a1b1f735e22dd1e95d81c9d5453ebd48a9ae01105c2ffc3ca8b982b75c070",
+      "markdown_sha256": "6f09b443e29eaf6f0d7f1b736960fe0c766e80b3168629eb2919a4cd4c1840e8",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/evidence_changes/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "MYH-associated polyposis"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "MYH-associated polyposis"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/evidence_changes/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "e3f0b5f0cd6452b3d2e0fc621a1704e36bf8aeeb97ee2d12697fd96249585976",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000012769/report.json",
+      "corrected_file": "RCV000012769.json",
+      "corrected_sha256": "0a6325a7e84237d9a85fdaf6858bce724ab3a484bdbbda9f442e71e96551695a",
+      "markdown_sha256": "7eea11a59a4dcf9423c6b8fdd27bd418acd75eca430ee3e32f717fe0a06f65f4",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Non-ketotic hyperglycinemia"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Non-ketotic hyperglycinemia"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000161931",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "e3735e310f232801eb284b06a07dccea1edfab4b813a38665adcdecc38802f43",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000161931/report.json",
+      "corrected_file": "RCV000161931.json",
+      "corrected_sha256": "d2ea9ee09a2f983876d782160ce6847b4f1461580daaa9cd85fef9316ed5349a",
+      "markdown_sha256": "b97ff1eec02f10436ef23a2da687f64053f041751ab31d9358dcac047498e214",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Gorlin syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Gorlin syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "297c8ca7ae3ae5430671ab7e752809c9b96048b22f9f9359a5c5c0fc03b8ef2b",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000190637/report.json",
+      "corrected_file": "RCV000190637.json",
+      "corrected_sha256": "ea24b863af166f1d88eb026c14c9bc6df0755d0d9d535a17a20062c8344bf654",
+      "markdown_sha256": "de3d11e6b13b88a53d4be5b1f4362d5f284d637956982ee15f829e8c59c9ff63",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Usher syndrome, type 2A"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Usher syndrome, type 2A"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000119120",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "b945ad07a814860774593d48d4d3a9d09350346cb056d63af98c0c449078ca95",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000119120/report.json",
+      "corrected_file": "RCV000119120.json",
+      "corrected_sha256": "8b0c00d8d37fa7a1232b584b876cb3637c419554b5a75cc5ca4fcf0b690f052a",
+      "markdown_sha256": "eeadb042fa6534a149ac730f607571b1e250eb0ae087c22c7428bd6c7e2e71b9",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/evidence_changes/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary diffuse gastric cancer"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary diffuse gastric cancer"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/evidence_changes/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000199275",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "7e5edc31df5f17d22b777e4ddc148afd880b8145b16f46a73b3930d78af006de",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000199275/report.json",
+      "corrected_file": "RCV000199275.json",
+      "corrected_sha256": "e2e4938fe94ef643096d660a8856badde5063815f2e360c9fce8d749343c56ca",
+      "markdown_sha256": "235efb0689ccee97a78233e75d2b43ae08f7f63b6383023ca0143174f3a7579d",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/evidence_changes/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary diffuse gastric cancer"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary diffuse gastric cancer"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/evidence_changes/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "0206bf28ac4707d074ebdd633399acd4e110587e1eb7db56bf37fb3209896311",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000037412/report.json",
+      "corrected_file": "RCV000037412.json",
+      "corrected_sha256": "3fc9ad03aac1bb75c9d6ea4fe11c4e56b28cc2542ed738893981deefaf312d22",
+      "markdown_sha256": "7b9774d0b6400f1a0bc6efd439fc0579ddbe116178062a768829a248457ecfda",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Danon disease"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Danon disease"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000192021",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "0773fd72d248f95cb21401752129e07f5e6954d1f35439311f70f0ccab427a46",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000192021/report.json",
+      "corrected_file": "RCV000192021.json",
+      "corrected_sha256": "8b2ac961b4c24d4d2f529fa9c0f8781188d84c2182d8f7ed2aa2145de301331d",
+      "markdown_sha256": "f91c884dcd8ef921e04e4a1d8ea20cf98f03f6fc1dbaa809e90967dc30568a28",
+      "changes": [
+        {
+          "operation": "scope_access_wording",
+          "pointer": "/missing_evidence/1/item",
+          "before": "Variant mapping and supporting observations from PMID 15121795; no abstract or full text was available.",
+          "after": "Variant mapping and supporting observations from PMID 15121795; no abstract was supplied and no full text was retrieved."
+        }
+      ],
+      "changed_paths": [
+        "/missing_evidence/1/item"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000191140",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "198c44b1e146cc5fac865aed2d433608a33982c2d7ee5ff439f85cbb1bab0469",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000191140/report.json",
+      "corrected_file": "RCV000191140.json",
+      "corrected_sha256": "81640fb4ed824ce15df5da9c93e9e7bddb7028e3f8304bc286c82a915195633f",
+      "markdown_sha256": "2af1016340f2005adaf8f772c447d3f4d106ee7edff179b14dc4c561c34c235d",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Retinitis pigmentosa 39"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Retinitis pigmentosa 39"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000161087",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "7b97265a921dddac5c4051904760f2dbce57707284ea30ada051b783c1d562b8",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000161087/report.json",
+      "corrected_file": "RCV000161087.json",
+      "corrected_sha256": "8af7e25ff7f257e169032f002276cee43b9a3aaa6683a083f3390be4dcf0412f",
+      "markdown_sha256": "3fee360b9ef59821abdad15813db93a4c41233ef30f8853f4f64abd2fd5837f4",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/evidence_changes/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary cancer-predisposing syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Hereditary cancer-predisposing syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/evidence_changes/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "9cf8e9b6a1cf071f3f92b90063e16df67130cba29068344e92d22a7aa62d2561",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000058308/report.json",
+      "corrected_file": "RCV000058308.json",
+      "corrected_sha256": "cea192c3fadca60bb149bf066ba207e4e7473fd8369d617a9bdd9af138a29f32",
+      "markdown_sha256": "daa270a5f966e32fc46e97ea94f7ca9f48424bf7c5e9dea6989e3066f2dca98f",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Ventricular tachycardia"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Ventricular tachycardia"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000058292",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "d235ac75f824374a83e221eca0a5de7f3bbe5cc866a3428d8a8b662638edd493",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000058292/report.json",
+      "corrected_file": "RCV000058292.json",
+      "corrected_sha256": "d3ed75ed33f806330cd3c80e8346acc0a9499a559737135d3c93663cee26990c",
+      "markdown_sha256": "04415e22d3dde5c69bedce8424fc8266177f22c6a81e102d34c9d58212fce7fb",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Congenital long QT syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Congenital long QT syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000058290",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "746fc6ef6e9eb9183b3ddb3434793e05617806993bb1b30219f62fa5a03a12d9",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000058290/report.json",
+      "corrected_file": "RCV000058290.json",
+      "corrected_sha256": "8e792ee59cccbb52a6767d2eae3ec20192e505f1b201d5463bf894ac6db1f1bb",
+      "markdown_sha256": "317a71c3b1758e0219a5432400f3780e25d668ec9bb8a3112522d7c03d1217e5",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000058287",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "478230eba69247afe633ab4bb562ded19499fc2a8e725efee256e3198d4e9666",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000058287/report.json",
+      "corrected_file": "RCV000058287.json",
+      "corrected_sha256": "c8466b866a8860107ef51222c5c838b900b1d44660b12ab55f7ec75a99b2d862",
+      "markdown_sha256": "d8622df15bc8998750ea0910f6546f8319fb41a4c97303f17f9d543278031872",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "status": "edited_copy_not_model_output",
+      "original_sha256": "ddd47f61743b3815cbe3daa069042352c96365f7a3909f5401afaa4bf7b866a4",
+      "original_path": "output/fifty-v1.1/single-pass/RCV000058283/report.json",
+      "corrected_file": "RCV000058283.json",
+      "corrected_sha256": "8ee5cf3234f86fb90304cb7c5c69a67122b7c3a651eedfb92eeae581c246ac19",
+      "markdown_sha256": "e6d806d1358e1f6783a40976172e31fd5fded60ebc9ea6d4d667154ad52a5d85",
+      "changes": [
+        {
+          "operation": "add_verified_condition_name_citations",
+          "audited_claim_pointer": "/previous_assessment/0/text",
+          "added": [
+            {
+              "source_id": "old",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            },
+            {
+              "source_id": "new",
+              "pointer": "/condition_name",
+              "verified_value": "Brugada syndrome"
+            }
+          ]
+        }
+      ],
+      "changed_paths": [
+        "/previous_assessment/0/citations"
+      ],
+      "decisions_changed": false
+    }
+  ],
+  "model_inference_runs": 0,
+  "original_scores_changed": false,
+  "original_outputs_changed": false,
+  "source_review_sha256": "2ea870dd2eb4e3a07abc53d27fdcaf5248c752e16f9dd0c4b7d4c0be45544425",
+  "original_artifacts_verified": 606,
+  "audit_files_sha256": {
+    "evaluations/fifty-v1.1/review_notes.json": "2ea870dd2eb4e3a07abc53d27fdcaf5248c752e16f9dd0c4b7d4c0be45544425",
+    "evaluations/fifty-v1.1/results.json": "19d3daa8d1c430f5e9f76f719f1aebdb58d11a3350fac09681b4abe189540ac5",
+    "evaluations/fifty-v1.1/reference.json": "54b91ea8deeb6614e0d8094895754ce480a91fa816eb44b2a13a75e8770a0c39",
+    "evaluations/fifty-v1.1/frozen.json": "54f4293b62c1c6814ee54b132e1e4b1691496c149b40cfaeadd9423f6bdfb292"
+  }
+}

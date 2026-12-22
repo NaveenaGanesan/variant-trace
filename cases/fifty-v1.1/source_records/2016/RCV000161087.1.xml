@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9646270">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000551.3(VHL):c.266T&gt;C (p.Leu89Pro) AND Hereditary cancer-predisposing syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-02-20" DateLastUpdated="2015-12-05" ID="380885">
+    <ClinVarAccession Acc="RCV000161087" Version="1" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-07-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9110462">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="182979">
+      <Measure Type="single nucleotide variant" ID="180117">
+        <Name>
+          <ElementValue Type="Preferred">NM_000551.3(VHL):c.266T&gt;C (p.Leu89Pro)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.266T&gt;C">LRG_322t1:c.266T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.266T&gt;C">NM_000551.3:c.266T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.5479T&gt;C">LRG_322:g.5479T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.5479T&gt;C">NG_008212.3:g.5479T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.10142113T&gt;C" integerValue="38">NC_000003.12:g.10142113T&gt;C</Attribute>
+          <XRef ID="GDX:263879" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.10183797T&gt;C" integerValue="37">NC_000003.11:g.10183797T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.L89P:CTC&gt;CCC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Leu89Pro">LRG_322p1:p.Leu89Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Leu89Pro">NP_000542.1:p.Leu89Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000551.3:c.266T&gt;C" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">L89P</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>3p25.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="10142113" stop="10142113" display_start="10142113" display_stop="10142113" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="10183797" stop="10183797" display_start="10183797" display_stop="10183797" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">von Hippel-Lindau tumor suppressor, E3 ubiquitin protein ligase</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">VHL</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=VHL</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Triplosensitivity">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=VHL</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="10141634" stop="10153669" display_start="10141634" display_stop="10153669" variantLength="12036" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="10183318" stop="10195353" display_start="10183318" display_stop="10195353" variantLength="12036" Strand="+" />
+          <XRef ID="7428" DB="Gene" />
+          <XRef Type="MIM" ID="608537" DB="OMIM" />
+          <XRef ID="HGNC:12687" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="5030807" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000551.3(VHL):c.266T&gt;C (p.Leu89Pro)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13598">
+      <Trait ID="18746" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+          <XRef ID="699346009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+          <XRef ID="D009386" DB="MeSH" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="IARC, 2008">
+          <ID Source="pmc">3075918</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0027672" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="377523" SubmissionName="GDX_AllTest_AllPolys_06102014">
+    <ClinVarSubmissionID localKey="GDX:263879|MeSH:D009386" submitter="GeneDx" submitterDate="2015-02-05" />
+    <ClinVarAccession Acc="SCV000211822" Version="1" Type="SCV" OrgID="26957" DateUpdated="2015-11-20" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-07-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Comment>The L89P missense mutation in the VHL gene has been reported previously in association with von Hippel-Lindau syndrome (VHL) (Crossey et al., 1994; Glasker et al., 1999; Chacon-Camacho et al., 2010). Computational analysis has shown that L89P is predicted to be a functionally significant amino acid substitution (Rajasekaran et al., 2008). Furthermore, the NHLBI ESP Exome Variant Server reports L89P was not observed in approximately 6,300 samples from individuals of European and African American backgrounds, indicating it is not a common benign variant in these populations. The variant is found in VHL panel(s).</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="GeneDx" ID="GDX:263879" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">GeneDx Variant Classification (06012015)</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/7oynscmk/mdi-5616_26957_genedx_interprules_final_061215.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">p.L89P:CTC&gt;CCC</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000551.3:c.266T&gt;C</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">VHL</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Neoplastic Syndromes, Hereditary</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0027672" Type="CUI" />
+        <XRef DB="MeSH" ID="D009386" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

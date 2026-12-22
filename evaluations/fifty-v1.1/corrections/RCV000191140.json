@@ -1,0 +1,325 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000191140",
+  "previous_classification": "Uncertain significance",
+  "later_classification": "Uncertain significance",
+  "previous_assessment": [
+    {
+      "text": "The snapshots concern the same USH2A c.6670G>T (p.Gly2224Cys) variant and Retinitis pigmentosa 39 condition.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate and sole Baylor Miraca SCV000245549 assessment were uncertain significance. The submitter reported one 32-year-old woman with retinitis pigmentosa, co-occurring E767fs described as pathogenic, and E3448K with phase undetermined; possible recessive pathogenicity was an attributed hypothesis.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "No revised interpretation, new submission, changed rationale, or newly listed citation is visible: the same SCV, classification, comment, and two submission PMIDs remain.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        }
+      ]
+    },
+    {
+      "text": "The RCV update date advances from 2015-12-30 to 2016-12-06 and the SCV update date to 2016-11-16. Both retain the 2013-04-10 evaluation date. These are administrative timestamp changes without a documented biological increment.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    },
+    {
+      "text": "The cited papers' first-publication dates are 2013-10-02 and 2015-12-03, both before the older release of 2016-01-04. They are not newly published research between these snapshots; publication dates also differ from the retained evaluation date.",
+      "citations": [
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "The original uncertainty remains: the reported co-occurrence and undetermined phase do not establish this variant's causal contribution. No new opposing submitter assessment or resolution of that limitation appears.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Neither abstract identifies Gly2224Cys or maps the reported laboratory patient to a published case. Variant-specific findings in unavailable full text cannot be inferred; only current abstracts and metadata were inspected.",
+      "citations": [
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/limitation"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected evidence, no specific new observation or reinterpretation challenges or materially strengthens the older basis. The same single-case, phase-limited rationale and citations persist. Thus there is no clear update-driven reason for expert review; this does not validate the underlying classification.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The records suffice to appraise the absence of a substantive documented update, but the underlying recessive-disease assertion lacks resolved phase and inspectable case-level corroboration. The cited abstracts provide cohort summaries, leaving material gaps in appraisal of the original evidence.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "Identity, aggregate uncertain-significance label, single-submitter review status, and sole SCV assessment remain unchanged; no substantive submitter disagreement emerges. Timestamp changes alone do not trigger an alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Resolved phase and segregation or family evidence for the reported co-occurring variants.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "If conducting a full evidence reassessment, obtain the laboratory's case-level phase and segregation documentation and assess each variant's contribution.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    },
+    {
+      "item": "Full-text case tables or supplements linking either cited cohort to Gly2224Cys and the submitted patient; that linkage is not established by the abstracts.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited full texts and supplements for expert appraisal and verify any patient/variant mapping before attributing findings.",
+      "citations": [
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:24088041",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:26633545",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "24088041",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Clinical exome-sequencing cohort report describing diagnostic yield and an interpretive/validation pipeline. The abstract supplies general diagnostic context, but no identifiable evidence for this variant; assay validation and cohort yield do not establish its pathogenicity.",
+        "citations": [
+          {
+            "source_id": "PMID:24088041",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "26633545",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Adult exome-sequencing cohort report describing diagnostic yield and patient characteristics. The abstract does not identify this variant or establish that the submitted patient belongs to the cohort; variant-specific relevance remains unverified.",
+        "citations": [
+          {
+            "source_id": "PMID:26633545",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

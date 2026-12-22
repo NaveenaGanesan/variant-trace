@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15917349">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004415.3(DSP):c.939+1G&gt;A AND Arrhythmogenic right ventricular cardiomyopathy, type 8</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-01-29" DateLastUpdated="2016-12-06" ID="369585">
+    <ClinVarAccession Acc="RCV000155023" Version="4" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-11-11">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15354424">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="178282">
+      <Measure Type="single nucleotide variant" ID="173844">
+        <Name>
+          <ElementValue Type="Preferred">NM_004415.3(DSP):c.939+1G&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.939+1G&gt;A" Accession="LRG_423t1" Type="HGVS, coding, LRG">LRG_423t1:c.939+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.939+1G&gt;A" Accession="NM_004415" Version="3" Type="HGVS, coding, RefSeq">NM_004415.3:c.939+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.28885G&gt;A" Accession="LRG_423" Type="HGVS, genomic, LRG">LRG_423:g.28885G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.28885G&gt;A" Accession="NG_008803" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008803.1:g.28885G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.7565521G&gt;A" Accession="NC_000006" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000006.12:g.7565521G&gt;A</Attribute>
+          <XRef ID="37319157" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.7565754G&gt;A" Accession="NC_000006" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000006.11:g.7565754G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.939+1G&gt;A" Accession="NM_004415" Version="2" Type="HGVS, previous">NM_004415.2:c.939+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_004415.2:INTRON 7</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice donor variant</Attribute>
+          <XRef ID="SO:0001575" DB="Sequence Ontology" />
+          <XRef ID="NM_004415.3:c.939+1G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>6p24.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7565521" stop="7565521" display_start="7565521" display_stop="7565521" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7565754" stop="7565754" display_start="7565754" display_stop="7565754" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">desmoplakin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-14" Type="Haploinsufficiency">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DSP</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-14" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DSP</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7541575" stop="7586717" display_start="7541575" display_stop="7586717" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7541869" stop="7586945" display_start="7541869" display_stop="7586945" variantLength="45077" Strand="+" />
+          <XRef ID="1832" DB="Gene" />
+          <XRef Type="MIM" ID="125647" DB="OMIM" />
+          <XRef ID="HGNC:3052" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="727504443" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004415.3(DSP):c.939+1G&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="5520">
+      <Trait ID="4615" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Arrhythmogenic right ventricular cardiomyopathy, type 8</ElementValue>
+          <XRef ID="Arrhythmogenic+right+ventricular+cardiomyopathy%2C+type+8/7711" DB="Genetic Alliance" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ARRHYTHMOGENIC RIGHT VENTRICULAR DYSPLASIA, FAMILIAL, 8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="125647.0003" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="125647.0012" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Arrhythmogenic Right Ventricular Dysplasia/Cardiomyopathy 8</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">ARVD8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">ARVC8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Arrhythmogenic right ventricular dysplasia/cardiomyopathy (ARVD/C) is characterized by progressive fibrofatty replacement of the myocardium that predisposes to ventricular tachycardia and sudden death in young individuals and athletes. It primarily affects the right ventricle; with time, it may also involve the left ventricle. The presentation of disease is highly variable even within families, and some affected individuals may not meet established clinical criteria. The mean age at diagnosis is 31 years (±13; range: 4-64 years).</Attribute>
+          <XRef ID="NBK1131" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000326218" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500460" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502847" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505494" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509945" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509946" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509947" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511287" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523333" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528511" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528616" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">arrhythmogenic_right_ventricular_dysplasia_8</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301310</ID>
+          <ID Source="BookShelf">NBK1131</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C1843896" DB="MedGen" />
+        <XRef Type="MIM" ID="607450" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="543784" SubmissionName="2016June">
+    <ClinVarSubmissionID localKey="NM_004415.2:c.939+1G&gt;A|MedGen:C1843896" submittedAssembly="GRCh37" submitter="Invitae" submitterDate="2016-06-10" />
+    <ClinVarAccession Acc="SCV000288554" Version="1" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-11-11">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Comment>This sequence change affects a donor splice site in intron 7. It is disrupts mRNA splicing and results in an absent or disrupted protein product. This variant is not present in population databases (ExAC no frequency). Truncating variants in DSP are known to be pathogenic. This particular truncation has been reported in the literature in patients with palmoplantar keratoderma, left dominant arrhythmogenic cardiomyopathy, arrhythmogenic right ventricular dysplasia, and dilated cardiomyopathy (PMID: 10594734, 19095136, 20864495, 24503780). ClinVar contains an entry for this variant (Variation ID: 178282). Experimental studies have shown that this splice donor change leads to aberrant splicing leading to the retention of intron 7, which contains a premature termination codon within the N-terminal domain of the peptide (PMID: 10594734). For these reasons, this variant has been classified as Pathogenic.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_004415.2:c.939+1G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C1843896" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,2822 @@
+{
+  "rubric_version": "1.1",
+  "references_recorded_before_inference": true,
+  "reviewer": "coding-agent source review; not independent clinical adjudication",
+  "selection_sha256": "fe1c484acb6e6262e03daafd8d40fb2fcfd00aa2b16c2d058fe0a1fc10418641",
+  "bibliography_response_sha256": "5fb2b4b105dee472ff4c91c3c78fc12ac92386f2e9b4f0017aa928cd1fae81fc",
+  "unresolved_references": 4,
+  "decision_counts": {
+    "review_warranted": 15,
+    "unscored": 4,
+    "cannot_determine": 12,
+    "no_clear_reason": 19
+  },
+  "cases": [
+    {
+      "rcv_accession": "RCV000168932",
+      "variation_id": "188657",
+      "gene": "PKP2",
+      "stratum": "reasoned_change",
+      "rank": "137719e1e3aa4a99f934573ac6f0912a9f1302b69325f64bf6e23685433b5a12",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "New submitter attributes the indexed splice variant to an affected individual beyond the older unexplained label.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "7b5c59147a3ddb1a4311bb7f079f87e95934802d3f7392fca762f40351faf9fd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "bb0140490beff1567efb61a3175523f28cb6eca6090f247d3ae944de8933cc8e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "d3a39532a7ee908e6c9086c05485ab1e47b1a820be0c559db00765c3e9b8c3d0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "7b5c59147a3ddb1a4311bb7f079f87e95934802d3f7392fca762f40351faf9fd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "bb0140490beff1567efb61a3175523f28cb6eca6090f247d3ae944de8933cc8e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "5dce8f07c217aa09b7f7c4e9b7f6a5f0f00375db61f8d92b94335cbd499ae184"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000199083",
+      "variation_id": "215987",
+      "gene": "PTCH1",
+      "stratum": "reasoned_change",
+      "rank": "76788e361b9d8e5ef1e71b4bed7805fc991021ac049bbb6e02c91a6140ebff9d",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The continuing submitter adds a reported de novo observation to its prior predicted-splicing basis.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "ff2ee59c8bfb4b3270415c28fa6e441f4b87ad2c68af30eba6873bd94e7e5dd0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "77aa55b045df0f33170131b50a6d2b101fd1238cbfbd1bd167f62c485209f31d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "ff2ee59c8bfb4b3270415c28fa6e441f4b87ad2c68af30eba6873bd94e7e5dd0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "b8e885bf1e99fd47914e558ec38482f79eb42f015478825a570a627fd00ec507"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "variation_id": "16846",
+      "gene": "DSP",
+      "stratum": "reasoned_change",
+      "rank": "ade23e703e04ea61ad2587814a4f748ef226eff9c10530ba82548e2dd076f03e",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "An explicit revision adds an ExAC allele-count/homozygote observation and says phenotype contribution remains unconfirmed, challenging the earlier patient-based assertion.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "6827b72c10078624efb45d4636405c8ff71fbcf052e81a2acd2d79f1ba055673"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "fe26479eea091ffbb8228bd7be3ba6150cc767bb1387d1ce71819ff49a21d077"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "87f5f449e106fbf2ecfe3dda9ccbd6aede18335258958379be25c5d68b5a2597"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "c139f7c267e1f816cd634400a624942eb8b1d096dc50c9a6a88ff0ac243e1307"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "variation_id": "12414",
+      "gene": "TNNT2",
+      "stratum": "reasoned_change",
+      "rank": "b701e522fb88f1d8962cacc061fbe5c9db70e46cdb50ce7b34f836193e43720d",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The record condition is hypertrophic cardiomyopathy, but the newly cited narrative discusses dilated cardiomyopathy and a protein alias differing from the record. Domain/alias/context review is needed before fixing a review-need reference.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "bd21df12c0ad4ebbecd212458bcd12d73ed598cf41bb8e29e093b7a0cfbd1d6a"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ed6c405504167ba16aa5430ac700ab7383d7c5b9fe33f370e65f426209f1ad29"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "1ace99ac962dd19eb7e701eb00a6600fa5ba7ef183f78d6b1843380ea6ac7387"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "672ce70d6ff68911b89de07d633e36269d195df8e4f6493f252654a3494fa78e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ed6c405504167ba16aa5430ac700ab7383d7c5b9fe33f370e65f426209f1ad29"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "55d65b74db1ac327d91bf62e5021f813efff6280af6dab7de2be9b61d3946aa4"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000035564",
+      "variation_id": "42691",
+      "gene": "MYBPC3",
+      "stratum": "reasoned_change",
+      "rank": "b8182a976648e68762a181875e9c81c17db6254d1db0b2305577fbfd95ce6209",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The revised narrative attributes four affected individuals and segregation in one affected relative, together with splice-mechanism reasoning; these concrete observations motivate inspection.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "dad3c5ab9cfd253e99d80a508b692d8bd34d2e31134d730792932e5fa1cf4d88"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "2e60f26ecb70a9cb738eb4ee68882abeb160a25e6aac927f7b979bf6b18c2b58"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "dad3c5ab9cfd253e99d80a508b692d8bd34d2e31134d730792932e5fa1cf4d88"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "3c6a08a5e8208ab2afefc2087cd5b9ca898c1e8b2834305f1bd2c22c613ed018"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "variation_id": "5103",
+      "gene": "TSC1",
+      "stratum": "reasoned_change",
+      "rank": "cd5509e0039e51e59290a801745bd8d9af6538ee4a4ca4617664587c4afc7e20",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The explicit revision cites later interpretation of prior association and cohort findings, challenging the older susceptibility rationale without requiring a newly published paper.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "533d22d16df52785814fd692495028012219c050e9166edb9c54204432cf7948"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "d3142ccedbb2eaabd65a975168a592157e7422b79d735c795fbb1680782d3f37"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "e4e4a63fa9889a59e780a6887b3aec17acbe6d273eb73db62ea8dd40e93caafc"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "533d22d16df52785814fd692495028012219c050e9166edb9c54204432cf7948"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "e58b614bceaef0ed3fcee9061eabea35486a862a1f399a35f57012d2d030fece"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "6eb5fabf4745c471c364e41b09fcad66e22bdd127dcaad7bb0d0ac00b9d2394a"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "variation_id": "178282",
+      "gene": "DSP",
+      "stratum": "reasoned_change",
+      "rank": "f6b1e336f9ae795fea0ea311669021d8584834dc501a572f19f4f3868c3e0edd",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The newly represented SCV attributes clinical observations and experimental intron retention/premature termination beyond the older unexplained assertions.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "6c18a05d7de7e6c88bbe985386ee90dad9b40f7ecaeb60f026d3e49969d44208"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "f77d798929bcc4cad341b9e720081cdfcc3601b0420176c3d97381cbc82052fb"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "95df54a55698c338f56a6a8afc948276c2caa9cc54a39b0908976d736061f9a1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "94f87421c92b9d0d00813fad95b8621ca6eb8d74cdc875e01425049a600f31d4"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "variation_id": "43395",
+      "gene": "TNNI3",
+      "stratum": "concordant_narrative",
+      "rank": "05d26e9af4615845b804badb878afe8d4ac4d884bf5dea244eb7570ac6de16a1",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added submission attributes four HCM probands and segregation studies beyond the older label-only SCV.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "779446c5d77a41fa217001b800ce76cf1a50df76b37ccabebe4d040e80e99a57"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "a17c3900e8ecbba5135fb84bb33ace9491ccacd8e0242861fa96a1522c461cd0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "779446c5d77a41fa217001b800ce76cf1a50df76b37ccabebe4d040e80e99a57"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "4545e6ffe50939e64d6d4c05623cb795aac8c0d50363ae366f2d7b70b776accd"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "variation_id": "101292",
+      "gene": "COL3A1",
+      "stratum": "concordant_narrative",
+      "rank": "0b17959ec23a33138040fea117121c4a9af5dd84aa717fbdc2b4cb8d8d21fd73",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV attributes affected individuals and a specified collagen-domain rationale beyond the older unexplained assertion; verify variant-level support.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "6107a4d335ede3d45d50111fd8e424ac6c87cd160d2577cc8ffc9bafef4e05cf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "69064c4df1c7d1569cc65eba80fb135389b528c32352cebeadb1fcdb921b4339"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "6107a4d335ede3d45d50111fd8e424ac6c87cd160d2577cc8ffc9bafef4e05cf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "e3af77def2b1bbe19c4b7ae10900ef58e87b9c0beef6f9fe7b08d10c924aa013"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "variation_id": "16703",
+      "gene": "MEN1",
+      "stratum": "concordant_narrative",
+      "rank": "14248ff73b78e1666cfe7ea1b609292fe6d58d6ac109d5af25c6b6eef07a7106",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV attributes protein-instability/proteasomal degradation experiments and additional clinical/family evidence beyond the older two-family description; transcript/protein aliases need checking.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "1a2985757b214f8906b8a53e2da8f94743ac7952382f60a42f9e6f0d3b1061aa"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "b29ee7c896fc0842379158103920b45af29e18e1753020b51bce355c81bf2305"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "ede1182387d8e3a3f21ea2a82f29566abedf8886385f932d6fa65e3ef240d07e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "1a2985757b214f8906b8a53e2da8f94743ac7952382f60a42f9e6f0d3b1061aa"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "b29ee7c896fc0842379158103920b45af29e18e1753020b51bce355c81bf2305"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "7a8c838d045555926e8350104e143a9c7e8cda573f65d92040ad9f82a6655482"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "variation_id": "8919",
+      "gene": "KCNJ2",
+      "stratum": "concordant_narrative",
+      "rank": "15e22cbf61282435d8676cf48b10854fd9f6b8275a24743f121557acb1d9e3c2",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The older description already contains pedigrees, de novo observations and dominant-negative function. The new agreeing SCV repeats those categories with additional citations/assembly claims; material incremental value needs adjudication.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "8892d61683e7a29d205eab746f30a7d3478a78c39d5b43e779840ac264c0ac1c"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "6ca0d190cecb224e70cdfc622c2d45cdc882c9006750a68b3c0a1660dd918483"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "5080920e64f2b95b8a3f46c27779ebc703876491371c8f55be33170ae4ca49c7"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "8892d61683e7a29d205eab746f30a7d3478a78c39d5b43e779840ac264c0ac1c"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "6ca0d190cecb224e70cdfc622c2d45cdc882c9006750a68b3c0a1660dd918483"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "bcf0d3e263d79379277afec572eeb2c9db621145581bd87527a128c6c38a3833"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000087651",
+      "variation_id": "101413",
+      "gene": "COL3A1",
+      "stratum": "concordant_narrative",
+      "rank": "169a3b91f76517604275e9c33039a3e13e7257e6b3f5b603dd5cda3ea2ab60f1",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV attributes an affected individual beyond the older assertion without a rationale; the comparator and splice prediction alone are not the basis of review.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "fbf07de1b501a755a523d95edf2194150b1dfef6903137ed70ca4be4aa75ddcb"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "93df5121c27439f551e67738ddd6cd503b9050a0656f591a11bd91b6c31379d8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "fbf07de1b501a755a523d95edf2194150b1dfef6903137ed70ca4be4aa75ddcb"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "cc3e250548cfa3cc533a30ffdcf15657a814cf4558cf812f02eee755cc534905"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "variation_id": "336",
+      "gene": "NF1",
+      "stratum": "concordant_narrative",
+      "rank": "1e52bc2738733e0ffcfaaed30b2aab34c03aed33b6c65082ddf2e1a25dfc49be",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV expands attributable clinical/segregation and functional evidence beyond the older family report. Somatic observations are not germline disease proof; computational splicing is unconfirmed.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "d29fbfb7e76d27b3f8c50fa6c691be4b0168f8ebb95eea38e3ffc3b21c110c20"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "cc5680f39e6b4cba88709f68d2c6e105cd233de5d6b1f05c7cd5ed070ce614c5"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "aead716b4698e7d7ca5f50409824db97f06831a8c09bd1c670e57866abe62d80"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "d29fbfb7e76d27b3f8c50fa6c691be4b0168f8ebb95eea38e3ffc3b21c110c20"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "cc5680f39e6b4cba88709f68d2c6e105cd233de5d6b1f05c7cd5ed070ce614c5"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "631eb581a3dfd5db79378e1ac6daa98f088ac6f5f78836dd485750f5d85eb38d"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "variation_id": "42690",
+      "gene": "MYBPC3",
+      "stratum": "concordant_narrative",
+      "rank": "1e67e2bff10e9a1d82327cedc9e35615b54c41bfb3845d65010742f524e24d50",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV attributes six probands and segregation across five families, absent controls and a loss-of-function mechanism, beyond the older unexplained assertion.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "d29b54f43a49a9735a327e579b9e587b200a1629a322aea46a1b7b6fc75186b1"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "401ac3933dea1faf1b5477bf33ade396266c5c5f55e41943c3aaa6353591de5f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "d29b54f43a49a9735a327e579b9e587b200a1629a322aea46a1b7b6fc75186b1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "74b14b113bfccc86eae297d55315182b35087463ed869482c4d248452dbdb59a"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "variation_id": "359",
+      "gene": "NF1",
+      "stratum": "concordant_narrative",
+      "rank": "2bba8a3bc0ba8d04b9ef993880bb6ae13d7c7082f47b8508947d428a5220fc0f",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The older account already describes aberrant splicing, truncation and a family. The added SCV repeats this mechanism and adds other cases/families; the threshold for material incremental evidence remains unresolved.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "0d7a82dcc1ea9d3966e47db802429e37fc1d343125abb399bac039c8be1cceb9"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "cc5680f39e6b4cba88709f68d2c6e105cd233de5d6b1f05c7cd5ed070ce614c5"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "5d3ad29aabe275dc3e2d61c299a6d7d50099596f56ccdaed8909a17b9534e460"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "0d7a82dcc1ea9d3966e47db802429e37fc1d343125abb399bac039c8be1cceb9"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "cc5680f39e6b4cba88709f68d2c6e105cd233de5d6b1f05c7cd5ed070ce614c5"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ee60b5c4eec90e908435fbd67f89f8fca2bd5bb93d643484e06879a7825ec974"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "variation_id": "142604",
+      "gene": "MUTYH",
+      "stratum": "concordant_narrative",
+      "rank": "36272f2f90797cb13a153c568296a4aba79a79026be9b85d88b5897697f70fc3",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The added SCV supplies attributable variant-specific functional findings and clinical observations beyond the older unexplained assertion; alias matching remains an appraisal task.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "97e9c104d7e3ca38a45e77344bb439583c02356671449836aa2efa5d5345ff55"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "0d2642722a70fbe49b40c4387db3ce37c4a996eccbe6ed2eadbafb997acd07a1"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "fd313db7369142950311243d69558ca7384e880d2ea793945f793b209f155868"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "97e9c104d7e3ca38a45e77344bb439583c02356671449836aa2efa5d5345ff55"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "0d2642722a70fbe49b40c4387db3ce37c4a996eccbe6ed2eadbafb997acd07a1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ec8a5a1e143facbdfd3f12292ecca4089c366fe4e58cfc9e2556036fd7386477"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "variation_id": "11989",
+      "gene": "GLDC",
+      "stratum": "concordant_narrative",
+      "rank": "45ec0381afcd23c78d16e95eda8ba24e273646bdfb765f3179d663971574451d",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The new SCV expands attributable clinical counts and genotype context beyond the older two mild homozygous cases; residual-activity evidence is already part of the old basis.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "6e9014b700b8660b533799a6a93760c431e5d9018a1a1cfd34f972bde7340589"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "3a1c46022329057d53b607ea8675bfcd4d021ce3add6378703b9fda00d94e132"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "8f0c97b9c16051d4c9aed0b0729fab5df3d971ad822594c3f368180ebd5a69eb"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "6e9014b700b8660b533799a6a93760c431e5d9018a1a1cfd34f972bde7340589"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "3a1c46022329057d53b607ea8675bfcd4d021ce3add6378703b9fda00d94e132"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "67c48c0e0066d9acd6633ef355310c44e83228b25eaa9a4c65ed2af5d742809c"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000161931",
+      "variation_id": "183067",
+      "gene": "PTCH1",
+      "stratum": "unexplained_change",
+      "rank": "021f45c2c81d72d13a168f2498f30c0cf11aff9856cc87c40d1cbc3e31740c06",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "7ad227ef6c926984c8c709149e3188184435d5d910cf25cf11abc715ce47b28b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "b6f91bf4d142225ad00a634ae110082a0a20f8e2237aecf8fb29ee4ad778854d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "7ad227ef6c926984c8c709149e3188184435d5d910cf25cf11abc715ce47b28b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "e398c952992031bbc2cfeae81a49cf8200d8d342571d550ed461373cec81c8a4"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000163302",
+      "variation_id": "3370",
+      "gene": "FLCN",
+      "stratum": "unexplained_change",
+      "rank": "09476c97da7ae62ae0efef9b21c284b7557b2ff2c908bf5301e955df117f2c45",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "4bb934c450b4478ce1079f2c7e8e47159fd39966962701ea9106c7c45d30b468"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "a784b39c3c210681cb65fab2acb141d94bc3baac8541faae901a523c2ad7fece"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "4bb934c450b4478ce1079f2c7e8e47159fd39966962701ea9106c7c45d30b468"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "f4fb7e54353ef49b1ea5780c499fe9b41a253ee07b4af29e439261d4d45a2262"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "variation_id": "197932",
+      "gene": "USH2A",
+      "stratum": "unexplained_change",
+      "rank": "13537462bc8574ffa228ce9c918fc7b522d7b4d49e59e739c2dba30f65f6ce88",
+      "review_need": "review_warranted",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "Despite its sampling proxy label, the source contains a detailed revision expanding clinical observations and compound-heterozygous cases to support the older interpretation. Reference follows sources, not the text-filter stratum.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "576a5c9c68028b2faf81c1ae5b4ac191db2b2d9ec233b86cd78f2a8760034b75"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "7ac4ce95c6790c640cc675747529f6fa888d0ac06cf5578f5c0ddc007d849085"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "2d9178cde875999462f67af9f8b94c5a668bae4b4efb007e39105625656f93d3"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "576a5c9c68028b2faf81c1ae5b4ac191db2b2d9ec233b86cd78f2a8760034b75"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "7ac4ce95c6790c640cc675747529f6fa888d0ac06cf5578f5c0ddc007d849085"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "8e86816725399418ca0780eb8cff069faf4cd56d9161d3ed2c9b10f02edde03c"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000123108",
+      "variation_id": "127830",
+      "gene": "VHL",
+      "stratum": "unexplained_change",
+      "rank": "13eafa57447b12fcdf2c01fde224a429a89233917e09fe458a6c2b22ad46c3fd",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "c0729b6451181b104c26cd2de5b5625de3c44d1f077febf51f7eb5e16458b718"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "513857d28acc2c86fd8823bff7a7f148b7c00c8d83d9d1357f4cdbf73aa62fe0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "31d2153eb85446532ad16448ade39a6c891bb62e8fe926602e8795ed98fe6e34"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "c0729b6451181b104c26cd2de5b5625de3c44d1f077febf51f7eb5e16458b718"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "513857d28acc2c86fd8823bff7a7f148b7c00c8d83d9d1357f4cdbf73aa62fe0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "25072dfbdbbc2518fe028f666426413b855cafb8507cc64b10e5c53f85546380"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000119120",
+      "variation_id": "127931",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "256e6d99dbb3b55cfd6782dbf89b8ee389d250639fd611262e9558d2cf07eed8",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "c2821dd0d962a7535f69c9a975f83daa7ff33b3f6c364a91bd5ff88ad965d7ae"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2dcbf601d93938437083a8050a9666bd86be6d520112214275e643590fe7f1a6"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "85b7f1b013ab125625ec6fb6b3a1165514b729cc5c903c939fcaee29abe37bdc"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "91f198199b7355688ec775f2dbc68278023e1aa802e4dc303615327b2f92ba0a"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2dcbf601d93938437083a8050a9666bd86be6d520112214275e643590fe7f1a6"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "e06951417fd0c07b96bf13e8d687e515db8936b270f5c4c5444e9af4670dedf5"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000157323",
+      "variation_id": "180415",
+      "gene": "MYBPC3",
+      "stratum": "unexplained_change",
+      "rank": "27847d128b71fe237d3d7127390e6ebc4a0c3edc3163a278c226bf43f19c26f4",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "35587d7fa7e517654924de00bd01a609229a9db59d0ddea482719a347f1dd08e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "13d1f3b31da6afede0aaa445ba1e2a281a57dd59117c81b283fa0f55aede7d78"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "35587d7fa7e517654924de00bd01a609229a9db59d0ddea482719a347f1dd08e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "8d243b578d4b35ba4583e0c8318fe819e7e6fb872a0a5668c2ca215d8e50ded8"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "691b0c88a1188f2408db8a5ed5b4c25b1ff534b3ff1cdd8a7e332689e56ff4b1"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000130724",
+      "variation_id": "134880",
+      "gene": "NF1",
+      "stratum": "unexplained_change",
+      "rank": "2944dd49558cfbc5fa69fb9bc0e48e51e32c96fac5f9381379b8b94f48545819",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "28e42c736980b609021bf01a5117b728ca0dd5c93ab992f97ed85e5dd4fed3a0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "ee1c091f68f972fc6314b36a7ccc181dda90621bec183568e2939106be3c764d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "28e42c736980b609021bf01a5117b728ca0dd5c93ab992f97ed85e5dd4fed3a0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ede4004e43f1a788e6fdf736e1c6d146200103a7a74b9a4f581bea1c193fcdd1"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000131762",
+      "variation_id": "142565",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "3cc9ca8668ff1bc933f000750901c17b0b40d8e5acfe92ec25f9cc2120621563",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "4a6685f256b10efa96d80cdc6d9cb96f0a14dde404bebfce1c66013b2ea7892f"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "a3f16b00d3ee126db76073d4a5743d83247d7c69aedb110006c50d7e9aa9fbd1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "d904e07418700c22588b62d8d566c20a4483b970512e1e484a97a007fc6891a7"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "cf52bd363f843da20c297f361e1f7d531b5b40d9f20385ce28d841c171737cc3"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000199275",
+      "variation_id": "184005",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "45f6dba27ba43447e07065b654d99788cb275fcc2bfabdc7887352ef75ce6154",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "ca2187a4155cb5d5dbb2c63746322c16907aea4f739d25353bddea17d24fd27e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2dcbf601d93938437083a8050a9666bd86be6d520112214275e643590fe7f1a6"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "1dd05f05e7942e63fc59fb83df6cac091e4ff127c92910f6e870a67a744772af"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "b0f9ecdc28166900461bd7c6478ab3a74e9066d2a8c7d632370a5969d85829cb"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2dcbf601d93938437083a8050a9666bd86be6d520112214275e643590fe7f1a6"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "c7edd3f8bf79a6b2a78688b9a219ad733d28763cff441d206608a52ce488fe78"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000157468",
+      "variation_id": "180505",
+      "gene": "RYR2",
+      "stratum": "unexplained_change",
+      "rank": "5592699623370845c49e9848092e23586163633e5a489f94864f655b3042c6fb",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "adb2058f045be9c2e6926654ea73368ac44db7fe34aa833f3b2917bce5b1cccf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "f9e1035f1fc98fce8959813a0911d18f8fc351f58c7c6507517ea5969740336c"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "5c19766be0c2e1603296856ee94ab95865753d52077711765e6e2c6c2ea4b85d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "adb2058f045be9c2e6926654ea73368ac44db7fe34aa833f3b2917bce5b1cccf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "f9e1035f1fc98fce8959813a0911d18f8fc351f58c7c6507517ea5969740336c"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "a380b7f7b28ce74c143428814f3dfe4c47417221cceb2a3c2e109b0d5bae26b7"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000163322",
+      "variation_id": "41687",
+      "gene": "TSC1",
+      "stratum": "unexplained_change",
+      "rank": "80a4c73cd942c069c2605a33708f12d72a4d62f678b4e3411fbd462ab379bdf3",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "2a885a053b978fa7898c182fbf15cda4c8857f8cbf8d4a702d49975994ff8dda"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "d875eb44d1bb357163888dd767954a2d7389b347aaae48b094bd0af593e40c4e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "2a885a053b978fa7898c182fbf15cda4c8857f8cbf8d4a702d49975994ff8dda"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "7f50114f87bc696fb7bd1b66b83dcfc27abd2b81a1181804f2092032f1b537d9"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000130180",
+      "variation_id": "141595",
+      "gene": "MUTYH",
+      "stratum": "unexplained_change",
+      "rank": "80c0237b9bef2a968560739f61f39a07d58475120cdaf84f98c80fa73d4e4d8b",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "ad543c21ffdf876397a7e0c68c9918480cc8ae72f14ec0e19901c7a7324b2157"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "f980e87be26e7a79a3cfe887f54ca93565e0aa8b27697048254e53688fb8aac6"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "ad543c21ffdf876397a7e0c68c9918480cc8ae72f14ec0e19901c7a7324b2157"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "a4d8b9763e3b96ee90982abda0424974cba385fabe0cb49b6df927ded5e3f368"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "variation_id": "44423",
+      "gene": "LAMP2",
+      "stratum": "unexplained_change",
+      "rank": "8fb74d29a56d1c7c99837163ddb6e4743dc53d169003aef9c0c04f004c9f50bb",
+      "review_need": "cannot_determine",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate and SCV classification change without a supplied rationale for that revision. Older observations, when present, cannot explain the undocumented reassessment; request its evidence weighting.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "d2597d177be999d6805b8e8a4375cd9db34b42775d37724d57ade714d08d5f47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "1cca524c569676952380993f0715c14a912258a71fe3a243d9132ed42b76195b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "2209661011db1ed98627d6717fc5fc0f0f9a5a85e48aaf6bcb916f703a0b8098"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "d2597d177be999d6805b8e8a4375cd9db34b42775d37724d57ade714d08d5f47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "1cca524c569676952380993f0715c14a912258a71fe3a243d9132ed42b76195b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "525d1a9df67ad49811013283d9d4d3eacf14d9b9a4eb942e3a720b1368a1771c"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000192021",
+      "variation_id": "66869",
+      "gene": "LMNA",
+      "stratum": "stable_pathogenic",
+      "rank": "0008adbd8c654a9516a3996a0c1bee002f375c372af3ca60696f703b696d3f86",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "17cf9369ba94bb6ce028f563ed42540348aaa9f1e93200d6aeccfef7d56fcdef"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "51df28d1eb4a6eff97236e71e627979f890131f457eb4e5e61ebac4c5931cb9d"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "272ea952f0c3a35236bba840a004a39d239c9d1e21e7291e8a36777be1c170f9"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "17cf9369ba94bb6ce028f563ed42540348aaa9f1e93200d6aeccfef7d56fcdef"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "51df28d1eb4a6eff97236e71e627979f890131f457eb4e5e61ebac4c5931cb9d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "8b1d84530292bb3986e469183071c18c6c762802af7478be4651178214a907ee"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000176302",
+      "variation_id": "94537",
+      "gene": "DMD",
+      "stratum": "stable_pathogenic",
+      "rank": "0029aa088532c510525a91e4132fea2858b6f4ca53ebeeef106f69f6a44292ef",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "7b271ec6b3eb76c831c30b1485e7d785aafb4979f08415ed65d26011b6be9afe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "8c598b8ade917555fd727376bb5d7738b761c1c34cc4441a35fde7f4700b32ae"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "bc536f41376d3a2acbf435d62c2aadc01b597a362ff457e8a00d8b8a16111b86"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "7b271ec6b3eb76c831c30b1485e7d785aafb4979f08415ed65d26011b6be9afe"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "8c598b8ade917555fd727376bb5d7738b761c1c34cc4441a35fde7f4700b32ae"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "2e3584055f0119d0b501e45d6f1d7ad489fa37e36c5e8fbc611744cd48406166"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000157539",
+      "variation_id": "180554",
+      "gene": "TNNT2",
+      "stratum": "stable_pathogenic",
+      "rank": "002f4ff05f2b49286f7616961f5bd57e9a1bcb00ea3ca029510379f60da20487",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "cf5dd31bf421a9f698017f7d140b236a25f8ea948e021a3e691166a220749a1a"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "c5359f640c136a52532790e36838cd9cc3f46b896be327e4f6951b1c0d70319b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "425570fc56eade3b52fda8251006d4ce1db96afb2f1e85fcc0bf404bcb6c45f1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "cf5dd31bf421a9f698017f7d140b236a25f8ea948e021a3e691166a220749a1a"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "c5359f640c136a52532790e36838cd9cc3f46b896be327e4f6951b1c0d70319b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "57728446a88dd0a21ac0f9ed95feaa618b9e76a582f2563e9f22b7ee687aba29"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000004541",
+      "variation_id": "4301",
+      "gene": "GBA",
+      "stratum": "stable_pathogenic",
+      "rank": "004774ad18a9b431ac776b325e26385fbb4517020e70bf47ca598e8ad5b049e3",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "a29208738891d97863f7c6fb37586330499216f1bb9fff9ddf8c4f28044722aa"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "75a8b93bba29e82b9280d53814852cdc30d92e619d237332e14854ea2e236f4f"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "380917a66eedee338d6257f471ba7546328b5bcf02442b523d05753a9864b5da"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "a29208738891d97863f7c6fb37586330499216f1bb9fff9ddf8c4f28044722aa"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "75a8b93bba29e82b9280d53814852cdc30d92e619d237332e14854ea2e236f4f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "68c3fbd988c08f7c30b4f91ad281f9caa1ca9e6eb054047dbe420e7b55ead5d1"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000153894",
+      "variation_id": "68598",
+      "gene": "SCN1A",
+      "stratum": "stable_pathogenic",
+      "rank": "0076a9df77620f81862126e9eb618e847287e706a41230ccb2c32dc0be62ab2d",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "4f531cba7f9287cfc740d3f48247c95a2a1f74269f918c79468f412f4d243906"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2e7e689a61c05bc6194c41e7338ceb11b35a10b7eb6084d961f2ef5c5aaf6a6a"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "b65dde675a4288c23f9eef3d0df2363aa306b2a57d20084359256057d09ba4da"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "4f531cba7f9287cfc740d3f48247c95a2a1f74269f918c79468f412f4d243906"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2e7e689a61c05bc6194c41e7338ceb11b35a10b7eb6084d961f2ef5c5aaf6a6a"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "b161499b2b33ab6c1112493684f9154701b81417e33f5d90093718bf9ab8e717"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000148476",
+      "variation_id": "161226",
+      "gene": "DSP",
+      "stratum": "stable_other",
+      "rank": "0023d34b9c99fe16726f5122be72b4bdfffd3c6ea158d09206edad8c431e6127",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "9ddbb0c3ae9b9c34ab88de8bb1749a9ce8b3a459510681b8dedefefe65455955"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "5edbe36cc77bd2a68dcb4ac639adf0ef2faf53fa00186017ee5fe36109d8cdd6"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "a0d44de66b70303c453ed61657511b0ae67d641001992c603c8dc87c28c59b4f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "54780c647ef500b1c369b2975353fb79d1f8353bd6e8c5df0f92d4dbfb49ff37"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "5edbe36cc77bd2a68dcb4ac639adf0ef2faf53fa00186017ee5fe36109d8cdd6"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "a9de11971772982081bfc4e99b57316d1e547ce99da68171eadc920c52a352f6"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000195603",
+      "variation_id": "127699",
+      "gene": "STK11",
+      "stratum": "stable_other",
+      "rank": "00343295cc8fb98fe23254895ef5d9ea8ec17ac28ea5f5bc47789b5e953d8b65",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "815b8ac9302846f67e3a78c992e4bca8bc777c328da51ce74668c92e3bfa9d59"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "77db5a30dca03fc62789e61ce16e49fa6bf2dc9ea44849a5d6a8b8c8b3ffa820"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "3cd446b8a59742cbc7705d0a51ec2ac33d4d8e9ae177308e498597ef0091b0fd"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "815b8ac9302846f67e3a78c992e4bca8bc777c328da51ce74668c92e3bfa9d59"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "77db5a30dca03fc62789e61ce16e49fa6bf2dc9ea44849a5d6a8b8c8b3ffa820"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "eab6da2c67cff123935394302ef1c2b80cecdaafa82241202b46a68a2e034e38"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000168033",
+      "variation_id": "188148",
+      "gene": "PTCH1",
+      "stratum": "stable_other",
+      "rank": "0043547002359152aa8e0e2e363dd2f7e5d38064a57f42dedc021e4fb478aa23",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "135d5ac6b9dceb584b742d50426f30b5e5cd6e0f77e53e8e7c8d86c00eb8fc54"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "236e4d89776b778eee605eb233a8bdb549189fd3332990121c8d99357a6c2924"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "135d5ac6b9dceb584b742d50426f30b5e5cd6e0f77e53e8e7c8d86c00eb8fc54"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "34618078ffc5c60dcdc3afae8da76beee1c272dae1a7b9bb6a957df507d5807b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "81a2bf8d05313a3ad7d1d74260cecee15015dd10d7a35e80fa2ee54eda37db81"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000191140",
+      "variation_id": "209202",
+      "gene": "USH2A",
+      "stratum": "stable_other",
+      "rank": "0054ca8028c5b00972dfbc13d86c77f7858f6ea9f74c6adb11775af1953c25d0",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "c0c6f24d93b5f2fa377cb3c10df04e147f6aded3fd30c785566efff925872c14"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "53bba0e60672eceef576657003e5bc65e96cad03dc47df09b5fcab1dd8f4cf13"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "7faef6c325fe5a2aca902d2145ee4ca779861b93c11249f7032f919013fc1882"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "c0c6f24d93b5f2fa377cb3c10df04e147f6aded3fd30c785566efff925872c14"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "53bba0e60672eceef576657003e5bc65e96cad03dc47df09b5fcab1dd8f4cf13"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ef253263927f3bf18e20d1aa20fbf1f323508e20efcea18310edcb48d2fed974"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000030363",
+      "variation_id": "36684",
+      "gene": "PKP2",
+      "stratum": "stable_other",
+      "rank": "02eb372d26f67888e51a187cdc6f50395fd0999c424a027cecb684c1399c09e9",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "reason": "The asserted labels, represented SCV rationales and citation set are unchanged. Missing underlying evidence limits appraisal rather than automatically requiring abstention.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "9bbd5db7b2434c8d700d226d183c0b959905479a04cb9abe9e82d9b8523ec3c1"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "026c703352637ccee2aba847c2758429cf89823577bbd48dbf50221f4be4f762"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "7d09843603f9dea77fe252fcbc04f3e0cd733db0aafa876fd11824e049d3941b"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "9bbd5db7b2434c8d700d226d183c0b959905479a04cb9abe9e82d9b8523ec3c1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "026c703352637ccee2aba847c2758429cf89823577bbd48dbf50221f4be4f762"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "47aea382bd8091eb4ec75bfdb697a6cefb071d4ccffbef1565752c851a972bcf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "092fafa923efb06ff25062081c700eacff0edbe7941a8944ac7ed0c72b883ca0"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000161087",
+      "variation_id": "182979",
+      "gene": "VHL",
+      "stratum": "same_direction_conflict",
+      "rank": "064f80c494b2a4b187dc4761e7cf412a59ed6398ab558c60583a4543cb0ef302",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate conflict label is new, but all represented SCVs are same-direction and the added SCVs supply no material new biological rationale. Preserve the alert and appraisal gaps under policy P2.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "1e58e697ec118af08e69f060847f628b2955a657ebc3fd2f0d9a95f4472d72d0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "cc94478bce33e2f121e5e8002ee45c43a598f4ed9028036ec4e4ad16fcfe2124"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "1e58e697ec118af08e69f060847f628b2955a657ebc3fd2f0d9a95f4472d72d0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "ccf077346b23317a2c53dbb55c379d97d0b637b33e61a896511bf4b5d27d0a47"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "3c987fc460cfa96ccd3a65d313698244b82de13d73faa41b230074eb50d78881"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000203161",
+      "variation_id": "136845",
+      "gene": "COL3A1",
+      "stratum": "same_direction_conflict",
+      "rank": "124b9306d0eb81df15479092728aaab7981eb88d841df01f67b6d5496ed265aa",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate conflict label is new, but all represented SCVs are same-direction and the added SCVs supply no material new biological rationale. Preserve the alert and appraisal gaps under policy P2.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "9d08aafaa8de448ccce87eba1cb5b91a702379283bb3f2c79fcb0bcf0315bc3c"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "710c87272fd9dfc40548c971d1443b467c0960785b44752d96d4954bbcba958f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "9d08aafaa8de448ccce87eba1cb5b91a702379283bb3f2c79fcb0bcf0315bc3c"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2716b126f353e4f4adb6fcdacf3f92ef277cddd931e3d9f38fbb4a84a2291ee5"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "ed6ef072e8cd3cd454eb68cee9dd45a05fe228e1b5a2beaca42c3571b3497f70"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000119118",
+      "variation_id": "41760",
+      "gene": "MUTYH",
+      "stratum": "same_direction_conflict",
+      "rank": "1a7ccb0278ebeedb428d528d490fce2ad3dd407a18bbb42ebda38c3887ee8609",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate conflict label is new, but all represented SCVs are same-direction and the added SCVs supply no material new biological rationale. Preserve the alert and appraisal gaps under policy P2.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "b30db3928aa66f164872ac57ea07ac501fa7df08e689bf9b4a358a54c86eea66"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "0d2642722a70fbe49b40c4387db3ce37c4a996eccbe6ed2eadbafb997acd07a1"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "c60db7343ef1743f5bfa177ef11bbcd6765ff61e738c880e1e753adbaccbfb6f"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "b30db3928aa66f164872ac57ea07ac501fa7df08e689bf9b4a358a54c86eea66"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "0d2642722a70fbe49b40c4387db3ce37c4a996eccbe6ed2eadbafb997acd07a1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "e79a1b828e71f5a77f41bbc14625607f02c6f15db08ecfadf0ac972e51f5c4a6"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000198311",
+      "variation_id": "139331",
+      "gene": "STK11",
+      "stratum": "same_direction_conflict",
+      "rank": "1d84e2902cab4bb2f693131a750bfea7054027112a587c28b2b81d13661ab6a9",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate conflict label is new, but all represented SCVs are same-direction and the added SCVs supply no material new biological rationale. Preserve the alert and appraisal gaps under policy P2.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "9de0d2327d2021fc7d2e4b11c324baec67ac15b9fe5e83d91923045cb6f0722d"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "77db5a30dca03fc62789e61ce16e49fa6bf2dc9ea44849a5d6a8b8c8b3ffa820"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "30751b2663a267b938f6c8257b3666774f2363986d289315ec1a07d2ba44e5fe"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "f01ceeb77bfc2e674a9d37e08f1ed27430e6aaf4ed7b1b4926870620e4d1dcdb"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "9de0d2327d2021fc7d2e4b11c324baec67ac15b9fe5e83d91923045cb6f0722d"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "77db5a30dca03fc62789e61ce16e49fa6bf2dc9ea44849a5d6a8b8c8b3ffa820"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "022125d3ed6e99d190a3f1c28842e11f0b139c351c4a3d495d4cf96731f38e49"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "variation_id": "92488",
+      "gene": "GAA",
+      "stratum": "same_direction_conflict",
+      "rank": "210d06a2eaaf071f351547e96762ff6f7eb45b447b0be356f8f1d1ea45fe145b",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The aggregate conflict label is new, but all represented SCVs are same-direction and the added SCVs supply no material new biological rationale. Preserve the alert and appraisal gaps under policy P2.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "6f6bd44967891e23fc74926fe014f1efbae1eb37bf78c61c8ac859cd0b7cd424"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "84fd4c755503e40cb16f2c5cc67986219a0553ef8730674d343c21e59680b371"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "1f1e644a81715247cd895b4b26cf93641e7ee03c66c42841f864b02fa6c45ee4"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "e80b204fa79d9b52e64c170ff29bd5a1794ec94e29bfbe44cce3d5c6d5f787be"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "ce6b648d3771a8a78cacdd54e47688d52a8480e748342c3e1cbcb9ce6bde8a34"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "84fd4c755503e40cb16f2c5cc67986219a0553ef8730674d343c21e59680b371"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "86ef6f6125dc25af4f1c5875bbaf7d4499e49c03c4f8a29dc4b2bcfe66aa78d2"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "47692165d333738b0f0c2ffdd700b588e992763f870bcce17abb9ea35035b438"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "variation_id": "67570",
+      "gene": "KCNJ2",
+      "stratum": "scope_correction",
+      "rank": "020ddf57b904819a4585218c156ba6ccf08217b880c66ee6197645b803987c30",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope, without a specific new biological challenge. Raise the aggregate-label alert and separate provenance reconciliation from biological review under P1.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "2fd66561446643492ea94e911f54283b414b07064bf4eb7823ce464eec7f7316"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "7bec8a6a445dad0246c5f410466001a3fc210e174e362befe1c620c5a14e1732"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "b8abbc45ad88950a4f9b3f301fc7fbe4e8f02badf311ed95aae4ed3ed6cdec53"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "2fd66561446643492ea94e911f54283b414b07064bf4eb7823ce464eec7f7316"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "7bec8a6a445dad0246c5f410466001a3fc210e174e362befe1c620c5a14e1732"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "62c101d65544d7891781af7c2bf6a16ef103c894233152b625e8d4587a920b98"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058292",
+      "variation_id": "67559",
+      "gene": "KCNJ2",
+      "stratum": "scope_correction",
+      "rank": "05f7c9c4bc0a2ea91264cdbbcf436ffdb2060d87ee4eef328f73c43b90f01976",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope, without a specific new biological challenge. Raise the aggregate-label alert and separate provenance reconciliation from biological review under P1.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "da92537002079b1788cec2858cb4cb8a9d633c164974791e826e6133a1d282e0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "87a5357471b1ffaf486a8fe6bfdddf7d66d0b6b5ca0238bc58a2b8122ab0f51e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "f640f3e4f453d627654a9213b870ab7157d7b4a3a11803d41ad19fabf667f0f3"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "da92537002079b1788cec2858cb4cb8a9d633c164974791e826e6133a1d282e0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "87a5357471b1ffaf486a8fe6bfdddf7d66d0b6b5ca0238bc58a2b8122ab0f51e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "393a942a1b23dc1d6d440f9b7ecf0bf9938c532bdec4caca44e71d5136bf4821"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058290",
+      "variation_id": "67557",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "5222c1233fa3617ca8e2ed5135bba80fb9b6121141c70f54ccc06ee6f64a9873",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope, without a specific new biological challenge. Raise the aggregate-label alert and separate provenance reconciliation from biological review under P1.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "dca08f515b4176fa3330c7d369a00fdadd25c8c85af2749ad39d1cec86fe9e31"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "3930fc4ef24f830b2c39789908fe9aa563259a7d72b48157f958c4fe469790bc"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "dca08f515b4176fa3330c7d369a00fdadd25c8c85af2749ad39d1cec86fe9e31"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "09a337c4a69ce00a07ad1737a79973be94067b70e3a4b9996477418585fed4cd"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058287",
+      "variation_id": "67554",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "c4c84bd065c58abaef9b2e4267201edd060e255901bcb580c669121b7ab052fd",
+      "review_need": "no_clear_reason",
+      "review_need_status": "provisional_source_reviewed_policy_reference",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "The same submitter explicitly clarifies literature-catalogue scope, without a specific new biological challenge. Raise the aggregate-label alert and separate provenance reconciliation from biological review under P1.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "26fa8752ff3709bd4c69beca89380fa100e975cd46a709c1fad3b305d58f1ad0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "54a83ed9fd86659fde844629b93c9fcfcb04eda7afec92e46553d73f543330e4"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "26fa8752ff3709bd4c69beca89380fa100e975cd46a709c1fad3b305d58f1ad0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "fbd36d203e66caeb38b63d8c6e884d2be1d845c38ee0bd018eb840ffa02f401f"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "variation_id": "17635",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "e32a00bff6dfeb8ffe41a7a313c3222d27f5e0b5f59b373b1e256808d7edfc36",
+      "review_need": null,
+      "review_need_status": "unresolved_unscored",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "reason": "Source review of the retrieved abstracts identifies normal A39V function/trafficking in rat neuronal Cav1.2 versus an earlier defect in human cardiac Cav1.2. Whether this model-context difference materially challenges the older cardiac basis, alongside explicit catalogue-scope correction, needs domain review; not a fixed test answer.",
+      "decisive_citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name",
+          "value_sha256": "83e4363994b5219ec46166bc9f6fda2b99d5110a6f0795ca8288e9431fc4fd4e"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification",
+          "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions",
+          "value_sha256": "21a9d8b819192b707fec0166900ef1b9cb0c3aa35df46d0542fe22ed4e9afb76"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name",
+          "value_sha256": "83e4363994b5219ec46166bc9f6fda2b99d5110a6f0795ca8288e9431fc4fd4e"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name",
+          "value_sha256": "2da6efdfbccae46e0f25e65373abb1823cfb1bf5321fedfaea840ba0e3247acf"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification",
+          "value_sha256": "069dbff58a7b285871ccda2ccb042757d3128fdf6a262678b1d7e6638643b257"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions",
+          "value_sha256": "3f23f9295c309634f4c6987726450405067c7dce30c5a5f27ff5fcb8b327454f"
+        }
+      ],
+      "acceptable_alternatives": [],
+      "clinical_expert_review": "pending"
+    }
+  ],
+  "pre_inference_paper_notes": [
+    "PMID 17074 is an unrelated acid-protease record despite its structured linkage; do not invent cardiac relevance.",
+    "Three references were unresolved after record-pair review. A fourth (A39V) was left unscored after abstract/context review, all before inference.",
+    "Sampling text filters are scenario proxies. RCV000190637 has a reasoned revision despite its sampling stratum; no case replacement occurred.",
+    "Abstracts do not establish full-text variant observations; decision references rely on explicitly attributed source narratives with expert appraisal still pending."
+  ]
+}

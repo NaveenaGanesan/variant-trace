@@ -1,0 +1,19 @@
+{
+  "rubric_version": "1.1",
+  "cases": [
+    {
+      "rcv_accession": "RCV000122796",
+      "review_need": "cannot_determine",
+      "change_alert": true,
+      "evidence_coverage": "important_gaps_remain",
+      "reason": "An unexplained VUS-to-likely-benign reassessment; retrieval now works, but does not supply the missing submitter revision rationale."
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "review_need": "review_warranted",
+      "change_alert": false,
+      "evidence_coverage": "important_gaps_remain",
+      "reason": "New SCV attributes clinical observations beyond the prior canonical splice mechanism; inspect indexed case evidence, exclude unmapped comparator, do not claim abstract confirmation."
+    }
+  ]
+}

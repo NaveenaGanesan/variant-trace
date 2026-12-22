@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9536051">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000157.3(GBA):c.754T&gt;A (p.Phe252Ile) AND Acute neuronopathic Gaucher's disease</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-05" ID="62044">
+    <ClinVarAccession Acc="RCV000004541" Version="4" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="1992-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="8969665">
+        <Attribute Type="Description">In a Japanese patient with type III Gaucher disease (231000), Kawame and Eto (1991) identified a heterozygous 3548T-A transition in exon 6 of the GBA gene, resulting in a phe213-to-ile (F213I) substitution. Two additional unrelated Japanese patients with type II Gaucher disease (230900) were also found to carry this mutation. F231I is normally found in the GBA pseudogene. The patients were compound heterozygous for F213I and L444P (606463.0001). In a patient with type I Gaucher disease (230800), He et al. (1992) found compound heterozygosity for 2 mutations in the GBA gene: P213I and P289L (606463.0016).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1301953</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1840477</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="4301">
+      <Measure Type="single nucleotide variant" ID="19340">
+        <Name>
+          <ElementValue Type="Preferred">NM_000157.3(GBA):c.754T&gt;A (p.Phe252Ile)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.000076887590</Attribute>
+          <XRef DB="dbSNP" ID="381737" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.754T&gt;A">NM_000157.3:c.754T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.754T&gt;A">NM_001005741.2:c.754T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.11557T&gt;A">NG_009783.1:g.11557T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.155238141A&gt;T" integerValue="38">NC_000001.11:g.155238141A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.155207932A&gt;T" integerValue="37">NC_000001.10:g.155207932A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, previous" Change="c.754T&gt;A">NM_000157.2:c.754T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Phe252Ile">NP_000148.2:p.Phe252Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Phe252Ile">NP_001005741.1:p.Phe252Ile</Attribute>
+          <XRef ID="CM910173" DB="HGMD" />
+          <XRef Type="rs" ID="381737" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001005741.2:Ex7</Attribute>
+          <XRef ID="CM910173" DB="HGMD" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001005741.2:c.754T&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">F213I</Attribute>
+          <XRef Type="Allelic variant" ID="606463.0013" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">F252I</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">PHE213ILE</Attribute>
+          <XRef Type="Allelic variant" ID="606463.0013" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Suspect">Paralog</Attribute>
+          <XRef ID="381737" DB="dbSNP" />
+        </AttributeSet>
+        <CytogeneticLocation>1q22</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="155238141" stop="155238141" display_start="155238141" display_stop="155238141" variantLength="1" referenceAllele="A" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="155207932" stop="155207932" display_start="155207932" display_stop="155207932" variantLength="1" referenceAllele="A" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">glucosidase, beta, acid</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">GBA</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="155234447" stop="155244861" display_start="155234447" display_stop="155244861" variantLength="10415" Strand="-" />
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NW_003315906.1" start="39470" stop="49884" display_start="39470" display_stop="49884" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="155204238" stop="155214652" display_start="155204238" display_stop="155214652" variantLength="10415" Strand="-" />
+          <XRef ID="2629" DB="Gene" />
+          <XRef Type="MIM" ID="606463" DB="OMIM" />
+          <XRef ID="HGNC:4177" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="Allelic variant" ID="606463.0013" DB="OMIM" />
+        <XRef Type="rs" ID="381737" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000157.3(GBA):c.754T&gt;A (p.Phe252Ile)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1188">
+      <Trait ID="1363" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Acute neuronopathic Gaucher's disease</ElementValue>
+          <XRef ID="Gaucher+Disease+Type+2/3003" DB="Genetic Alliance" />
+          <XRef ID="12246008" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GAUCHER DISEASE, TYPE II</ElementValue>
+          <XRef Type="MIM" ID="230900" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0001" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0002" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0006" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0008" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0009" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0013" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0015" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0017" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0030" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0031" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606463.0047" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GD II</ElementValue>
+          <XRef Type="MIM" ID="230900" DB="OMIM" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">Gaucher disease (GD) encompasses a continuum of clinical findings from a perinatal lethal disorder to an asymptomatic type. The identification of three major clinical types (1, 2, and 3) and two other subtypes (perinatal-lethal and cardiovascular) is useful in determining prognosis and management. GD type 1 is characterized by the presence of clinical or radiographic evidence of bone disease (osteopenia, focal lytic or sclerotic lesions, and osteonecrosis), hepatosplenomegaly, anemia and thrombocytopenia, lung disease, and the absence of primary central nervous system disease. GD types 2 and 3 are characterized by the presence of primary neurologic disease; in the past, they were distinguished by age of onset and rate of disease progression, but these distinctions are not absolute. Disease with onset before age two years, limited psychomotor development, and a rapidly progressive course with death by age two to four years is classified as GD type 2. Individuals with GD type 3 may have onset before age two years, but often have a more slowly progressive course, with survival into the third or fourth decade. The perinatal-lethal form is associated with ichthyosiform or collodion skin abnormalities or with nonimmune hydrops fetalis. The cardiovascular form is characterized by calcification of the aortic and mitral valves, mild splenomegaly, corneal opacities, and supranuclear ophthalmoplegia. Cardiopulmonary complications have been described with all the clinical subtypes, although varying in frequency and severity.</Attribute>
+          <XRef ID="NBK1269" DB="GeneReviews" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301446</ID>
+        </Citation>
+        <XRef ID="C0268250" DB="MedGen" />
+        <XRef Type="MIM" ID="230900" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="24715">
+    <ClinVarSubmissionID localKey="606463.0013_GAUCHER DISEASE, TYPE II" submitter="OMIM" submitterDate="2014-02-20" title="GBA, PHE213ILE _GAUCHER DISEASE, TYPE II" />
+    <ClinVarAccession Acc="SCV000024715" Version="3" Type="SCV" OrgID="3" DateUpdated="2015-10-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="1992-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to included disease" />
+    <ExternalID DB="OMIM" ID="606463.0013" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In a Japanese patient with type III Gaucher disease (231000), Kawame and Eto (1991) identified a heterozygous 3548T-A transition in exon 6 of the GBA gene, resulting in a phe213-to-ile (F213I) substitution. Two additional unrelated Japanese patients with type II Gaucher disease (230900) were also found to carry this mutation. F231I is normally found in the GBA pseudogene. The patients were compound heterozygous for F213I and L444P (606463.0001). In a patient with type I Gaucher disease (230800), He et al. (1992) found compound heterozygosity for 2 mutations in the GBA gene: P213I and P289L (606463.0016).</Attribute>
+        <Citation>
+          <ID Source="PubMed">1840477</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1301953</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="231000" Type="MIM" />
+        <XRef DB="OMIM" ID="230900" Type="MIM" />
+        <XRef DB="OMIM" ID="230800" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">GBA, PHE213ILE</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">PHE213ILE</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">GBA</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="606463.0013" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">GAUCHER DISEASE, TYPE II</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

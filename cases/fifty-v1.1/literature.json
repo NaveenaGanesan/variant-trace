@@ -1,0 +1,4434 @@
+{
+  "retrieved_at": "2026-12-21T23:12:33.375471+00:00",
+  "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A17074+OR+EXT_ID%3A1301953+OR+EXT_ID%3A1568247+OR+EXT_ID%3A1840477+OR+EXT_ID%3A7695699+OR+EXT_ID%3A7717400+OR+EXT_ID%3A7981692+OR+EXT_ID%3A8264648+OR+EXT_ID%3A9003501+OR+EXT_ID%3A9195232+OR+EXT_ID%3A9215689+OR+EXT_ID%3A9241276+OR+EXT_ID%3A9328481+OR+EXT_ID%3A9463336+OR+EXT_ID%3A9521422+OR+EXT_ID%3A9683585+OR+EXT_ID%3A9709921+OR+EXT_ID%3A9863590+OR+EXT_ID%3A9924605+OR+EXT_ID%3A10227394+OR+EXT_ID%3A10533067+OR+EXT_ID%3A10594734+OR+EXT_ID%3A10712197+OR+EXT_ID%3A10730900+OR+EXT_ID%3A10762295+OR+EXT_ID%3A11303512+OR+EXT_ID%3A11371347+OR+EXT_ID%3A11684629+OR+EXT_ID%3A11704931+OR+EXT_ID%3A11836268+OR+EXT_ID%3A12050235+OR+EXT_ID%3A12083760+OR+EXT_ID%3A12110947+OR+EXT_ID%3A12112044+OR+EXT_ID%3A12112656+OR+EXT_ID%3A12163457+OR+EXT_ID%3A12652570+OR+EXT_ID%3A12707239+OR+EXT_ID%3A12796536+OR+EXT_ID%3A12909315+OR+EXT_ID%3A14654368+OR+EXT_ID%3A14722917+OR+EXT_ID%3A14985373+OR+EXT_ID%3A15044367+OR+EXT_ID%3A15121795+OR+EXT_ID%3A15254225+OR+EXT_ID%3A15272469+OR+EXT_ID%3A15459969+OR+EXT_ID%3A15489853+OR+EXT_ID%3A15607392+OR+EXT_ID%3A15769782+OR+EXT_ID%3A15824356+OR+EXT_ID%3A15851159+OR+EXT_ID%3A15852530+OR+EXT_ID%3A15911703+OR+EXT_ID%3A16114042+OR+EXT_ID%3A16140997+OR+EXT_ID%3A16217063+OR+EXT_ID%3A16430712+OR+EXT_ID%3A16450403+OR+EXT_ID%3A16557584+OR+EXT_ID%3A16565504+OR+EXT_ID%3A16614224+OR+EXT_ID%3A16616356+OR+EXT_ID%3A16917092+OR+EXT_ID%3A17074642+OR+EXT_ID%3A17074643+OR+EXT_ID%3A17119796+OR+EXT_ID%3A17210839+OR+EXT_ID%3A17211524+OR+EXT_ID%3A17221872+OR+EXT_ID%3A17224476+OR+EXT_ID%3A17363426+OR+EXT_ID%3A17499243+OR+EXT_ID%3A17568571+OR+EXT_ID%3A17616415+OR+EXT_ID%3A17766710+OR+EXT_ID%3A18312451+OR+EXT_ID%3A18349139+OR+EXT_ID%3A18382419+OR+EXT_ID%3A18546366+OR+EXT_ID%3A18606313+OR+EXT_ID%3A18632414+OR+EXT_ID%3A19095136+OR+EXT_ID%3A19175396+OR+EXT_ID%3A19178614+OR+EXT_ID%3A19279339+OR+EXT_ID%3A19344236+OR+EXT_ID%3A19412328+OR+EXT_ID%3A19732775+OR+EXT_ID%3A19836313+OR+EXT_ID%3A19892887+OR+EXT_ID%3A20031601+OR+EXT_ID%3A20129281+OR+EXT_ID%3A20152563+OR+EXT_ID%3A20400443+OR+EXT_ID%3A20507924+OR+EXT_ID%3A20624503+OR+EXT_ID%3A20817017+OR+EXT_ID%3A20848659+OR+EXT_ID%3A20864495+OR+EXT_ID%3A21151602+OR+EXT_ID%3A21309039+OR+EXT_ID%3A21819486+OR+EXT_ID%3A21846512+OR+EXT_ID%3A22004887+OR+EXT_ID%3A22135276+OR+EXT_ID%3A22155606+OR+EXT_ID%3A22301726+OR+EXT_ID%3A22334370+OR+EXT_ID%3A22385640+OR+EXT_ID%3A22462493+OR+EXT_ID%3A22581653+OR+EXT_ID%3A22589293+OR+EXT_ID%3A22807134+OR+EXT_ID%3A23322991+OR+EXT_ID%3A23514105+OR+EXT_ID%3A23539503+OR+EXT_ID%3A23540544+OR+EXT_ID%3A23690394+OR+EXT_ID%3A24008937+OR+EXT_ID%3A24033266+OR+EXT_ID%3A24088041+OR+EXT_ID%3A24367593+OR+EXT_ID%3A24503780+OR+EXT_ID%3A24789688+OR+EXT_ID%3A24922459+OR+EXT_ID%3A24992688+OR+EXT_ID%3A25097241+OR+EXT_ID%3A25415519+OR+EXT_ID%3A25472526+OR+EXT_ID%3A25649381+OR+EXT_ID%3A25758994+OR+EXT_ID%3A25820570+OR+EXT_ID%3A25999674+OR+EXT_ID%3A26169204+OR+EXT_ID%3A26179960+OR+EXT_ID%3A26633545+OR+EXT_ID%3A26656454+OR+EXT_ID%3A27362913+OR+EXT_ID%3A27435932%29&format=json&resultType=core&pageSize=1000",
+  "response_sha256": "5fb2b4b105dee472ff4c91c3c78fc12ac92386f2e9b4f0017aa928cd1fae81fc",
+  "limitations": "Current bibliographic metadata, not a historical evidence snapshot. Abstract retrieval does not establish variant-specific relevance or permit independent classification.",
+  "citation_policy": "structured-and-explicit-narrative-v1",
+  "citation_inventory": [
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000000364",
+      "citations": [
+        {
+          "pmid": "1568247",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000000387",
+      "citations": [
+        {
+          "pmid": "10712197",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "11704931",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000004541",
+      "citations": [
+        {
+          "pmid": "1301953",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "1840477",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000005409",
+      "citations": [
+        {
+          "pmid": "9328481",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9863590",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9924605",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10227394",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10533067",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12112044",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16114042",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "21309039",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000009474",
+      "citations": [
+        {
+          "pmid": "17074",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "11371347",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12163457",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12796536",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15852530",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16217063",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17074642",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17074643",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000012769",
+      "citations": [
+        {
+          "pmid": "15824356",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000018183",
+      "citations": [
+        {
+          "pmid": "9215689",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9241276",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9463336",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9683585",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9709921",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10730900",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10762295",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/6",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "11303512",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/7",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12050235",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/8",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/8",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12112656",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/9",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/9",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12652570",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/10",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/10",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "14985373",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/11",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/11",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15044367",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/12",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/12",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15254225",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/13",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/13",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16430712",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/14",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/14",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17766710",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/15",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/15",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000018340",
+      "citations": [
+        {
+          "pmid": "16917092",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17363426",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17499243",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18382419",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18632414",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19178614",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19892887",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20129281",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20152563",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/8",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000030363",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000035563",
+      "citations": [
+        {
+          "pmid": "12110947",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22462493",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000035564",
+      "citations": [
+        {
+          "pmid": "23690394",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000037412",
+      "citations": [
+        {
+          "pmid": "16565504",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18312451",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000058283",
+      "citations": [
+        {
+          "pmid": "17224476",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22385640",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000058287",
+      "citations": [
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000058290",
+      "citations": [
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000058292",
+      "citations": [
+        {
+          "pmid": "17210839",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000058308",
+      "citations": [
+        {
+          "pmid": "15851159",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15911703",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000087530",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000087651",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000119118",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000119120",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000123108",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000130180",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000130724",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000131762",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000148476",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000153894",
+      "citations": [
+        {
+          "pmid": "12083760",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000155023",
+      "citations": [
+        {
+          "pmid": "10594734",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19095136",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19279339",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20864495",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000157323",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000157468",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000157533",
+      "citations": [
+        {
+          "pmid": "12707239",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "23540544",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000157539",
+      "citations": [
+        {
+          "pmid": "19412328",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20031601",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000161087",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000161931",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000163302",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000163322",
+      "citations": [
+        {
+          "pmid": "23514105",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000168033",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000168932",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000168968",
+      "citations": [
+        {
+          "pmid": "11684629",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000169616",
+      "citations": [
+        {
+          "pmid": "7717400",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9521422",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17616415",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24008937",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000176302",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000190637",
+      "citations": [
+        {
+          "pmid": "20507924",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "21151602",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22004887",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22135276",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22334370",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000191140",
+      "citations": [
+        {
+          "pmid": "24088041",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "26633545",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000191934",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000192021",
+      "citations": [
+        {
+          "pmid": "15121795",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000195603",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000198311",
+      "citations": []
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000199083",
+      "citations": [
+        {
+          "pmid": "15459969",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 298,
+              "end": 306
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000199275",
+      "citations": [
+        {
+          "pmid": "9195232",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 259,
+              "end": 266
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "rcv_accession": "RCV000203161",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000000364",
+      "citations": [
+        {
+          "pmid": "1568247",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "8264648",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9003501",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "14722917",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16614224",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22155606",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22807134",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/6",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000000387",
+      "citations": [
+        {
+          "pmid": "7981692",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 424,
+              "end": 431
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 1042,
+              "end": 1049
+            }
+          ]
+        },
+        {
+          "pmid": "10712197",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 683,
+              "end": 691
+            }
+          ]
+        },
+        {
+          "pmid": "11704931",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 433,
+              "end": 441
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 1051,
+              "end": 1059
+            }
+          ]
+        },
+        {
+          "pmid": "18546366",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 693,
+              "end": 701
+            }
+          ]
+        },
+        {
+          "pmid": "24789688",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 703,
+              "end": 711
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000004541",
+      "citations": [
+        {
+          "pmid": "1301953",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "1840477",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000005409",
+      "citations": [
+        {
+          "pmid": "9328481",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9863590",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9924605",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10227394",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10533067",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12112044",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16114042",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19175396",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "21309039",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/8",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000009474",
+      "citations": [
+        {
+          "pmid": "17074",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "11371347",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 602,
+              "end": 610
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 722,
+              "end": 730
+            }
+          ]
+        },
+        {
+          "pmid": "12163457",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "12796536",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 411,
+              "end": 419
+            }
+          ]
+        },
+        {
+          "pmid": "12909315",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 985,
+              "end": 993
+            }
+          ]
+        },
+        {
+          "pmid": "15852530",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16217063",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 530,
+              "end": 538
+            }
+          ]
+        },
+        {
+          "pmid": "17074642",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17074643",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17119796",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 421,
+              "end": 429
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 995,
+              "end": 1003
+            }
+          ]
+        },
+        {
+          "pmid": "17211524",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 732,
+              "end": 740
+            }
+          ]
+        },
+        {
+          "pmid": "17221872",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 431,
+              "end": 439
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 742,
+              "end": 750
+            }
+          ]
+        },
+        {
+          "pmid": "17568571",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 1005,
+              "end": 1013
+            }
+          ]
+        },
+        {
+          "pmid": "22589293",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 441,
+              "end": 449
+            }
+          ]
+        },
+        {
+          "pmid": "25415519",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 612,
+              "end": 620
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000012769",
+      "citations": [
+        {
+          "pmid": "15272469",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15824356",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "16450403",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "26179960",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "27362913",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000018183",
+      "citations": [
+        {
+          "pmid": "9215689",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9241276",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9463336",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/2",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 590,
+              "end": 597
+            }
+          ]
+        },
+        {
+          "pmid": "9683585",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9709921",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10730900",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "10762295",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/6",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 580,
+              "end": 588
+            }
+          ]
+        },
+        {
+          "pmid": "11303512",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/7",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 432,
+              "end": 440
+            }
+          ]
+        },
+        {
+          "pmid": "11836268",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 442,
+              "end": 450
+            }
+          ]
+        },
+        {
+          "pmid": "12050235",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/8",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/8",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 550,
+              "end": 558
+            }
+          ]
+        },
+        {
+          "pmid": "12112656",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/9",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/9",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 570,
+              "end": 578
+            }
+          ]
+        },
+        {
+          "pmid": "12652570",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/10",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/10",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 560,
+              "end": 568
+            }
+          ]
+        },
+        {
+          "pmid": "14985373",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/11",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/11",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15044367",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/12",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/12",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15254225",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/13",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/13",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 757,
+              "end": 765
+            }
+          ]
+        },
+        {
+          "pmid": "16430712",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/14",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/14",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17766710",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/15",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/15",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 452,
+              "end": 460
+            }
+          ]
+        },
+        {
+          "pmid": "21819486",
+          "mentions": [
+            {
+              "pointer": "/submissions/2/comments/0",
+              "kind": "narrative_pmid",
+              "start": 767,
+              "end": 775
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000018340",
+      "citations": [
+        {
+          "pmid": "16917092",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17363426",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17499243",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18382419",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18632414",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19178614",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "19892887",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/6",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20129281",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/7",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20152563",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/8",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "27435932",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/9",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000030363",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000035563",
+      "citations": [
+        {
+          "pmid": "12110947",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22462493",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000035564",
+      "citations": [
+        {
+          "pmid": "23690394",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000037412",
+      "citations": [
+        {
+          "pmid": "16565504",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "18312451",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000058283",
+      "citations": [
+        {
+          "pmid": "17224476",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 103,
+              "end": 111
+            }
+          ]
+        },
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 117,
+              "end": 125
+            }
+          ]
+        },
+        {
+          "pmid": "22385640",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 131,
+              "end": 139
+            }
+          ]
+        },
+        {
+          "pmid": "22581653",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000058287",
+      "citations": [
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 103,
+              "end": 111
+            }
+          ]
+        },
+        {
+          "pmid": "22581653",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000058290",
+      "citations": [
+        {
+          "pmid": "20817017",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 103,
+              "end": 111
+            }
+          ]
+        },
+        {
+          "pmid": "22581653",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000058292",
+      "citations": [
+        {
+          "pmid": "17210839",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 103,
+              "end": 111
+            }
+          ]
+        },
+        {
+          "pmid": "22581653",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000058308",
+      "citations": [
+        {
+          "pmid": "15851159",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 110,
+              "end": 118
+            }
+          ]
+        },
+        {
+          "pmid": "15911703",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 124,
+              "end": 132
+            }
+          ]
+        },
+        {
+          "pmid": "22581653",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000087530",
+      "citations": [
+        {
+          "pmid": "7695699",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 815,
+              "end": 822
+            }
+          ]
+        },
+        {
+          "pmid": "19344236",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 824,
+              "end": 832
+            }
+          ]
+        },
+        {
+          "pmid": "24922459",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 416,
+              "end": 424
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 1009,
+              "end": 1017
+            }
+          ]
+        },
+        {
+          "pmid": "25758994",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 1019,
+              "end": 1027
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000087651",
+      "citations": [
+        {
+          "pmid": "24922459",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 343,
+              "end": 351
+            },
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 480,
+              "end": 488
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000119118",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000119120",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000123108",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000130180",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000130724",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000131762",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000148476",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000153894",
+      "citations": [
+        {
+          "pmid": "12083760",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000155023",
+      "citations": [
+        {
+          "pmid": "10594734",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 503,
+              "end": 511
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 834,
+              "end": 842
+            }
+          ]
+        },
+        {
+          "pmid": "19095136",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 513,
+              "end": 521
+            }
+          ]
+        },
+        {
+          "pmid": "20864495",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 523,
+              "end": 531
+            }
+          ]
+        },
+        {
+          "pmid": "24503780",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 533,
+              "end": 541
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000157323",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000157468",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000157533",
+      "citations": [
+        {
+          "pmid": "12707239",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "15607392",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20624503",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22301726",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "23540544",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/4",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "26169204",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/6",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000157539",
+      "citations": [
+        {
+          "pmid": "19412328",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "20031601",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000161087",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000161931",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000163302",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000163322",
+      "citations": [
+        {
+          "pmid": "23514105",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000168033",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000168932",
+      "citations": [
+        {
+          "pmid": "15489853",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 234,
+              "end": 242
+            }
+          ]
+        },
+        {
+          "pmid": "20400443",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 354,
+              "end": 362
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000168968",
+      "citations": [
+        {
+          "pmid": "11684629",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 475,
+              "end": 483
+            }
+          ]
+        },
+        {
+          "pmid": "14654368",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 726,
+              "end": 734
+            }
+          ]
+        },
+        {
+          "pmid": "15769782",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 485,
+              "end": 493
+            }
+          ]
+        },
+        {
+          "pmid": "18349139",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 876,
+              "end": 884
+            }
+          ]
+        },
+        {
+          "pmid": "18606313",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 886,
+              "end": 894
+            }
+          ]
+        },
+        {
+          "pmid": "21846512",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 495,
+              "end": 503
+            }
+          ]
+        },
+        {
+          "pmid": "23539503",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 736,
+              "end": 744
+            }
+          ]
+        },
+        {
+          "pmid": "24367593",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 746,
+              "end": 754
+            }
+          ]
+        },
+        {
+          "pmid": "24992688",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 505,
+              "end": 513
+            }
+          ]
+        },
+        {
+          "pmid": "26656454",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 616,
+              "end": 624
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000169616",
+      "citations": [
+        {
+          "pmid": "7717400",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "9521422",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "17616415",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24008937",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000176302",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000190637",
+      "citations": [
+        {
+          "pmid": "20507924",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "21151602",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22004887",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/2",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/1/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22135276",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/3",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "22334370",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/4",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "24033266",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/5",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "25097241",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/6",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "25472526",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/7",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "25649381",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/8",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "25999674",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/9",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000191140",
+      "citations": [
+        {
+          "pmid": "24088041",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        },
+        {
+          "pmid": "26633545",
+          "mentions": [
+            {
+              "pointer": "/variant_pmids/0",
+              "kind": "structured"
+            },
+            {
+              "pointer": "/submissions/0/pmids/1",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000191934",
+      "citations": [
+        {
+          "pmid": "16140997",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 423,
+              "end": 431
+            }
+          ]
+        },
+        {
+          "pmid": "16557584",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 433,
+              "end": 441
+            }
+          ]
+        },
+        {
+          "pmid": "16616356",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 443,
+              "end": 451
+            }
+          ]
+        },
+        {
+          "pmid": "19732775",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 453,
+              "end": 461
+            }
+          ]
+        },
+        {
+          "pmid": "19836313",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 768,
+              "end": 776
+            }
+          ]
+        },
+        {
+          "pmid": "20848659",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 778,
+              "end": 786
+            }
+          ]
+        },
+        {
+          "pmid": "23322991",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 798,
+              "end": 806
+            }
+          ]
+        },
+        {
+          "pmid": "25820570",
+          "mentions": [
+            {
+              "pointer": "/submissions/1/comments/0",
+              "kind": "narrative_pmid",
+              "start": 788,
+              "end": 796
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000192021",
+      "citations": [
+        {
+          "pmid": "15121795",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/pmids/0",
+              "kind": "structured"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000195603",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000198311",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000199083",
+      "citations": [
+        {
+          "pmid": "15459969",
+          "mentions": [
+            {
+              "pointer": "/submissions/0/comments/0",
+              "kind": "narrative_pmid",
+              "start": 227,
+              "end": 235
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000199275",
+      "citations": []
+    },
+    {
+      "year": "2017",
+      "rcv_accession": "RCV000203161",
+      "citations": []
+    }
+  ],
+  "papers": [
+    {
+      "pmid": "17074",
+      "title": "Regulation of acid proteases during growth, quiescence and starvation in normal and transformed cells.",
+      "doi": "10.1038/267252a0",
+      "first_publication_date": "1977-05-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17074/"
+    },
+    {
+      "pmid": "1301953",
+      "title": "Gaucher disease: four rare alleles encoding F213I, P289L, T323I, and R463C in type 1 variants.",
+      "doi": "10.1002/humu.1380010513",
+      "first_publication_date": "1992-01-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/1301953/"
+    },
+    {
+      "pmid": "1568247",
+      "title": "Somatic mutations in the neurofibromatosis 1 gene in human tumors.",
+      "doi": "10.1016/0092-8674(92)90408-5",
+      "first_publication_date": "1992-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/1568247/"
+    },
+    {
+      "pmid": "1840477",
+      "title": "A new glucocerebrosidase-gene missense mutation responsible for neuronopathic Gaucher disease in Japanese patients.",
+      "doi": null,
+      "first_publication_date": "1991-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/1840477/"
+    },
+    {
+      "pmid": "7695699",
+      "title": "Crystal and molecular structure of a collagen-like peptide at 1.9 A resolution.",
+      "doi": "10.1126/science.7695699",
+      "first_publication_date": "1994-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/7695699/"
+    },
+    {
+      "pmid": "7717400",
+      "title": "Leaky splicing mutation in the acid maltase gene is associated with delayed onset of glycogenosis type II.",
+      "doi": null,
+      "first_publication_date": "1995-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/7717400/"
+    },
+    {
+      "pmid": "7981692",
+      "title": "Characterization of an intron 31 splice junction mutation in the neurofibromatosis type 1 (NF1) gene.",
+      "doi": "10.1093/hmg/3.7.1179",
+      "first_publication_date": "1994-07-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/7981692/"
+    },
+    {
+      "pmid": "8264648",
+      "title": "Functional significance of lysine 1423 of neurofibromin and characterization of a second site suppressor which rescues mutations at this residue and suppresses RAS2Val-19-activated phenotypes.",
+      "doi": "10.1128/mcb.14.1.815-821.1994",
+      "first_publication_date": "1994-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/8264648/"
+    },
+    {
+      "pmid": "9003501",
+      "title": "Mutational and functional analysis of the neurofibromatosis type 1 (NF1) gene.",
+      "doi": "10.1007/s004390050317",
+      "first_publication_date": "1997-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9003501/"
+    },
+    {
+      "pmid": "9195232",
+      "title": "An efficient and reliable multiplex PCR-SSCP mutation analysis test applied to the human E-cadherin gene.",
+      "doi": "10.1002/(sici)1098-1004(1997)9:6<567::aid-humu11>3.0.co;2-0",
+      "first_publication_date": "1997-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9195232/"
+    },
+    {
+      "pmid": "9215689",
+      "title": "Germline mutations of the MEN1 gene in familial multiple endocrine neoplasia type 1 and related states.",
+      "doi": "10.1093/hmg/6.7.1169",
+      "first_publication_date": "1997-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9215689/"
+    },
+    {
+      "pmid": "9241276",
+      "title": "Somatic mutation of the MEN1 gene in parathyroid tumours.",
+      "doi": "10.1038/ng0897-375",
+      "first_publication_date": "1997-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9241276/"
+    },
+    {
+      "pmid": "9328481",
+      "title": "Molecular genetic and phenotypic analysis reveals differences between TSC1 and TSC2 associated familial and sporadic tuberous sclerosis.",
+      "doi": "10.1093/hmg/6.12.2155",
+      "first_publication_date": "1997-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9328481/"
+    },
+    {
+      "pmid": "9463336",
+      "title": "Characterization of mutations in patients with multiple endocrine neoplasia type 1.",
+      "doi": "10.1086/301729",
+      "first_publication_date": "1998-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9463336/"
+    },
+    {
+      "pmid": "9521422",
+      "title": "Glycogen Storage Disease type II: genetic and biochemical analysis of novel mutations in infantile patients from Turkish ancestry.",
+      "doi": "10.1002/(sici)1098-1004(1998)11:3<209::aid-humu5>3.0.co;2-c",
+      "first_publication_date": "1998-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9521422/"
+    },
+    {
+      "pmid": "9683585",
+      "title": "Germ-line mutation analysis in patients with multiple endocrine neoplasia type 1 and related disorders.",
+      "doi": "10.1086/301953",
+      "first_publication_date": "1998-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9683585/"
+    },
+    {
+      "pmid": "9709921",
+      "title": "Mutation analysis of the MEN1 gene in multiple endocrine neoplasia type 1, familial acromegaly and familial isolated hyperparathyroidism.",
+      "doi": "10.1210/jcem.83.8.5059",
+      "first_publication_date": "1998-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9709921/"
+    },
+    {
+      "pmid": "9863590",
+      "title": "Mutations in the TSC1 gene account for a minority of patients with tuberous sclerosis.",
+      "doi": "10.1136/jmg.35.12.969",
+      "first_publication_date": "1998-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9863590/"
+    },
+    {
+      "pmid": "9924605",
+      "title": "Comprehensive mutational analysis of the TSC1 gene: observations on frequency of mutation, associated features, and nonpenetrance.",
+      "doi": "10.1046/j.1469-1809.1998.6240277.x",
+      "first_publication_date": "1998-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/9924605/"
+    },
+    {
+      "pmid": "10227394",
+      "title": "Mutational spectrum of the TSC1 gene in a cohort of 225 tuberous sclerosis complex patients: no evidence for genotype-phenotype correlation.",
+      "doi": "10.1136/jmg.36.4.285",
+      "first_publication_date": "1999-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10227394/"
+    },
+    {
+      "pmid": "10533067",
+      "title": "Analysis of both TSC1 and TSC2 for germline mutations in 126 unrelated patients with tuberous sclerosis.",
+      "doi": "10.1002/(sici)1098-1004(199911)14:5<412::aid-humu7>3.0.co;2-k",
+      "first_publication_date": "1999-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10533067/"
+    },
+    {
+      "pmid": "10594734",
+      "title": "Striate palmoplantar keratoderma resulting from desmoplakin haploinsufficiency.",
+      "doi": "10.1046/j.1523-1747.1999.00783.x",
+      "first_publication_date": "1999-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10594734/"
+    },
+    {
+      "pmid": "10712197",
+      "title": "Minor lesion mutational spectrum of the entire NF1 gene does not explain its high mutability but points to a functional domain upstream of the GAP-related domain.",
+      "doi": "10.1086/302809",
+      "first_publication_date": "2000-03-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10712197/"
+    },
+    {
+      "pmid": "10730900",
+      "title": "Multiple endocrine neoplasia type 1.",
+      "doi": "10.1677/erc.0.0060449",
+      "first_publication_date": "1999-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10730900/"
+    },
+    {
+      "pmid": "10762295",
+      "title": "Clinical features of multiple endocrine neoplasia type 1 (MEN1) phenocopy without germline MEN1 gene mutations: analysis of 20 Japanese sporadic cases with MEN1.",
+      "doi": "10.1046/j.1365-2265.2000.00966.x",
+      "first_publication_date": "2000-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10762295/"
+    },
+    {
+      "pmid": "11303512",
+      "title": "Founder effect in multiple endocrine    neoplasia type 1 (MEN 1) in Finland.",
+      "doi": "10.1136/jmg.38.3.185",
+      "first_publication_date": "2001-03-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11303512/"
+    },
+    {
+      "pmid": "11371347",
+      "title": "Mutations in Kir2.1 cause the developmental and episodic electrical phenotypes of Andersen's syndrome.",
+      "doi": "10.1016/s0092-8674(01)00342-7",
+      "first_publication_date": "2001-05-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11371347/"
+    },
+    {
+      "pmid": "11684629",
+      "title": "Novel cardiac troponin T mutation as a cause of familial dilated cardiomyopathy.",
+      "doi": "10.1161/hc4301.098285",
+      "first_publication_date": "2001-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11684629/"
+    },
+    {
+      "pmid": "11704931",
+      "title": "Spinal neurofibromatosis without café-au-lait macules in two families with null mutations of the NF1 gene.",
+      "doi": "10.1086/324648",
+      "first_publication_date": "2001-10-18",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11704931/"
+    },
+    {
+      "pmid": "11836268",
+      "title": "Pituitary disease in MEN type 1 (MEN1): data from the France-Belgium MEN1 multicenter study.",
+      "doi": "10.1210/jcem.87.2.8145",
+      "first_publication_date": "2002-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11836268/"
+    },
+    {
+      "pmid": "12050235",
+      "title": "Frequent occurrence of an intron 4 mutation in multiple endocrine neoplasia type 1.",
+      "doi": "10.1210/jcem.87.6.8607",
+      "first_publication_date": "2002-06-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12050235/"
+    },
+    {
+      "pmid": "12083760",
+      "title": "Significant correlation of the SCN1A mutations and severe myoclonic epilepsy in infancy.",
+      "doi": "10.1016/s0006-291x(02)00617-4",
+      "first_publication_date": "2002-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12083760/"
+    },
+    {
+      "pmid": "12110947",
+      "title": "Mutations in the cardiac myosin-binding protein C gene are the predominant cause of familial hypertrophic cardiomyopathy in eastern Finland.",
+      "doi": "10.1007/s00109-002-0323-9",
+      "first_publication_date": "2002-04-11",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12110947/"
+    },
+    {
+      "pmid": "12112044",
+      "title": "Focal cortical dysplasia of Taylor's balloon cell type: mutational analysis of the TSC1 gene indicates a pathogenic relationship to tuberous sclerosis.",
+      "doi": "10.1002/ana.10251",
+      "first_publication_date": "2002-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12112044/"
+    },
+    {
+      "pmid": "12112656",
+      "title": "Germline mutation profile of MEN1 in multiple endocrine neoplasia type 1: search for correlation between phenotype and the functional domains of the MEN1 protein.",
+      "doi": "10.1002/humu.10092",
+      "first_publication_date": "2002-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12112656/"
+    },
+    {
+      "pmid": "12163457",
+      "title": "Functional and clinical characterization of KCNJ2 mutations associated with LQT7 (Andersen syndrome).",
+      "doi": "10.1172/jci15183",
+      "first_publication_date": "2002-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12163457/"
+    },
+    {
+      "pmid": "12652570",
+      "title": "Efficient mutation detection in MEN1 gene using a combination of single-strand conformation polymorphism (MDGA) and heteroduplex analysis.",
+      "doi": "10.1002/elps.200390023",
+      "first_publication_date": "2003-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12652570/"
+    },
+    {
+      "pmid": "12707239",
+      "title": "Hypertrophic cardiomyopathy: distribution of disease genes, spectrum of mutations, and implications for a molecular diagnosis strategy.",
+      "doi": "10.1161/01.cir.0000066323.15244.54",
+      "first_publication_date": "2003-04-21",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12707239/"
+    },
+    {
+      "pmid": "12796536",
+      "title": "PIP2 binding residues of Kir2.1 are common targets of mutations causing Andersen syndrome.",
+      "doi": "10.1212/01.wnl.0000072261.14060.47",
+      "first_publication_date": "2003-06-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12796536/"
+    },
+    {
+      "pmid": "12909315",
+      "title": "Andersen mutations of KCNJ2 suppress the native inward rectifier current IK1 in a dominant-negative fashion.",
+      "doi": "10.1016/s0008-6363(03)00434-6",
+      "first_publication_date": "2003-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/12909315/"
+    },
+    {
+      "pmid": "14654368",
+      "title": "Cardiac troponin T mutation R141W found in dilated cardiomyopathy stabilizes the troponin T-tropomyosin interaction and causes a Ca2+ desensitization.",
+      "doi": "10.1016/j.yjmcc.2003.09.003",
+      "first_publication_date": "2003-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/14654368/"
+    },
+    {
+      "pmid": "14722917",
+      "title": "Characterization of the somatic mutational spectrum of the neurofibromatosis type 1 (NF1) gene in neurofibromatosis patients with benign and malignant tumors.",
+      "doi": "10.1002/humu.10305",
+      "first_publication_date": "2004-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/14722917/"
+    },
+    {
+      "pmid": "14985373",
+      "title": "Genetic testing in familial isolated hyperparathyroidism: unexpected results and their implications.",
+      "doi": "10.1136/jmg.2003.016725",
+      "first_publication_date": "2004-03-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/14985373/"
+    },
+    {
+      "pmid": "15044367",
+      "title": "Tumor suppressor menin regulates expression of insulin-like growth factor binding protein 2.",
+      "doi": "10.1210/en.2004-0124",
+      "first_publication_date": "2004-03-24",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15044367/"
+    },
+    {
+      "pmid": "15121795",
+      "title": "LMNA mutation in a 45 year old Japanese subject with Hutchinson-Gilford progeria syndrome.",
+      "doi": "10.1136/jmg.2003.014688",
+      "first_publication_date": "2004-05-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15121795/"
+    },
+    {
+      "pmid": "15254225",
+      "title": "Menin missense mutants associated with multiple endocrine neoplasia type 1 are rapidly degraded via the ubiquitin-proteasome pathway.",
+      "doi": "10.1128/mcb.24.15.6569-6580.2004",
+      "first_publication_date": "2004-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15254225/"
+    },
+    {
+      "pmid": "15272469",
+      "title": "Glycine encephalopathy (nonketotic hyperglycinaemia) : review and update.",
+      "doi": "10.1023/b:boli.0000031222.38328.59",
+      "first_publication_date": "2004-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15272469/"
+    },
+    {
+      "pmid": "15459969",
+      "title": "Spectrum of PTCH mutations in Italian nevoid basal cell-carcinoma syndrome patients: identification of thirteen novel alleles.",
+      "doi": "10.1002/humu.9289",
+      "first_publication_date": "2004-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15459969/"
+    },
+    {
+      "pmid": "15489853",
+      "title": "Mutations in the desmosomal protein plakophilin-2 are common in arrhythmogenic right ventricular cardiomyopathy.",
+      "doi": "10.1038/ng1461",
+      "first_publication_date": "2004-10-17",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15489853/"
+    },
+    {
+      "pmid": "15607392",
+      "title": "Frequency and clinical expression of cardiac troponin I mutations in 748 consecutive families with hypertrophic cardiomyopathy.",
+      "doi": "10.1016/j.jacc.2004.05.088",
+      "first_publication_date": "2004-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15607392/"
+    },
+    {
+      "pmid": "15769782",
+      "title": "Mutation screening in dilated cardiomyopathy: prominent role of the beta myosin heavy chain gene.",
+      "doi": "10.1093/eurheartj/ehi193",
+      "first_publication_date": "2005-03-15",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15769782/"
+    },
+    {
+      "pmid": "15824356",
+      "title": "Glycine decarboxylase mutations: a distinctive phenotype of nonketotic hyperglycinemia in adults.",
+      "doi": "10.1212/01.wnl.0000156800.23776.40",
+      "first_publication_date": "2005-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15824356/"
+    },
+    {
+      "pmid": "15851159",
+      "title": "Polymorphic ventricular tachycardia and KCNJ2 mutations.",
+      "doi": "10.1016/j.hrthm.2004.02.017",
+      "first_publication_date": "2004-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15851159/"
+    },
+    {
+      "pmid": "15852530",
+      "title": "KCNJ2 mutation in intractable ventricular arrhythmia with Andersen's syndrome.",
+      "doi": "10.1111/j.1442-200x.2005.02024.x",
+      "first_publication_date": "2005-04-01",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15852530/"
+    },
+    {
+      "pmid": "15911703",
+      "title": "Electrocardiographic features in Andersen-Tawil syndrome patients with KCNJ2 mutations: characteristic T-U-wave patterns predict the KCNJ2 genotype.",
+      "doi": "10.1161/circulationaha.104.472498",
+      "first_publication_date": "2005-05-23",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/15911703/"
+    },
+    {
+      "pmid": "16114042",
+      "title": "Analysis of 65 tuberous sclerosis complex (TSC) patients by TSC2 DGGE, TSC1/TSC2 MLPA, and TSC1 long-range PCR sequencing, and report of 28 novel mutations.",
+      "doi": "10.1002/humu.20227",
+      "first_publication_date": "2005-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16114042/"
+    },
+    {
+      "pmid": "16140997",
+      "title": "Multiplicity in polyp count and extracolonic manifestations in 40 Dutch patients with MYH associated polyposis coli (MAP).",
+      "doi": "10.1136/jmg.2005.033217",
+      "first_publication_date": "2005-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16140997/"
+    },
+    {
+      "pmid": "16217063",
+      "title": "Andersen-Tawil syndrome: new potassium channel mutations and possible phenotypic variation.",
+      "doi": "10.1212/01.wnl.0000178888.03767.74",
+      "first_publication_date": "2005-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16217063/"
+    },
+    {
+      "pmid": "16430712",
+      "title": "Genetic analyses in familial isolated hyperparathyroidism: implication for clinical assessment and surgical management.",
+      "doi": "10.1111/j.1365-2265.2006.02438.x",
+      "first_publication_date": "2006-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16430712/"
+    },
+    {
+      "pmid": "16450403",
+      "title": "Comprehensive mutation analysis of GLDC, AMT, and GCSH in nonketotic hyperglycinemia.",
+      "doi": "10.1002/humu.20293",
+      "first_publication_date": "2006-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16450403/"
+    },
+    {
+      "pmid": "16557584",
+      "title": "MUTYH-associated polyposis: 70 of 71 patients with biallelic mutations present with an attenuated or atypical phenotype.",
+      "doi": "10.1002/ijc.21905",
+      "first_publication_date": "2006-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16557584/"
+    },
+    {
+      "pmid": "16565504",
+      "title": "Generalized lysosome-associated membrane protein-2 defect explains multisystem clinical involvement and allows leukocyte diagnostic screening in Danon disease.",
+      "doi": "10.2353/ajpath.2006.050646",
+      "first_publication_date": "2006-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16565504/"
+    },
+    {
+      "pmid": "16614224",
+      "title": "CTCF mediates interchromosomal colocalization between Igf2/H19 and Wsb1/Nf1.",
+      "doi": "10.1126/science.1123191",
+      "first_publication_date": "2006-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16614224/"
+    },
+    {
+      "pmid": "16616356",
+      "title": "Novel findings in Swedish patients with MYH-associated polyposis: mutation detection and clinical characterization.",
+      "doi": "10.1016/j.cgh.2006.01.005",
+      "first_publication_date": "2006-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16616356/"
+    },
+    {
+      "pmid": "16917092",
+      "title": "Desmosomal dysfunction due to mutations in desmoplakin causes arrhythmogenic right ventricular dysplasia/cardiomyopathy.",
+      "doi": "10.1161/01.res.0000241482.19382.c6",
+      "first_publication_date": "2006-08-17",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/16917092/"
+    },
+    {
+      "pmid": "17074642",
+      "title": "A family with Andersen-Tawil syndrome and dilated cardiomyopathy.",
+      "doi": "10.1016/j.hrthm.2006.07.021",
+      "first_publication_date": "2006-07-21",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17074642/"
+    },
+    {
+      "pmid": "17074643",
+      "title": "Andersen-Tawil syndrome: an ever-expanding phenotype?",
+      "doi": "10.1016/j.hrthm.2006.08.015",
+      "first_publication_date": "2006-08-24",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17074643/"
+    },
+    {
+      "pmid": "17119796",
+      "title": "Andersen syndrome: an association of periodic paralysis, cardiac arrhythmia and dysmorphic abnormalities.",
+      "doi": "10.1590/s0004-282x2006000400009",
+      "first_publication_date": "2006-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17119796/"
+    },
+    {
+      "pmid": "17210839",
+      "title": "Prevalence of long-QT syndrome gene variants in sudden infant death syndrome.",
+      "doi": "10.1161/circulationaha.106.658021",
+      "first_publication_date": "2007-01-08",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17210839/"
+    },
+    {
+      "pmid": "17211524",
+      "title": "Mutations of KCNJ2 gene associated with Andersen-Tawil syndrome in Korean families.",
+      "doi": "10.1007/s10038-006-0100-7",
+      "first_publication_date": "2007-01-09",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17211524/"
+    },
+    {
+      "pmid": "17221872",
+      "title": "Genotype-phenotype correlations of KCNJ2 mutations in Japanese patients with Andersen-Tawil syndrome.",
+      "doi": "10.1002/humu.9483",
+      "first_publication_date": "2007-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17221872/"
+    },
+    {
+      "pmid": "17224476",
+      "title": "Loss-of-function mutations in the cardiac calcium channel underlie a new clinical entity characterized by ST-segment elevation, short QT intervals, and sudden cardiac death.",
+      "doi": "10.1161/circulationaha.106.668392",
+      "first_publication_date": "2007-01-15",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17224476/"
+    },
+    {
+      "pmid": "17363426",
+      "title": "Review on the genetics of arrhythmogenic right ventricular dysplasia.",
+      "doi": "10.1093/europace/eum034",
+      "first_publication_date": "2007-03-15",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17363426/"
+    },
+    {
+      "pmid": "17499243",
+      "title": "Plakins in development and disease.",
+      "doi": "10.1016/j.yexcr.2007.03.039",
+      "first_publication_date": "2007-04-19",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17499243/"
+    },
+    {
+      "pmid": "17568571",
+      "title": "Impaired interaction between the slide helix and the C-terminus of Kir2.1: a novel mechanism of Andersen syndrome.",
+      "doi": "10.1016/j.cardiores.2007.05.010",
+      "first_publication_date": "2007-05-10",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17568571/"
+    },
+    {
+      "pmid": "17616415",
+      "title": "Glycogen storage disease type II in Spanish patients: high frequency of c.1076-1G>C mutation.",
+      "doi": "10.1016/j.ymgme.2007.05.011",
+      "first_publication_date": "2007-07-05",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17616415/"
+    },
+    {
+      "pmid": "17766710",
+      "title": "Multiple endocrine neoplasia type 1 in Northern Finland; clinical features and genotype phenotype correlation.",
+      "doi": "10.1530/eje-07-0195",
+      "first_publication_date": "2007-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/17766710/"
+    },
+    {
+      "pmid": "18312451",
+      "title": "Cardioembolic stroke in Danon disease.",
+      "doi": "10.1111/j.1399-0004.2008.00971.x",
+      "first_publication_date": "2008-02-26",
+      "abstract_available": false,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18312451/"
+    },
+    {
+      "pmid": "18349139",
+      "title": "Differential interactions of thin filament proteins in two cardiac troponin T mouse models of hypertrophic and dilated cardiomyopathies.",
+      "doi": "10.1093/cvr/cvn078",
+      "first_publication_date": "2008-03-18",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18349139/"
+    },
+    {
+      "pmid": "18382419",
+      "title": "Mechanisms of disease: molecular genetics of arrhythmogenic right ventricular dysplasia/cardiomyopathy.",
+      "doi": "10.1038/ncpcardio1182",
+      "first_publication_date": "2008-04-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18382419/"
+    },
+    {
+      "pmid": "18546366",
+      "title": "Nature and mRNA effect of 282 different NF1 point mutations: focus on splicing alterations.",
+      "doi": "10.1002/humu.20826",
+      "first_publication_date": "2008-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18546366/"
+    },
+    {
+      "pmid": "18606313",
+      "title": "The changes of the cardiac structure and function in cTnTR141W transgenic mice.",
+      "doi": "10.1016/j.ijcard.2008.03.006",
+      "first_publication_date": "2008-08-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18606313/"
+    },
+    {
+      "pmid": "18632414",
+      "title": "Arrhythmogenic right ventricular dysplasia: clinical characteristics and identification of novel desmosome gene mutations.",
+      "doi": "10.1016/s0929-6646(08)60168-0",
+      "first_publication_date": "2008-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/18632414/"
+    },
+    {
+      "pmid": "19095136",
+      "title": "Left-dominant arrhythmogenic cardiomyopathy: an under-recognized clinical entity.",
+      "doi": "10.1016/j.jacc.2008.09.019",
+      "first_publication_date": "2008-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19095136/"
+    },
+    {
+      "pmid": "19175396",
+      "title": "Focal cortical dysplasia: a genotype-phenotype analysis of polymorphisms and mutations in the TSC genes.",
+      "doi": "10.1111/j.1528-1167.2008.01979.x",
+      "first_publication_date": "2009-01-21",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19175396/"
+    },
+    {
+      "pmid": "19178614",
+      "title": "Unique epidermolytic bullous dermatosis with associated lethal cardiomyopathy related to novel desmoplakin mutations.",
+      "doi": "10.1111/j.1600-0560.2008.01112.x",
+      "first_publication_date": "2008-10-29",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19178614/"
+    },
+    {
+      "pmid": "19279339",
+      "title": "A new diagnostic test for arrhythmogenic right ventricular cardiomyopathy.",
+      "doi": "10.1056/nejmoa0808138",
+      "first_publication_date": "2009-03-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19279339/"
+    },
+    {
+      "pmid": "19344236",
+      "title": "Collagen structure and stability.",
+      "doi": "10.1146/annurev.biochem.77.032207.120833",
+      "first_publication_date": "2009-01-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19344236/"
+    },
+    {
+      "pmid": "19412328",
+      "title": "Coding sequence mutations identified in MYH7, TNNT2, SCN5A, CSRP3, LBD3, and TCAP from 313 patients with familial or idiopathic dilated cardiomyopathy.",
+      "doi": "10.1111/j.1752-8062.2008.00017.x",
+      "first_publication_date": "2008-05-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19412328/"
+    },
+    {
+      "pmid": "19732775",
+      "title": "Expanded extracolonic tumor spectrum in MUTYH-associated polyposis.",
+      "doi": "10.1053/j.gastro.2009.08.052",
+      "first_publication_date": "2009-09-02",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19732775/"
+    },
+    {
+      "pmid": "19836313",
+      "title": "Adenine removal activity and bacterial complementation with the human MutY homologue (MUTYH) and Y165C, G382D, P391L and Q324R variants associated with colorectal cancer.",
+      "doi": "10.1016/j.dnarep.2009.09.009",
+      "first_publication_date": "2009-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19836313/"
+    },
+    {
+      "pmid": "19892887",
+      "title": "Animal models of arrhythmogenic cardiomyopathy.",
+      "doi": "10.1242/dmm.002840",
+      "first_publication_date": "2009-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/19892887/"
+    },
+    {
+      "pmid": "20031601",
+      "title": "Clinical and functional characterization of TNNT2 mutations identified in patients with dilated cardiomyopathy.",
+      "doi": "10.1161/circgenetics.108.846733",
+      "first_publication_date": "2009-05-15",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20031601/"
+    },
+    {
+      "pmid": "20129281",
+      "title": "Multiple mutations in desmosomal proteins encoding genes in arrhythmogenic right ventricular cardiomyopathy/dysplasia.",
+      "doi": "10.1016/j.hrthm.2009.09.070",
+      "first_publication_date": "2009-10-12",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20129281/"
+    },
+    {
+      "pmid": "20152563",
+      "title": "Compound and digenic heterozygosity contributes to arrhythmogenic right ventricular cardiomyopathy.",
+      "doi": "10.1016/j.jacc.2009.11.020",
+      "first_publication_date": "2010-02-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20152563/"
+    },
+    {
+      "pmid": "20400443",
+      "title": "Desmosomal gene analysis in arrhythmogenic right ventricular dysplasia/cardiomyopathy: spectrum of mutations and clinical impact in practice.",
+      "doi": "10.1093/europace/euq104",
+      "first_publication_date": "2010-04-16",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20400443/"
+    },
+    {
+      "pmid": "20507924",
+      "title": "Novel mutations in the long isoform of the USH2A gene in patients with Usher syndrome type II or non-syndromic retinitis pigmentosa.",
+      "doi": "10.1136/jmg.2009.075143",
+      "first_publication_date": "2010-05-27",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20507924/"
+    },
+    {
+      "pmid": "20624503",
+      "title": "Prevalence and spectrum of mutations in a cohort of 192 unrelated patients with hypertrophic cardiomyopathy.",
+      "doi": "10.1016/j.ejmg.2010.07.007",
+      "first_publication_date": "2010-07-30",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20624503/"
+    },
+    {
+      "pmid": "20817017",
+      "title": "Mutations in the cardiac L-type calcium channel associated with inherited J-wave syndromes and sudden cardiac death.",
+      "doi": "10.1016/j.hrthm.2010.08.026",
+      "first_publication_date": "2010-10-14",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20817017/"
+    },
+    {
+      "pmid": "20848659",
+      "title": "Adenine DNA glycosylase activity of 14 human MutY homolog (MUTYH) variant proteins found in patients with colorectal polyposis and cancer.",
+      "doi": "10.1002/humu.21363",
+      "first_publication_date": "2010-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20848659/"
+    },
+    {
+      "pmid": "20864495",
+      "title": "Wide spectrum of desmosomal mutations in Danish patients with arrhythmogenic right ventricular cardiomyopathy.",
+      "doi": "10.1136/jmg.2010.077891",
+      "first_publication_date": "2010-09-23",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20864495/"
+    },
+    {
+      "pmid": "21151602",
+      "title": "Mutation analysis of 272 Spanish families affected by autosomal recessive retinitis pigmentosa using a genotyping microarray.",
+      "doi": null,
+      "first_publication_date": "2010-12-03",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21151602/"
+    },
+    {
+      "pmid": "21309039",
+      "title": "Functional assessment of variants in the TSC1 and TSC2 genes identified in individuals with Tuberous Sclerosis Complex.",
+      "doi": "10.1002/humu.21451",
+      "first_publication_date": "2011-03-08",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21309039/"
+    },
+    {
+      "pmid": "21819486",
+      "title": "Correlation of mutant menin stability with clinical expression of multiple endocrine neoplasia type 1 and its incomplete forms.",
+      "doi": "10.1111/j.1349-7006.2011.02055.x",
+      "first_publication_date": "2011-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21819486/"
+    },
+    {
+      "pmid": "21846512",
+      "title": "Clinical and mutational spectrum in a cohort of 105 unrelated patients with dilated cardiomyopathy.",
+      "doi": "10.1016/j.ejmg.2011.07.005",
+      "first_publication_date": "2011-08-04",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21846512/"
+    },
+    {
+      "pmid": "22004887",
+      "title": "Mutational screening of the USH2A gene in Spanish USH patients reveals 23 novel pathogenic mutations.",
+      "doi": "10.1186/1750-1172-6-65",
+      "first_publication_date": "2011-10-17",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22004887/"
+    },
+    {
+      "pmid": "22135276",
+      "title": "Comprehensive sequence analysis of nine Usher syndrome genes in the UK National Collaborative Usher Study.",
+      "doi": "10.1136/jmedgenet-2011-100468",
+      "first_publication_date": "2011-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22135276/"
+    },
+    {
+      "pmid": "22155606",
+      "title": "Neurofibromatosis type 1-associated tumours: their somatic mutational spectrum and pathogenesis.",
+      "doi": "10.1186/1479-7364-5-6-623",
+      "first_publication_date": "2011-10-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22155606/"
+    },
+    {
+      "pmid": "22301726",
+      "title": "Hypertrophic cardiomyopathy and planned in vitro fertilization. Genetic testing and clinical evaluation.",
+      "doi": "10.1007/s00059-011-3564-y",
+      "first_publication_date": "2012-06-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22301726/"
+    },
+    {
+      "pmid": "22334370",
+      "title": "Next-generation genetic testing for retinitis pigmentosa.",
+      "doi": "10.1002/humu.22045",
+      "first_publication_date": "2012-03-19",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22334370/"
+    },
+    {
+      "pmid": "22385640",
+      "title": "The Brugada syndrome mutation A39V does not affect surface expression of neuronal rat Cav1.2 channels.",
+      "doi": "10.1186/1756-6606-5-9",
+      "first_publication_date": "2012-03-02",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22385640/"
+    },
+    {
+      "pmid": "22462493",
+      "title": "Two founder mutations in the alpha-tropomyosin and the cardiac myosin-binding protein C genes are common causes of hypertrophic cardiomyopathy in the Finnish population.",
+      "doi": "10.3109/07853890.2012.671534",
+      "first_publication_date": "2012-04-02",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22462493/"
+    },
+    {
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "doi": "10.1002/humu.22114",
+      "first_publication_date": "2012-06-07",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22581653/"
+    },
+    {
+      "pmid": "22589293",
+      "title": "Phenotype variability in patients carrying KCNJ2 mutations.",
+      "doi": "10.1161/circgenetics.111.962316",
+      "first_publication_date": "2012-05-15",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22589293/"
+    },
+    {
+      "pmid": "22807134",
+      "title": "Assessment of the potential pathogenicity of missense mutations identified in the GTPase-activating protein (GAP)-related domain of the neurofibromatosis type-1 (NF1) gene.",
+      "doi": "10.1002/humu.22162",
+      "first_publication_date": "2012-08-06",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/22807134/"
+    },
+    {
+      "pmid": "23322991",
+      "title": "Impaired suppressive activities of human MUTYH variant proteins against oxidative mutagenesis.",
+      "doi": "10.3748/wjg.v18.i47.6935",
+      "first_publication_date": "2012-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23322991/"
+    },
+    {
+      "pmid": "23514105",
+      "title": "Lack of association of rare functional variants in TSC1/TSC2 genes with autism spectrum disorder.",
+      "doi": "10.1186/2040-2392-4-5",
+      "first_publication_date": "2013-03-20",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23514105/"
+    },
+    {
+      "pmid": "23539503",
+      "title": "Familial dilated cardiomyopathy mutations uncouple troponin I phosphorylation from changes in myofibrillar Ca²⁺ sensitivity.",
+      "doi": "10.1093/cvr/cvt071",
+      "first_publication_date": "2013-03-27",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23539503/"
+    },
+    {
+      "pmid": "23540544",
+      "title": "Dramatically different phenotypic expressions of hypertrophic cardiomyopathy in male cousins undergoing cardiac transplantation with identical disease-causing gene mutation.",
+      "doi": "10.1016/j.amjcard.2013.02.042",
+      "first_publication_date": "2013-03-27",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23540544/"
+    },
+    {
+      "pmid": "23690394",
+      "title": "Comparison of echocardiographic and cardiac magnetic resonance imaging in hypertrophic cardiomyopathy sarcomere mutation carriers without left ventricular hypertrophy.",
+      "doi": "10.1161/circgenetics.113.000037",
+      "first_publication_date": "2013-05-20",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23690394/"
+    },
+    {
+      "pmid": "24008937",
+      "title": "[Two new mutations in the gene that codes for acid alpha-glucosidase in an adolescent with late-onset Pompe disease].",
+      "doi": "10.33588/rn.5706.2013119",
+      "first_publication_date": "2013-09-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24008937/"
+    },
+    {
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "doi": "10.1111/cge.12257",
+      "first_publication_date": "2013-11-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24033266/"
+    },
+    {
+      "pmid": "24088041",
+      "title": "Clinical whole-exome sequencing for the diagnosis of mendelian disorders.",
+      "doi": "10.1056/nejmoa1306555",
+      "first_publication_date": "2013-10-02",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24088041/"
+    },
+    {
+      "pmid": "24367593",
+      "title": "Effects of troponin T cardiomyopathy mutations on the calcium sensitivity of the regulated thin filament and the actomyosin cross-bridge kinetics of human β-cardiac myosin.",
+      "doi": "10.1371/journal.pone.0083403",
+      "first_publication_date": "2013-12-18",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24367593/"
+    },
+    {
+      "pmid": "24503780",
+      "title": "The landscape of genetic variation in dilated cardiomyopathy as surveyed by clinical DNA sequencing.",
+      "doi": "10.1038/gim.2013.204",
+      "first_publication_date": "2014-02-06",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24503780/"
+    },
+    {
+      "pmid": "24789688",
+      "title": "Fifty-four novel mutations in the NF1 gene and integrated analyses of the mutations that modulate splicing.",
+      "doi": "10.3892/ijmm.2014.1756",
+      "first_publication_date": "2014-04-24",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24789688/"
+    },
+    {
+      "pmid": "24922459",
+      "title": "Survival is affected by mutation type and molecular mechanism in vascular Ehlers-Danlos syndrome (EDS type IV).",
+      "doi": "10.1038/gim.2014.72",
+      "first_publication_date": "2014-06-12",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24922459/"
+    },
+    {
+      "pmid": "24992688",
+      "title": "A novel arginine to tryptophan (R144W) mutation in troponin T (cTnT) gene in an indian multigenerational family with dilated cardiomyopathy (FDCM).",
+      "doi": "10.1371/journal.pone.0101451",
+      "first_publication_date": "2014-07-03",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24992688/"
+    },
+    {
+      "pmid": "25097241",
+      "title": "Dependable and efficient clinical utility of target capture-based deep sequencing in molecular diagnosis of retinitis pigmentosa.",
+      "doi": "10.1167/iovs.14-14936",
+      "first_publication_date": "2014-08-05",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25097241/"
+    },
+    {
+      "pmid": "25415519",
+      "title": "Andersen-Tawil syndrome with early fixed myopathy.",
+      "doi": "10.1097/cnd.0000000000000052",
+      "first_publication_date": "2014-12-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25415519/"
+    },
+    {
+      "pmid": "25472526",
+      "title": "Next-generation sequencing-based molecular diagnosis of 82 retinitis pigmentosa probands from Northern Ireland.",
+      "doi": "10.1007/s00439-014-1512-7",
+      "first_publication_date": "2014-12-04",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25472526/"
+    },
+    {
+      "pmid": "25649381",
+      "title": "A detailed clinical and molecular survey of subjects with nonsyndromic USH2A retinopathy reveals an allelic hierarchy of disease-causing variants.",
+      "doi": "10.1038/ejhg.2014.283",
+      "first_publication_date": "2015-02-04",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25649381/"
+    },
+    {
+      "pmid": "25758994",
+      "title": "The type of variants at the COL3A1 gene associates with the phenotype and severity of vascular Ehlers-Danlos syndrome.",
+      "doi": "10.1038/ejhg.2015.32",
+      "first_publication_date": "2015-03-11",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25758994/"
+    },
+    {
+      "pmid": "25820570",
+      "title": "Functional Complementation Assay for 47 MUTYH Variants in a MutY-Disrupted Escherichia coli Strain.",
+      "doi": "10.1002/humu.22794",
+      "first_publication_date": "2015-07-01",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25820570/"
+    },
+    {
+      "pmid": "25999674",
+      "title": "The efficacy of microarray screening for autosomal recessive retinitis pigmentosa in routine clinical practice.",
+      "doi": null,
+      "first_publication_date": "2015-04-28",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25999674/"
+    },
+    {
+      "pmid": "26169204",
+      "title": "Identification of rare variants in TNNI3 with atrial fibrillation in a Chinese GeneID population.",
+      "doi": "10.1007/s00438-015-1090-y",
+      "first_publication_date": "2015-07-14",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26169204/"
+    },
+    {
+      "pmid": "26179960",
+      "title": "Biochemical and molecular predictors for prognosis in nonketotic hyperglycinemia.",
+      "doi": "10.1002/ana.24485",
+      "first_publication_date": "2015-08-10",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26179960/"
+    },
+    {
+      "pmid": "26633545",
+      "title": "Molecular diagnostic experience of whole-exome sequencing in adult patients.",
+      "doi": "10.1038/gim.2015.142",
+      "first_publication_date": "2015-12-03",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26633545/"
+    },
+    {
+      "pmid": "26656454",
+      "title": "Exome Sequencing Identifies Pathogenic and Modifier Mutations in a Child With Sporadic Dilated Cardiomyopathy.",
+      "doi": "10.1161/jaha.115.002443",
+      "first_publication_date": "2015-12-09",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26656454/"
+    },
+    {
+      "pmid": "27362913",
+      "title": "The genetic basis of classic nonketotic hyperglycinemia due to mutations in GLDC and AMT.",
+      "doi": "10.1038/gim.2016.74",
+      "first_publication_date": "2016-06-30",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27362913/"
+    },
+    {
+      "pmid": "27435932",
+      "title": "Postmortem genetic screening for the identification, verification, and reporting of genetic variants contributing to the sudden death of the young.",
+      "doi": "10.1101/gr.195800.115",
+      "first_publication_date": "2016-07-19",
+      "abstract_available": true,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27435932/"
+    }
+  ]
+}

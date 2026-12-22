@@ -1,0 +1,504 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000000364",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate and sole OMIM SCV classified the variant as Pathogenic without assertion criteria. OMIM described K1423E in an affected family and tumor observations that also included a different substitution at the same codon.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is stable: both records concern NM_000267.3(NF1):c.4267A>G (p.Lys1423Glu), variation 336, and neurofibromatosis type 1 (MedGen:C0027831).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The RCV remains Pathogenic. An agreeing LMM SCV was added; aggregate review status became criteria provided, single submitter. OMIM retained its classification and narrative, so this is not a documented reversal of interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    },
+    {
+      "text": "LMM reports at least five affected individuals, segregation in four affected relatives, and functional evidence. It explicitly maps p.Lys1444Glu to p.Lys1423Glu on NM_000267.3. These are attributable claims with greater clinical detail than the older narrative.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "OMIM replaced structured PMID 1568247 with 16614224 despite retaining its Li 1992 narrative; reconcile this citation discrepancy. LMM retains 1568247 and adds six references.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        }
+      ]
+    },
+    {
+      "text": "Newly listed references are not newly published interval research: their publication dates span 1994–2013, before the older release. LMM evaluated on 2015-06-18 but updated on 2016-10-05; the newer RCV update was 2016-12-06, distinct from its evaluation date.",
+      "citations": [
+        {
+          "source_id": "PMID:8264648",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:9003501",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:14722917",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:16614224",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:22155606",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:22807134",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:24033266",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "LMM reports 1/65426 European ExAC chromosomes and cautions about assay and prediction limitations. Rarity and predicted splice impact alone do not establish pathogenicity; no demonstrated splice defect is supplied.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "Functional abstracts differ on Ras affinity: Li reports unchanged binding, whereas Poullet attributes reduced GAP activity to decreased affinity. Experimental context needs reconciliation, without resolving pathogenicity here.",
+      "citations": [
+        {
+          "source_id": "PMID:1568247",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:8264648",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The retrieved abstracts do not establish independent case counts, complete pedigrees, or variant-level findings for every cited study. Thomas lists other substitutions; none can be assumed equivalent to this allele.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:9003501",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:14722917",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22155606",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22807134",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "LMM’s reported additional affected individuals beyond the older family account, together with newly linked residue-specific experimental evidence, materially strengthen the documented basis enough for expert review. Inspect case independence, segregation, exact constructs and assay relevance. Quantified relatives may describe the original family and should not be counted as new segregation. This recommendation does not depend on rarity, predictions, or the agreeing label.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:8264648",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "All eight cited papers were retrieved at abstract level. The documented rationale permits review triage, but missing case tables, pedigrees and assay details prevent full appraisal of the underlying assertions.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:1568247",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:8264648",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:9003501",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:14722917",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:16614224",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:22155606",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:22807134",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:24033266",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "There is no classification change, substantive submitter disagreement, or identity change. Adding an agreeing Pathogenic SCV and changing review status do not trigger this alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-level case tables and pedigrees underlying LMM’s case and segregation counts.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain primary case tables and pedigrees; confirm allele mapping, germline status and independent observations.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:9003501",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:14722917",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22155606",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "item": "Exact mutant constructs, quantitative assay results and controls; Thomas variant mapping is unverified.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect full experimental reports before assigning functional evidence weight; reconcile binding results and verify any Thomas comparator.",
+      "citations": [
+        {
+          "source_id": "PMID:1568247",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:8264648",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22807134",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "item": "Explanation for OMIM’s replacement citation.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Reconcile citation provenance with the unchanged Li narrative.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "PMID:16614224",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "1568247",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Reports a Lys1423 alteration in tumors and an NF1 family, with markedly reduced GAP activity. The abstract alone leaves exact substitution attribution and pedigree details incomplete.",
+        "citations": [
+          {
+            "source_id": "PMID:1568247",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "8264648",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Tests all substitutions at Lys1423 and reports impaired complementation and GAP activity. Relevant residue-specific evidence; exact K1423E results require experimental details.",
+        "citations": [
+          {
+            "source_id": "PMID:8264648",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "9003501",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "NF1 cohort study; the abstract’s functional result concerns R1391S, not this allele. LMM’s target-variant case attribution requires tables.",
+        "citations": [
+          {
+            "source_id": "PMID:9003501",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "14722917",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Studies germline and somatic NF1 mutations in tumors; the abstract does not identify K1423E or verify its case count.",
+        "citations": [
+          {
+            "source_id": "PMID:14722917",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "16614224",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Examines CTCF-mediated chromosomal association and Wsb1/Nf1 expression. No target-variant pathogenicity evidence is evident.",
+        "citations": [
+          {
+            "source_id": "PMID:16614224",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22155606",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Collates somatic NF1 tumor mutations. The abstract supplies no target-specific germline case or segregation findings.",
+        "citations": [
+          {
+            "source_id": "PMID:22155606",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22807134",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Describes functional testing of 15 other named NF1 variants. The abstract does not establish testing of K1423E or a mapped equivalent; no target-specific result is credited.",
+        "citations": [
+          {
+            "source_id": "PMID:22807134",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24033266",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Describes a general variant assessment framework; it supplies no target-specific biological finding in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:24033266",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

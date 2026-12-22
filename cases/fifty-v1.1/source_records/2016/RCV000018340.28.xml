@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9549369">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004415.2(DSP):c.88G&gt;A (p.Val30Met) AND Arrhythmogenic right ventricular cardiomyopathy, type 8</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-05" ID="75843">
+    <ClinVarAccession Acc="RCV000018340" Version="28" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2006-09-15">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="8984351">
+        <Attribute Type="Description">In a patient with arrhythmogenic right ventricular dysplasia/cardiomyopathy (ARVD8; 607450), Yang et al. (2006) identified an 88G-A transition in the DSP gene, resulting in a val30-to-met (V30M) substitution.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16917092</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="16846">
+      <Measure Type="single nucleotide variant" ID="31885">
+        <Name>
+          <ElementValue Type="Preferred">NM_004415.2(DSP):c.88G&gt;A (p.Val30Met)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.001242621932</Attribute>
+          <XRef DB="dbSNP" ID="121912998" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0022(A)</Attribute>
+          <XRef DB="dbSNP" ID="121912998" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.88G&gt;A">LRG_423t1:c.88G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.88G&gt;A">NM_001008844.1:c.88G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.88G&gt;A">NM_004415.2:c.88G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.5367G&gt;A">LRG_423:g.5367G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.5367G&gt;A">NG_008803.1:g.5367G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.7542003G&gt;A" integerValue="38">NC_000006.12:g.7542003G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.7542236G&gt;A" integerValue="37">NC_000006.11:g.7542236G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, incomplete">c.88G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.V30M:GTG&gt;ATG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Val30Met">LRG_423p1:p.Val30Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Val30Met">NP_001008844.1:p.Val30Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Val30Met">NP_004406.2:p.Val30Met</Attribute>
+          <XRef Type="rs" ID="121912998" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_004415.2:EXON 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_004415.2:Ex1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_004415.2:c.88G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V30M</Attribute>
+          <XRef Type="Allelic variant" ID="125647.0011" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL30MET</Attribute>
+          <XRef Type="Allelic variant" ID="125647.0011" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>6p24.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7542003" stop="7542003" display_start="7542003" display_stop="7542003" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7542236" stop="7542236" display_start="7542236" display_stop="7542236" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">desmoplakin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7541574" stop="7586712" display_start="7541574" display_stop="7586712" variantLength="45077" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7541869" stop="7586945" display_start="7541869" display_stop="7586945" variantLength="45077" Strand="+" />
+          <XRef ID="1832" DB="Gene" />
+          <XRef Type="MIM" ID="125647" DB="OMIM" />
+          <XRef ID="HGNC:3052" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">16917092</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18382419</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20129281</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18632414</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20152563</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19178614</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19892887</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17499243</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17363426</ID>
+        </Citation>
+        <XRef Type="Allelic variant" ID="125647.0011" DB="OMIM" />
+        <XRef Type="rs" ID="121912998" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004415.2(DSP):c.88G&gt;A (p.Val30Met)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="5520">
+      <Trait ID="4615" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Arrhythmogenic right ventricular cardiomyopathy, type 8</ElementValue>
+          <XRef ID="Arrhythmogenic+right+ventricular+cardiomyopathy%2C+type+8/7711" DB="Genetic Alliance" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ARRHYTHMOGENIC RIGHT VENTRICULAR DYSPLASIA, FAMILIAL, 8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="125647.0003" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="125647.0011" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="125647.0012" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Arrhythmogenic right ventricular cardiomyopathy 8</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Arrhythmogenic Right Ventricular Dysplasia/Cardiomyopathy 8</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">ARVD8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">ARVC8</ElementValue>
+          <XRef Type="MIM" ID="607450" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Arrhythmogenic right ventricular dysplasia/cardiomyopathy (ARVD/C) is characterized by progressive fibrofatty replacement of the myocardium that predisposes to ventricular tachycardia and sudden death in young individuals and athletes. It primarily affects the right ventricle; with time, it may also involve the left ventricle. The presentation of disease is highly variable even within families, and some affected individuals may not meet established clinical criteria. The mean age at diagnosis is 31 years (±13; range: 4-64 years).</Attribute>
+          <XRef ID="NBK1131" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000326218" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500460" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502847" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505494" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509945" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509946" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509947" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511287" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523333" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528511" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528616" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301310</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C1843896" DB="MedGen" />
+        <XRef Type="MIM" ID="607450" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="38619">
+    <ClinVarSubmissionID localKey="125647.0011_ARRHYTHMOGENIC RIGHT VENTRICULAR DYSPLASIA, FAMILIAL, 8" submitter="OMIM" submitterDate="2015-03-17" title="DSP, VAL30MET_ARRHYTHMOGENIC RIGHT VENTRICULAR DYSPLASIA, FAMILIAL, 8" />
+    <ClinVarAccession Acc="SCV000038619" Version="2" Type="SCV" OrgID="3" DateUpdated="2015-10-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2006-09-15">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="125647.0011" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In a patient with arrhythmogenic right ventricular dysplasia/cardiomyopathy (ARVD8; 607450), Yang et al. (2006) identified an 88G-A transition in the DSP gene, resulting in a val30-to-met (V30M) substitution.</Attribute>
+        <Citation>
+          <ID Source="PubMed">16917092</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="607450" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">DSP, VAL30MET</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">VAL30MET</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="125647.0011" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">ARRHYTHMOGENIC RIGHT VENTRICULAR DYSPLASIA, FAMILIAL, 8</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

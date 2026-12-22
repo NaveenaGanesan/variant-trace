@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9618501">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004360.3(CDH1):c.2387G&gt;A (p.Arg796Gln) AND Hereditary cancer-predisposing syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2014-08-05" DateLastUpdated="2015-12-05" ID="309106">
+    <ClinVarAccession Acc="RCV000131762" Version="2" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-01-09">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9080752">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="142565">
+      <Measure Type="single nucleotide variant" ID="152279">
+        <Name>
+          <ElementValue Type="Preferred">NM_004360.3(CDH1):c.2387G&gt;A (p.Arg796Gln)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2387G&gt;A">LRG_301t1:c.2387G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2387G&gt;A">NM_004360.3:c.2387G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.97454G&gt;A">LRG_301:g.97454G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.97454G&gt;A">NG_008021.1:g.97454G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.68829745G&gt;A" integerValue="38">NC_000016.10:g.68829745G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.68863648G&gt;A" integerValue="37">NC_000016.9:g.68863648G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.R796Q</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Arg796Gln">LRG_301p1:p.Arg796Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Arg796Gln">NP_004351.1:p.Arg796Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_004360.3:c.2387G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R796Q</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>16q22.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="68829745" stop="68829745" display_start="68829745" display_stop="68829745" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="68863648" stop="68863648" display_start="68863648" display_stop="68863648" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">cadherin 1, type 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">CDH1</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="16" Accession="NC_000016.10" start="68737291" stop="68835541" display_start="68737291" display_stop="68835541" variantLength="98250" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="16" Accession="NC_000016.9" start="68771194" stop="68869443" display_start="68771194" display_stop="68869443" variantLength="98250" Strand="+" />
+          <XRef ID="999" DB="Gene" />
+          <XRef Type="MIM" ID="192090" DB="OMIM" />
+          <XRef ID="HGNC:1748" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="587782549" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004360.3(CDH1):c.2387G&gt;A (p.Arg796Gln)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13598">
+      <Trait ID="18746" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+          <XRef ID="699346009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+          <XRef ID="D009386" DB="MeSH" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="IARC, 2008">
+          <ID Source="pmc">3075918</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0027672" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="305321">
+    <ClinVarSubmissionID localKey="a88475|MeSH:D009386" submitter="Ambry Genetics" submitterDate="2015-02-13" />
+    <ClinVarAccession Acc="SCV000186806" Version="2" Type="SCV" OrgID="61756" DateUpdated="2015-09-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-01-09">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Ambry Genetics" ID="a88475" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Ambry Autosomal Dominant and X-Linked criteria (9/4/14)</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/moxulklt/mdi-5607_ambry_variant_classification_9_4_14.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">p.R796Q</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_004360.3:c.2387G&gt;A</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="16" start="68863648" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">CDH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Neoplastic Syndromes, Hereditary</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0027672" Type="CUI" />
+        <XRef DB="MeSH" ID="D009386" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

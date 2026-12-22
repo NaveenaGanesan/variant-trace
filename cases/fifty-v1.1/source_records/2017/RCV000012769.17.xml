@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16352305">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000170.2(GLDC):c.1166C&gt;T (p.Ala389Val) AND Non-ketotic hyperglycinemia</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2016-12-07" ID="70272">
+    <ClinVarAccession Acc="RCV000012769" Version="17" Type="RCV" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-06-14">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15613098">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15613162">
+        <Attribute Type="Description">In 2 unrelated patients with a mild form of glycine encephalopathy (605899), Dinopoulos et al. (2005) identified a homozygous 1166C-T transition in exon 9 of the GLDC gene, resulting in an ala389-to-val (A389V) substitution. Functional expression studies showed that the mutant enzyme retained 7.9% residual activity, which may explain the  milder phenotype.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">15824356</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="11989">
+      <Measure Type="single nucleotide variant" ID="27028">
+        <Name>
+          <ElementValue Type="Preferred">NM_000170.2(GLDC):c.1166C&gt;T (p.Ala389Val)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00003(A)</Attribute>
+          <XRef DB="dbSNP" ID="121964979" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs121964979" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.000076887590</Attribute>
+          <XRef DB="dbSNP" ID="121964979" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1166C&gt;T" Accession="LRG_643t1" Type="HGVS, coding, LRG">LRG_643t1:c.1166C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1166C&gt;T" Accession="NM_000170" Version="2" Type="HGVS, coding, RefSeq">NM_000170.2:c.1166C&gt;T</Attribute>
+          <XRef ID="577924" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.55584C&gt;T" Accession="LRG_643" Type="HGVS, genomic, LRG">LRG_643:g.55584C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.55584C&gt;T" Accession="NG_016397" Version="1" Type="HGVS, genomic, RefSeqGene">NG_016397.1:g.55584C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.6595109G&gt;A" Accession="NC_000009" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000009.12:g.6595109G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.6595109G&gt;A" Accession="NC_000009" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000009.11:g.6595109G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala389Val" Accession="LRG_643p1" Type="HGVS, protein">LRG_643p1:p.Ala389Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala389Val" Accession="NP_000161" Version="2" Type="HGVS, protein, RefSeq">NP_000161.2:p.Ala389Val</Attribute>
+          <XRef Type="rs" ID="121964979" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000170.2:c.1166C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A389V</Attribute>
+          <XRef Type="Allelic variant" ID="238300.0008" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ALA389VAL</Attribute>
+          <XRef Type="Allelic variant" ID="238300.0008" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>9p24.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="6595109" stop="6595109" display_start="6595109" display_stop="6595109" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="6595109" stop="6595109" display_start="6595109" display_stop="6595109" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">glycine decarboxylase</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">GLDC</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="6532464" stop="6645692" display_start="6532464" display_stop="6645692" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="6532463" stop="6645691" display_start="6532463" display_stop="6645691" variantLength="113229" Strand="-" />
+          <XRef ID="2731" DB="Gene" />
+          <XRef Type="MIM" ID="238300" DB="OMIM" />
+          <XRef ID="HGNC:4313" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="Allelic variant" ID="238300.0008" DB="OMIM" />
+        <XRef Type="rs" ID="121964979" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000170.2(GLDC):c.1166C&gt;T (p.Ala389Val)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="3243">
+      <Trait ID="1933" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Non-ketotic hyperglycinemia</ElementValue>
+          <XRef ID="Glycine+Encephalopathy/3115" DB="Genetic Alliance" />
+          <XRef ID="237939006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Glycine Encephalopathy</ElementValue>
+          <XRef ID="NBK1357" DB="GeneReviews" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">GCE</ElementValue>
+          <XRef Type="MIM" ID="605899" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">NKH</ElementValue>
+          <XRef Type="MIM" ID="605899" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Glycine encephalopathy, also known as nonketotic hyperglycinemia (NKH), is an inborn error of glycine metabolism defined by deficient activity of the glycine cleavage enzyme and, as a consequence, accumulation of large quantities of glycine in all body tissues including the brain. The majority of glycine encephalopathy presents in the neonatal period (85% as the neonatal severe form and 15% as the neonatal attenuated form). Of those presenting in infancy, 50% have the infantile attenuated form and 50% have the infantile severe form. Overall, 20% of all children presenting as either neonates or infants have a less severe outcome, defined as developmental quotient greater than 20. A minority of patients have mild or atypical forms of glycine encephalopathy. The neonatal form manifests in the first hours to days of life with progressive lethargy, hypotonia, and myoclonic jerks leading to apnea and often death. Surviving infants have profound intellectual disability and intractable seizures. The infantile form is characterized by hypotonia, developmental delay, and seizures. The atypical forms range from milder disease, with onset from late infancy to adulthood, to rapidly progressing and severe disease with late onset.</Attribute>
+          <XRef ID="NBK1357" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Infancy</Attribute>
+          <XRef ID="407" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 1 000 000</Attribute>
+          <XRef ID="407" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">glycine_encephalopathy</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301531</ID>
+          <ID Source="BookShelf">NBK1357</ID>
+        </Citation>
+        <XRef ID="C0751748" DB="MedGen" />
+        <XRef ID="407" DB="Orphanet" />
+        <XRef Type="MIM" ID="605899" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="33004">
+    <ClinVarSubmissionID localKey="238300.0008_GLYCINE ENCEPHALOPATHY" submitter="OMIM" submitterDate="2010-08-04" title="GLDC, ALA389VAL  _GLYCINE ENCEPHALOPATHY" />
+    <ClinVarAccession Acc="SCV000033004" Version="1" Type="SCV" OrgID="3" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2005-04-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="238300.0008" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In 2 unrelated patients with a mild form of glycine encephalopathy (605899), Dinopoulos et al. (2005) identified a homozygous 1166C-T transition in exon 9 of the GLDC gene, resulting in an ala389-to-val (A389V) substitution. Functional expression studies showed that the mutant enzyme retained 7.9% residual activity, which may explain the milder phenotype.</Attribute>
+        <Citation>
+          <ID Source="PubMed">15824356</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="605899" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">GLDC, ALA389VAL</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">ALA389VAL</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">GLDC</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="238300.0008" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">GLYCINE ENCEPHALOPATHY</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="794038" SubmissionName="ICSL_2016Q4">
+    <ClinVarSubmissionID localKey="577924|Glycine Encephalopathy" submittedAssembly="GRCh37" submitter="Illumina Clinical Services Laboratory,Illumina" submitterDate="2016-10-18" />
+    <ClinVarAccession Acc="SCV000480517" Version="2" Type="SCV" OrgID="504895" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-06-14">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">15272469</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">15824356</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">16450403</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">27362913</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26179960</ID>
+      </Citation>
+      <Comment>Across a selection of the available literature, the c.1166C&gt;T (p.Ala389Val) variant has been identified in a homozygous state in 11 glycine encephalopathy patients and in a compound heterozygous state in 14 patients (Applegarth et al. 2004; Dinopoulos et al. 2005; Kure et al. 2006; Swanson et al. 2015; Coughlin et al. 2016). The variant has also been identified in four unaffected family members (Dinopoulos et al. 2005). The p.Ala389Val variant was absent from 300 controls but is reported at a frequency of 0.00006 in the European (Non-Finnish) population of the Exome Aggregation Consortium. The Ala389 residue is highly conserved. Functional expression studies in COS-7 cells showed that the variant enzyme retained from 7.9% to over 10% of the wild-type enzymatic activity which may explain the mild phenotype (Dinopoulos et al. 2005; Swanson et al. 2015). Based on the collective evidence, the p. Ala389Val variant is classified as pathogenic for glycine encephalopathy.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Illumina Clinical Services Laboratory" ID="577924" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ICSL Variant Classification 20161018</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/4jQgNGYk/ICSL_Variant_Classification_20161018.pdf</URL>
+        <CitationText>ICSL_Variant_Classification_20161018.pdf</CitationText>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000170.2:c.1166C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">GLDC</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Glycine Encephalopathy</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

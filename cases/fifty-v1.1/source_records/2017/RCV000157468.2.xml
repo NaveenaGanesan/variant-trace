@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15919732">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met) AND Left ventricular noncompaction cardiomyopathy</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-02-05" DateLastUpdated="2016-12-06" ID="372826">
+    <ClinVarAccession Acc="RCV000157468" Version="2" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-10-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15357293">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="180505">
+      <Measure Type="single nucleotide variant" ID="178464">
+        <Name>
+          <ElementValue Type="Preferred">NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.14565T&gt;G" Accession="NM_001035" Version="2" Type="HGVS, coding, RefSeq">NM_001035.2:c.14565T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.781766T&gt;G" Accession="NG_008799" Version="2" Type="HGVS, genomic, RefSeqGene">NG_008799.2:g.781766T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.237819167T&gt;G" Accession="NC_000001" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000001.11:g.237819167T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.237982467T&gt;G" Accession="NC_000001" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000001.10:g.237982467T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ile4855Met" Accession="NP_001026" Version="2" Type="HGVS, protein, RefSeq">NP_001026.2:p.Ile4855Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001035.2:c.14565T&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">I4855M</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>1q43</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="237819167" stop="237819167" display_start="237819167" display_stop="237819167" variantLength="1" referenceAllele="T" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="237982467" stop="237982467" display_start="237982467" display_stop="237982467" variantLength="1" referenceAllele="T" alternateAllele="G" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">ryanodine receptor 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">RYR2</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-05" Type="Haploinsufficiency">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RYR2</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-05" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=RYR2</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="237042208" stop="237833988" display_start="237042208" display_stop="237833988" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="237205701" stop="237997287" display_start="237205701" display_stop="237997287" variantLength="791587" Strand="+" />
+          <XRef ID="6262" DB="Gene" />
+          <XRef Type="MIM" ID="180902" DB="OMIM" />
+          <XRef ID="HGNC:10484" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="730880199" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Finding" ID="19227">
+      <Trait ID="29561" Type="Finding">
+        <Name>
+          <ElementValue Type="Preferred">Left ventricular noncompaction cardiomyopathy</ElementValue>
+          <XRef ID="HP:0011664" DB="Human Phenotype Ontology" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Left ventricular non-compaction cardiomyopathy</ElementValue>
+          <XRef ID="HP:0011664" DB="Human Phenotype Ontology" />
+        </Name>
+        <XRef ID="CN167392" DB="MedGen" />
+        <XRef Type="primary" ID="HP:0011664" DB="Human Phenotype Ontology" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="372276">
+    <ClinVarSubmissionID localKey="NM_001035.2:c.14565T&gt;G|MedGen:CN167392" submittedAssembly="GRCh37" submitter="Blueprint Genetics" submitterDate="2016-01-15" />
+    <ClinVarAccession Acc="SCV000207213" Version="2" Type="SCV" OrgID="500188" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-10-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Variant Classification</Attribute>
+      <Citation>
+        <URL>http://blueprintgenetics.com/service-description/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001035.2:c.14565T&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">RYR2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Finding">
+      <Trait Type="Finding">
+        <XRef DB="MedGen" ID="CN167392" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

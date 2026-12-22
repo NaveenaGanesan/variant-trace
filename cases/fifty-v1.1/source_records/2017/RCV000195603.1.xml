@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16805011">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000455.4(STK11):c.1189G&gt;T (p.Ala397Ser) AND Peutz-Jeghers syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-11" DateLastUpdated="2016-12-11" ID="470910">
+    <ClinVarAccession Acc="RCV000195603" Version="1" Type="RCV" DateUpdated="2016-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-03">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15930589">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="127699">
+      <Measure Type="single nucleotide variant" ID="133156">
+        <Name>
+          <ElementValue Type="Preferred">NM_000455.4(STK11):c.1189G&gt;T (p.Ala397Ser)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.1189G&gt;T" Accession="LRG_319t1" Type="HGVS, coding, LRG">LRG_319t1:c.1189G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1189G&gt;T" Accession="NM_000455" Version="4" Type="HGVS, coding, RefSeq">NM_000455.4:c.1189G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.42128G&gt;T" Accession="LRG_319" Type="HGVS, genomic, LRG">LRG_319:g.42128G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.42128G&gt;T" Accession="NG_007460" Version="2" Type="HGVS, genomic, RefSeqGene">NG_007460.2:g.42128G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.1226534G&gt;T" Accession="NC_000019" Version="10" Type="HGVS, genomic, top level" integerValue="38">NC_000019.10:g.1226534G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.1226533G&gt;T" Accession="NC_000019" Version="9" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000019.9:g.1226533G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.A397S:GCG&gt;TCG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala397Ser" Accession="LRG_319p1" Type="HGVS, protein">LRG_319p1:p.Ala397Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala397Ser" Accession="NP_000446" Version="1" Type="HGVS, protein, RefSeq">NP_000446.1:p.Ala397Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000455.4:c.1189G&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A397S</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>19p13.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="19" Accession="NC_000019.10" start="1226534" stop="1226534" display_start="1226534" display_stop="1226534" variantLength="1" referenceAllele="G" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="19" Accession="NC_000019.9" start="1226533" stop="1226533" display_start="1226533" display_stop="1226533" variantLength="1" referenceAllele="G" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">serine/threonine kinase 11</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">STK11</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-20" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=STK11</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-20" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=STK11</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="19" Accession="NC_000019.10" start="1205799" stop="1228435" display_start="1205799" display_stop="1228435" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="19" Accession="NC_000019.9" start="1205797" stop="1228433" display_start="1205797" display_stop="1228433" variantLength="22637" Strand="+" />
+          <XRef ID="6794" DB="Gene" />
+          <XRef Type="MIM" ID="602216" DB="OMIM" />
+          <XRef ID="HGNC:11389" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="587780008" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000455.4(STK11):c.1189G&gt;T (p.Ala397Ser)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="2024">
+      <Trait ID="5754" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Peutz-Jeghers syndrome</ElementValue>
+          <XRef ID="Peutz+Jeghers+syndrome/5695" DB="Genetic Alliance" />
+          <XRef ID="peutz-jeghers-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="54411001" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">PJS</ElementValue>
+          <XRef Type="MIM" ID="175200" DB="OMIM" />
+          <XRef ID="7378" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Peutz-Jeghers syndrome (PJS) is an autosomal dominant condition characterized by the association of gastrointestinal polyposis, mucocutaneous pigmentation, and cancer predisposition. Peutz-Jeghers-type hamartomatous polyps are most common in the small intestine (in order of prevalence: in the jejunum, ileum, and duodenum) but can also occur in the stomach, large bowel, and extraintestinal sites including the renal pelvis, bronchus, gall bladder, nasal passages, urinary bladder, and ureters. Gastrointestinal polyps can result in chronic bleeding and anemia and also cause recurrent obstruction and intussusception requiring repeated laparotomy and bowel resection. Mucocutaneous hyperpigmentation presents in childhood as dark blue to dark brown macules around the mouth, eyes, and nostrils, in the perianal area, and on the buccal mucosa. Hyperpigmented macules on the fingers are common. The macules may fade in puberty and adulthood. Individuals with Peutz-Jeghers syndrome are at increased risk for a wide variety of epithelial malignancies (colorectal, gastric, pancreatic, breast, and ovarian cancers). Females are at risk for sex cord tumors with annular tubules (SCTAT), a benign neoplasm of the ovaries, and adenoma malignum of the cervix, a rare aggressive cancer. Males occasionally develop large calcifying Sertoli cell tumors (LCST) of the testes, which secrete estrogen and can lead to gynecomastia, advanced skeletal age, and ultimately short stature, if untreated.</Attribute>
+          <XRef ID="NBK1266" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000321305" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324932" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326570" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501583" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501586" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505644" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508555" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508556" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509017" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510759" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514990" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519258" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519259" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520071" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520866" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520867" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521655" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530028" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530120" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552109" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552184" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552185" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552413" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adolescent</Attribute>
+          <XRef ID="2869" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="2869" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">peutz_jeghers_syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301443</ID>
+          <ID Source="BookShelf">NBK1266</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CAPS, 2013">
+          <ID Source="pmc">3585492</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C0031269" DB="MedGen" />
+        <XRef ID="2869" DB="Orphanet" />
+        <XRef Type="MIM" ID="175200" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="469637" SubmissionName="2015September">
+    <ClinVarSubmissionID localKey="NM_000455.4:c.1189G&gt;T|MedGen:C0031269" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000254543" Version="1" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-03">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+      <Comment>This sequence change replaces alanine with serine at codon 397 of the STK11 protein (p.Ala397Ser). The alanine residue is weakly conserved and there is a moderate physicochemical difference between alanine and serine. This variant has not been published in the literature and is not present in population databases. ClinVar contains an entry for this variant (RCV000115595). Algorithms developed to predict the effect of missense changes on protein structure and function (SIFT, PolyPhen-2, Align-GVGD) all suggest that this variant is likely to be tolerated, but these predictions have not been confirmed by published functional studies. In summary, this is a novel missense change that is not predicted to affect protein function or cause disease. However the evidence is insufficient at this time to prove that conclusively. It has been classified as a Variant of Uncertain Significance.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000455.4:c.1189G&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">STK11</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Peutz-Jeghers syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0031269" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

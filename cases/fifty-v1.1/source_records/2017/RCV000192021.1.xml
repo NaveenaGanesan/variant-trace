@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16880254">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_170707.3(LMNA):c.1868C&gt;G (p.Thr623Ser) AND Hutchinson-Gilford syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-05" DateLastUpdated="2016-12-16" ID="461303">
+    <ClinVarAccession Acc="RCV000192021" Version="1" Type="RCV" DateUpdated="2016-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-01-08">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="16011446">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="66869">
+      <Measure Type="single nucleotide variant" ID="77766">
+        <Name>
+          <ElementValue Type="Preferred">NM_170707.3(LMNA):c.1868C&gt;G (p.Thr623Ser)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.1778C&gt;G" Accession="NM_170708" Version="3" Type="HGVS, coding, RefSeq">NM_170708.3:c.1778C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1818+50C&gt;G" Accession="NM_001282626" Version="1" Type="HGVS, coding, RefSeq">NM_001282626.1:c.1818+50C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1868C&gt;G" Accession="NM_170707" Version="3" Type="HGVS, coding, RefSeq">NM_170707.3:c.1868C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.61085C&gt;G" Accession="LRG_254" Type="HGVS, genomic, LRG">LRG_254:g.61085C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.61085C&gt;G" Accession="NG_008692" Version="2" Type="HGVS, genomic, RefSeqGene">NG_008692.2:g.61085C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.156138657C&gt;G" Accession="NC_000001" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000001.11:g.156138657C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.156108448C&gt;G" Accession="NC_000001" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000001.10:g.156108448C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1868C&gt;G" Accession="NM_170707" Version="2" Type="HGVS, previous">NM_170707.2:c.1868C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr593Ser" Accession="LRG_254p3" Type="HGVS, protein">LRG_254p3:p.Thr593Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr623Ser" Accession="LRG_254p2" Type="HGVS, protein">LRG_254p2:p.Thr623Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr593Ser" Accession="NP_733822" Version="1" Type="HGVS, protein, RefSeq">NP_733822.1:p.Thr593Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr623Ser" Accession="NP_733821" Version="1" Type="HGVS, protein, RefSeq">NP_733821.1:p.Thr623Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_001282626.1:c.1818+50C&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_170707.3:c.1868C&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">T593S</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">T623S</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>1q22</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="156138657" stop="156138657" display_start="156138657" display_stop="156138657" variantLength="1" referenceAllele="C" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="156108448" stop="156108448" display_start="156108448" display_stop="156108448" variantLength="1" referenceAllele="C" alternateAllele="G" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">lamin A/C</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LMNA</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-18" Type="Haploinsufficiency">Some evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=LMNA</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-18" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=LMNA</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="156082546" stop="156140089" display_start="156082546" display_stop="156140089" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="156052368" stop="156109879" display_start="156052368" display_stop="156109879" variantLength="57512" Strand="+" />
+          <XRef ID="4000" DB="Gene" />
+          <XRef Type="MIM" ID="150330" DB="OMIM" />
+          <XRef ID="HGNC:6636" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="59267781" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_170707.3(LMNA):c.1868C&gt;G (p.Thr623Ser)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4008">
+      <Trait ID="1662" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hutchinson-Gilford syndrome</ElementValue>
+          <XRef ID="Progeria/5969" DB="Genetic Alliance" />
+          <XRef ID="238870004" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Progerin-producing progeroid laminopathy</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HGPS</ElementValue>
+          <XRef Type="MIM" ID="176670" DB="OMIM" />
+          <XRef ID="7467" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Hutchinson-Gilford progeria syndrome encompasses a spectrum of clinical features that typically develop in childhood and resemble some features of accelerated aging. Although signs and symptoms vary in age of onset and severity, they are remarkably consistent overall. Children with Hutchinson-Gilford progeria syndrome (HGPS) usually appear normal at birth. Profound failure to thrive occurs during the first year. Characteristic facies, with receding mandible, narrow nasal bridge and pointed nasal tip develop. During the first to third year the following usually become apparent: partial alopecia progressing to total alopecia, loss of subcutaneous fat, progressive joint contractures, bone changes, nail dystrophy, and abnormal tightness and/or small soft outpouchings of the skin over the abdomen and upper thighs, and delayed primary tooth eruption. Later findings include low-frequency conductive hearing loss, dental crowding, and partial lack of secondary tooth eruption. Additional findings present in some but not all affected individuals include photophobia, excessive ocular tearing, exposure keratitis, and Raynaud phenomenon. Motor and mental development is normal. Death occurs as a result of complications of severe atherosclerosis, either cardiac disease (myocardial infarction) or cerebrovascular disease (stroke), generally between ages six and 20 years. Average life span is approximately 14.6 years.</Attribute>
+          <XRef ID="NBK1121" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000282104" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000299768" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000319669" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523356" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528464" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Infancy</Attribute>
+          <XRef ID="740" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">&lt;1 / 1 000 000</Attribute>
+          <XRef ID="740" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">hutchinson_gilford_progeria</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301300</ID>
+          <ID Source="BookShelf">NBK1121</ID>
+        </Citation>
+        <XRef ID="C0033300" DB="MedGen" />
+        <XRef ID="740" DB="Orphanet" />
+        <XRef Type="MIM" ID="176670" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="351659" SubmissionName="epb42-spherocytosis_4-24-2014">
+    <ClinVarSubmissionID localKey="NM_170707.2:c.1868C&gt;G|OMIM:176670" submitter="GeneReviews" submitterDate="2015-01-08" />
+    <ClinVarAccession Acc="SCV000196628" Version="1" Type="SCV" OrgID="500062" DateUpdated="2016-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-01-08">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">15121795</ID>
+      </Citation>
+      <Citation>
+        <URL>http://www.ncbi.nlm.nih.gov/books/NBK1121/</URL>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NP_733821.1:p.Thr623Ser</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_170707.2:c.1868C&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">LMNA</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Progerin-producing progeroid laminopathy</ElementValue>
+        </Name>
+        <XRef DB="OMIM" ID="176670" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

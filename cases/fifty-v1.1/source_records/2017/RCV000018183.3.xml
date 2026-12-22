@@ -1,0 +1,642 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16352495">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000244.3(MEN1):c.1267G&gt;A (p.Asp423Asn) AND Multiple endocrine neoplasia, type 1</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2016-12-07" ID="75686">
+    <ClinVarAccession Acc="RCV000018183" Version="3" Type="RCV" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-03-10">
+      <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15613309">
+        <Attribute Type="Description">In affected members of 2 families with MEN1 (131100), Turner et al. (2002) found a heterozygous G-to-A transition at nucleotide 7262 in exon 9 of the MEN1 gene, resulting in an asp418-to-asn (D418N) amino acid change.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">12050235</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>6</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15613530">
+        <Attribute integerValue="6" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15613531">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+      <ObservedData ID="15613531">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="16703">
+      <Measure Type="single nucleotide variant" ID="31742">
+        <Name>
+          <ElementValue Type="Preferred">NM_000244.3(MEN1):c.1267G&gt;A (p.Asp423Asn)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.1252G&gt;A" Accession="LRG_509t2" Type="HGVS, coding, LRG">LRG_509t2:c.1252G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1267G&gt;A" Accession="LRG_509t1" Type="HGVS, coding, LRG">LRG_509t1:c.1267G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1252G&gt;A" Accession="NM_130799" Version="2" Type="HGVS, coding, RefSeq">NM_130799.2:c.1252G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1267G&gt;A" Accession="NM_000244" Version="3" Type="HGVS, coding, RefSeq">NM_000244.3:c.1267G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.11163G&gt;A" Accession="LRG_509" Type="HGVS, genomic, LRG">LRG_509:g.11163G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.11163G&gt;A" Accession="NG_008929" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008929.1:g.11163G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.64805132C&gt;T" Accession="NC_000011" Version="10" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.64805132C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.64572604C&gt;T" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.64572604C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asp418Asn" Accession="LRG_509p2" Type="HGVS, protein">LRG_509p2:p.Asp418Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asp423Asn" Accession="LRG_509p1" Type="HGVS, protein">LRG_509p1:p.Asp423Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asp423Asn" Accession="O00255" Type="HGVS, protein">O00255:p.Asp423Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asp418Asn" Accession="NP_570711" Version="1" Type="HGVS, protein, RefSeq">NP_570711.1:p.Asp418Asn</Attribute>
+          <XRef Type="rs" ID="104894264" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asp423Asn" Accession="NP_000235" Version="2" Type="HGVS, protein, RefSeq">NP_000235.2:p.Asp423Asn</Attribute>
+          <XRef Type="rs" ID="104894264" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000244.3:c.1267G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">D418N</Attribute>
+          <XRef Type="Allelic variant" ID="613733.0027" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">D423N</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ASP418ASN</Attribute>
+          <XRef Type="Allelic variant" ID="613733.0027" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>11q13.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="64805132" stop="64805132" display_start="64805132" display_stop="64805132" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="64572604" stop="64572604" display_start="64572604" display_stop="64572604" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">menin 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MEN1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-16" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=MEN1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-16" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=MEN1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="64803514" stop="64811294" display_start="64803514" display_stop="64811294" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="64570985" stop="64578765" display_start="64570985" display_stop="64578765" variantLength="7781" Strand="-" />
+          <XRef ID="4221" DB="Gene" />
+          <XRef Type="MIM" ID="613733" DB="OMIM" />
+          <XRef ID="HGNC:7010" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">12050235</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9215689</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9241276</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9463336</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9709921</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12652570</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17766710</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15044367</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11303512</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16430712</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10762295</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9683585</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12112656</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15254225</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14985373</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10730900</ID>
+        </Citation>
+        <XRef ID="O00255#VAR_005461" DB="UniProtKB" />
+        <XRef Type="Allelic variant" ID="613733.0027" DB="OMIM" />
+        <XRef Type="rs" ID="104894264" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000244.3(MEN1):c.1267G&gt;A (p.Asp423Asn)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="5472">
+      <Trait ID="12656" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Multiple endocrine neoplasia, type 1</ElementValue>
+          <XRef ID="Multiple+endocrine+neoplasia+type+1/4955" DB="Genetic Alliance" />
+          <XRef ID="30664006" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MEA I</ElementValue>
+          <XRef Type="MIM" ID="131100" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">MEN I</ElementValue>
+          <XRef Type="MIM" ID="131100" DB="OMIM" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">MEN1</ElementValue>
+          <XRef Type="MIM" ID="131100" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Multiple endocrine neoplasia type 1 (MEN1) syndrome includes varying combinations of more than 20 endocrine and non-endocrine tumors. Endocrine tumors become evident by overproduction of hormones by the tumor or by growth of the tumor itself. Parathyroid tumors are the main MEN1-associated endocrinopathy; onset in 90% of individuals is between ages 20 and 25 years with hypercalcemia evident by age 50 years; hypercalcemia causes lethargy, depression, confusion, anorexia, constipation, nausea, vomiting, diuresis, dehydration, hypercalciuria, kidney stones, increased bone resorption/fracture risk, hypertension, and shortened QT interval. Pituitary tumors include prolactinoma (the most common) which manifests as oligomenorrhea/amenorrhea and galactorrhea in females and sexual dysfunction in males. Well-differentiated endocrine tumors of the gastro-entero-pancreatic (GEP) tract can manifest as Zollinger-Ellison syndrome (gastrinoma); hypoglycemia (insulinoma); hyperglycemia, anorexia, glossitis, anemia, diarrhea, venous thrombosis, and skin rash (glucagonoma); and watery diarrhea, hypokalemia, and achlorhydria syndrome (vasoactive intestinal peptide [VIP]-secreting tumor). Carcinoid tumors are non-hormone-secreting and can manifest as a large mass after age 50 years. Adrenocortical tumors can be associated with primary hypercortisolism or hyperaldosteronism. Non-endocrine tumors include facial angiofibromas, collagenomas, lipomas, meningiomas, ependymomas, and leiomyomas.</Attribute>
+          <XRef ID="NBK1538" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000210152" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000260601" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000320844" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323274" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323825" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325021" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500272" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500526" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501432" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501487" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509692" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511654" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522253" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528057" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528911" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528912" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530118" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">All ages</Attribute>
+          <XRef ID="652" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="652" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">multiple_endocrine_neoplasia_1</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301710</ID>
+          <ID Source="BookShelf">NBK1538</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="ASCO, 2010">
+          <ID Source="PubMed">20065170</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Brandi et al., 2001">
+          <ID Source="PubMed">11739416</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Thakker et al., 2012">
+          <ID Source="PubMed">22723327</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C0025267" DB="MedGen" />
+        <XRef ID="652" DB="Orphanet" />
+        <XRef Type="MIM" ID="131100" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="38462">
+    <ClinVarSubmissionID localKey="613733.0027_MULTIPLE ENDOCRINE NEOPLASIA, TYPE I" submitter="OMIM" submitterDate="2012-11-28" title="MEN1, ASP418ASN _MULTIPLE ENDOCRINE NEOPLASIA, TYPE I" />
+    <ClinVarAccession Acc="SCV000038462" Version="1" Type="SCV" OrgID="3" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2002-06-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="613733.0027" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In affected members of 2 families with MEN1 (131100), Turner et al. (2002) found a heterozygous G-to-A transition at nucleotide 7262 in exon 9 of the MEN1 gene, resulting in an asp418-to-asn (D418N) amino acid change.</Attribute>
+        <Citation>
+          <ID Source="PubMed">12050235</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="131100" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">MEN1, ASP418ASN</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">ASP418ASN</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MEN1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="613733.0027" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">MULTIPLE ENDOCRINE NEOPLASIA, TYPE I</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="57012">
+    <ClinVarSubmissionID localKey="MEN1_1267G_A_080311" submitter="LabCorp" title="MEN1:c.1267G&gt;A and Multiple Endocrine Neoplasia Type 1" />
+    <ClinVarAccession Acc="SCV000052862" Version="1" Type="SCV" OrgID="500026" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>pathogenic</Description>
+    </ClinicalSignificance>
+    <CustomAssertionScore Type="QOD" Value="-3" />
+    <CustomAssertionScore Type="aFXN" Value="NA" />
+    <CustomAssertionScore Type="pFXN" Value="-1" />
+    <CustomAssertionScore Type="pbGP" Value="NA" />
+    <CustomAssertionScore Type="tbGP" Value="-3" />
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal dominant</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/pttb9itm/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">9709921</ID>
+        </Citation>
+        <Comment>The variant was detected in a patient diagnosed with MEN1; controls not tested.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">12112656</ID>
+        </Citation>
+        <Comment>The variant was detected in a family diagnosed with MEN1; unknown if detected in controls.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>2</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+        <Citation Type="general">
+          <ID Source="PubMed">12050235</ID>
+        </Citation>
+        <Comment>The variant was detected in 2 MEN1 patients; no detected in controls (see pbGP).</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">12652570</ID>
+        </Citation>
+        <Comment>The variant was detected in a MEN1 patient; unknown if detected in controls.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+        <Citation Type="general">
+          <ID Source="PubMed">10762295</ID>
+        </Citation>
+        <Comment>The variant was detected in a sporadic MEN1 case; controls not tested.</Comment>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+      <Co-occurrenceSet>
+        <Zygosity>SingleHeterozygote</Zygosity>
+        <AlleleDescSet>
+          <Name>MEN1:c.1636A&gt;G</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEN1:c.1314T&gt;C</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <AlleleDescSet>
+          <Name>MEN1:c.1269C&gt;T</Name>
+          <Zygosity>Homozygote</Zygosity>
+        </AlleleDescSet>
+        <Count>1</Count>
+      </Co-occurrenceSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000244.3:c.1267G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">p.Asp423Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense mutation</Attribute>
+          <XRef DB="Sequence Ontology" ID="SO:0001783" />
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MEN1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">9463336</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12652570</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9215689</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17766710</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15044367</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11303512</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16430712</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9241276</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10762295</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12050235</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9683585</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12112656</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9709921</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15254225</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14985373</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10730900</ID>
+        </Citation>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Multiple Endocrine Neoplasia Type 1</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">MEN1</ElementValue>
+        </Symbol>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="546518" SubmissionName="2016June">
+    <ClinVarSubmissionID localKey="NM_130799.2:c.1252G&gt;A|MedGen:C0025267" submittedAssembly="GRCh37" submitter="Invitae" submitterDate="2016-06-10" />
+    <ClinVarAccession Acc="SCV000291276" Version="1" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-03-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Comment>This sequence change replaces aspartic acid with asparagine at codon 418 of the MEN1 protein (p.Asp418Asn). The aspartic acid residue is highly conserved and there is a small physicochemical difference between aspartic acid and asparagine. This variant is not present in population databases (ExAC no frequency). This variant has been reported to segregate with multiple endocrine neoplasia type 1 (MEN1) in several families (PMID: 11303512, 11836268, 17766710) and has been described as a recurrent mutation in individuals affected with MEN1 (PMID: 12050235, 12652570, 12112656, 10762295, 9463336). Experimental studies have shown that this missense change results in an unstable protein that is rapidly degraded by the ubiquitin-proteasome pathway (PMID: 15254225, 21819486). For these reasons, this variant has been classified as Pathogenic.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_130799.2:c.1252G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MEN1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0025267" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

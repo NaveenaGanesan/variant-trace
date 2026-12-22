@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9582809">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000719.6(CACNA1C):c.3343G&gt;A (p.Glu1115Lys) AND Brugada syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-10-21" DateLastUpdated="2015-12-05" ID="151940">
+    <ClinVarAccession Acc="RCV000058287" Version="2" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9023541">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="67554">
+      <Measure Type="single nucleotide variant" ID="78450">
+        <Name>
+          <ElementValue Type="Preferred">NM_000719.6(CACNA1C):c.3343G&gt;A (p.Glu1115Lys)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.3343G&gt;A">LRG_334t1:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.3343G&gt;A">LRG_334t3:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.3343G&gt;A">LRG_334t4:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.3403G&gt;A">LRG_334t2:c.3403G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.3343G&gt;A">NM_000719.6:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.3343G&gt;A">NM_001129830.2:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.3343G&gt;A">NM_001129840.1:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.3403G&gt;A">NM_001129827.1:c.3403G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.641332G&gt;A">LRG_334:g.641332G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.641332G&gt;A">NG_008801.2:g.641332G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.2607117G&gt;A" integerValue="38">NC_000012.12:g.2607117G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.2716283G&gt;A" integerValue="37">NC_000012.11:g.2716283G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Glu1115Lys">LRG_334p1:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Glu1115Lys">LRG_334p3:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Glu1115Lys">LRG_334p4:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Glu1135Lys">LRG_334p2:p.Glu1135Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Glu1115Lys">NP_000710.5:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Glu1115Lys">NP_001123302.2:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Glu1115Lys">NP_001123312.1:p.Glu1115Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Glu1135Lys">NP_001123299.1:p.Glu1135Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000719.6:c.3343G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E1115K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E1135K</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>12p13.33</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="2607117" stop="2607117" display_start="2607117" display_stop="2607117" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="2716283" stop="2716283" display_start="2716283" display_stop="2716283" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">calcium channel, voltage-dependent, L type, alpha 1C subunit</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">CACNA1C</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2011-11-17" Type="Haploinsufficiency">Some evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=CACNA1C</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2011-11-17" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=CACNA1C</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="1970785" stop="2697948" display_start="1970785" display_stop="2697948" variantLength="727164" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="2162415" stop="2807114" display_start="2162415" display_stop="2807114" variantLength="644700" Strand="+" />
+          <XRef ID="775" DB="Gene" />
+          <XRef Type="MIM" ID="114205" DB="OMIM" />
+          <XRef ID="HGNC:1390" DB="HGNC" />
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">20817017</ID>
+        </Citation>
+        <XRef Type="rs" ID="199473391" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000719.6(CACNA1C):c.3343G&gt;A (p.Glu1115Lys)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9317">
+      <Trait ID="16748" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Brugada syndrome</ElementValue>
+          <XRef ID="Brugada+Syndrome/982" DB="Genetic Alliance" />
+          <XRef ID="brugada-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="1030" DB="Office of Rare Diseases" />
+          <XRef ID="418818005" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sudden unexplained nocturnal death syndrome</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">SUNDS</ElementValue>
+          <XRef Type="MIM" ID="601144" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Brugada syndrome is characterized by cardiac conduction abnormalities (ST-segment abnormalities in leads V1-V3 on ECG and a high risk for ventricular arrhythmias) that can result in sudden death. Brugada syndrome presents primarily during adulthood; although age at diagnosis ranges from two days to 85 years. The mean age of sudden death is approximately 40 years. Clinical presentations may also include sudden infant death syndrome (SIDS; death of a child during the first year of life without an identifiable cause) and the sudden unexpected nocturnal death syndrome (SUNDS), a typical presentation in individuals from Southeast Asia. Other conduction defects can include first-degree AV block, intraventricular conduction delay, right bundle branch block, and sick sinus syndrome.</Attribute>
+          <XRef ID="NBK1517" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000327662" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327665" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500682" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502993" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000506167" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508974" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511116" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511405" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515873" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519267" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519269" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519387" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519389" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520446" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520480" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520487" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522197" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522198" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522257" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523351" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525920" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525923" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528359" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528536" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="OMIM phenotypic series" integerValue="601144">PS601144</Attribute>
+          <XRef Type="Phenotypic series" ID="PS601144" DB="OMIM" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301690</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AHRQ, 2013">
+          <ID Source="BookShelf">NBK248310</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="HRS/EHRA/APHRS, 2013">
+          <ID Source="PubMed">23994779</ID>
+        </Citation>
+        <XRef ID="C1142166" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="150103" SubmissionName="LQT_201201">
+    <ClinVarSubmissionID localKey="LRG_334t1:c.3343G&gt;A|MedGen:C1142166" submitter="Cardiovascular Biomedical Research Unit Royal Brompton &amp; Harefield NHS Foundation Trust" submitterDate="2014-02-25" />
+    <ClinVarAccession Acc="SCV000089807" Version="2" Type="SCV" OrgID="500163" DateUpdated="2015-06-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">20817017</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">LRG_334t1:c.3343G&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Brugada syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C1142166" Type="CUI" />
+      </Trait>
+    </TraitSet>
+    <Comment>Brugada syndrome</Comment>
+  </ClinVarAssertion>
+</ClinVarSet>
+

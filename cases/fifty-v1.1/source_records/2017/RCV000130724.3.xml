@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15898736">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_001042492.2(NF1):c.1933A&gt;G (p.Met645Val) AND Hereditary cancer-predisposing syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2014-08-05" DateLastUpdated="2016-12-06" ID="308068">
+    <ClinVarAccession Acc="RCV000130724" Version="3" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-03-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15338843">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="134880">
+      <Measure Type="single nucleotide variant" ID="138619">
+        <Name>
+          <ElementValue Type="Preferred">NM_001042492.2(NF1):c.1933A&gt;G (p.Met645Val)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00115(G)</Attribute>
+          <XRef DB="dbSNP" ID="146051850" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs146051850" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0058(G)</Attribute>
+          <XRef DB="dbSNP" ID="146051850" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1933A&gt;G" Accession="LRG_214t1" Type="HGVS, coding, LRG">LRG_214t1:c.1933A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1933A&gt;G" Accession="LRG_214t2" Type="HGVS, coding, LRG">LRG_214t2:c.1933A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1933A&gt;G" Accession="NM_000267" Version="3" Type="HGVS, coding, RefSeq">NM_000267.3:c.1933A&gt;G</Attribute>
+          <XRef ID="101663" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1933A&gt;G" Accession="NM_001042492" Version="2" Type="HGVS, coding, RefSeq">NM_001042492.2:c.1933A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.135206A&gt;G" Accession="LRG_214" Type="HGVS, genomic, LRG">LRG_214:g.135206A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.135206A&gt;G" Accession="NG_009018" Version="1" Type="HGVS, genomic, RefSeqGene">NG_009018.1:g.135206A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.31225182A&gt;G" Accession="NC_000017" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000017.11:g.31225182A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.29552200A&gt;G" Accession="NC_000017" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000017.10:g.29552200A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.M645V</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Met645Val" Accession="LRG_214p1" Type="HGVS, protein">LRG_214p1:p.Met645Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Met645Val" Accession="LRG_214p2" Type="HGVS, protein">LRG_214p2:p.Met645Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Met645Val" Accession="NP_000258" Version="1" Type="HGVS, protein, RefSeq">NP_000258.1:p.Met645Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Met645Val" Accession="NP_001035957" Version="1" Type="HGVS, protein, RefSeq">NP_001035957.1:p.Met645Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001042492.2:c.1933A&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">M645V</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>17q11.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="31225182" stop="31225182" display_start="31225182" display_stop="31225182" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="29552200" stop="29552200" display_start="29552200" display_stop="29552200" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">neurofibromin 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">NF1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-12" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=NF1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-12" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=NF1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="31094927" stop="31377677" display_start="31094927" display_stop="31377677" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="29421944" stop="29704694" display_start="29421944" display_stop="29704694" variantLength="282751" Strand="+" />
+          <XRef ID="4763" DB="Gene" />
+          <XRef Type="MIM" ID="613113" DB="OMIM" />
+          <XRef ID="HGNC:7765" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="146051850" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_001042492.2(NF1):c.1933A&gt;G (p.Met645Val)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13598">
+      <Trait ID="18746" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+          <XRef ID="699346009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+          <XRef ID="D009386" DB="MeSH" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Tumor predisposition</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cancer predisposition</ElementValue>
+          <XRef ID="Hereditary+Cancer/3345" DB="Genetic Alliance" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000320688" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525919" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552302" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="IARC, 2008">
+          <ID Source="pmc">3075918</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0027672" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="304126">
+    <ClinVarSubmissionID localKey="a68307" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Ambry Genetics" submitterDate="2016-06-24" />
+    <ClinVarAccession Acc="SCV000185611" Version="3" Type="SCV" OrgID="61756" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-03-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Ambry Genetics" ID="a68307" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Ambry Autosomal Dominant and X-Linked criteria (10/2015)</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/aH4uL7vL/mid-7377_ambry_classification_scheme_oct_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001042492.2:c.1933A&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">NF1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0027672" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

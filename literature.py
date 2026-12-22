@@ -17,11 +17,11 @@ def retrieve(directory, cache, metadata_path=None):
     records = [(str(year), r) for year in (2016, 2017)
                for r in load_records(directory / f"{year}.jsonl").values()]
     identifiers = sorted(set().union(*(pmids(r) for _, r in records)), key=int)
-    if not identifiers or len(identifiers) > 100:
-        raise ValueError("retrieval supports 1–100 PMIDs per development dataset")
+    if not identifiers or len(identifiers) > 1000:
+        raise ValueError("retrieval supports 1–1000 PMIDs per dataset")
     query = "SRC:MED AND (" + " OR ".join(f"EXT_ID:{p}" for p in identifiers) + ")"
     url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + urllib.parse.urlencode(
-        {"query": query, "format": "json", "resultType": "core", "pageSize": 100})
+        {"query": query, "format": "json", "resultType": "core", "pageSize": 1000})
     with urllib.request.urlopen(url, timeout=60) as response:
         raw = response.read()
     payload = json.loads(raw)

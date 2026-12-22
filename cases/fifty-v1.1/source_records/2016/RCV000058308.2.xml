@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9582830">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000891.2(KCNJ2):c.301T&gt;C (p.Cys101Arg) AND Ventricular tachycardia</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-10-21" DateLastUpdated="2015-12-05" ID="151961">
+    <ClinVarAccession Acc="RCV000058308" Version="2" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9022588">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="67570">
+      <Measure Type="single nucleotide variant" ID="78466">
+        <Name>
+          <ElementValue Type="Preferred">NM_000891.2(KCNJ2):c.301T&gt;C (p.Cys101Arg)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.301T&gt;C">LRG_328t1:c.301T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.301T&gt;C">NM_000891.2:c.301T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.10806T&gt;C">LRG_328:g.10806T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.10806T&gt;C">NG_008798.1:g.10806T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.70175340T&gt;C" integerValue="38">NC_000017.11:g.70175340T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.68171481T&gt;C" integerValue="37">NC_000017.10:g.68171481T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Cys101Arg">LRG_328p1:p.Cys101Arg</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Cys101Arg">NP_000882.1:p.Cys101Arg</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000891.2:c.301T&gt;C" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">C101R</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>17q24.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="70175340" stop="70175340" display_start="70175340" display_stop="70175340" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="68171481" stop="68171481" display_start="68171481" display_stop="68171481" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">potassium channel, inwardly rectifying subfamily J, member 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">KCNJ2</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="70168615" stop="70180043" display_start="70168615" display_stop="70180043" variantLength="10510" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="68165675" stop="68176184" display_start="68165675" display_stop="68176184" variantLength="10510" Strand="+" />
+          <XRef ID="3759" DB="Gene" />
+          <XRef Type="MIM" ID="600681" DB="OMIM" />
+          <XRef ID="HGNC:6263" DB="HGNC" />
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">15851159</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15911703</ID>
+        </Citation>
+        <XRef Type="rs" ID="199473374" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000891.2(KCNJ2):c.301T&gt;C (p.Cys101Arg)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Finding" ID="13756">
+      <Trait ID="24605" Type="Finding">
+        <Name>
+          <ElementValue Type="Preferred">Ventricular tachycardia</ElementValue>
+          <XRef ID="EFO_0005306" DB="EFO" />
+          <XRef ID="HP:0004756" DB="Human Phenotype Ontology" />
+          <XRef ID="25569003" DB="SNOMED CT" />
+        </Name>
+        <XRef ID="EFO_0005306" DB="EFO" />
+        <XRef ID="C2108113" DB="MedGen" />
+        <XRef Type="primary" ID="HP:0004756" DB="Human Phenotype Ontology" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="150124" SubmissionName="LQT_201201">
+    <ClinVarSubmissionID localKey="LRG_328t1:c.301T&gt;C|MedGen:C0042514" submitter="Cardiovascular Biomedical Research Unit Royal Brompton &amp; Harefield NHS Foundation Trust" submitterDate="2014-02-25" />
+    <ClinVarAccession Acc="SCV000089828" Version="2" Type="SCV" OrgID="500163" DateUpdated="2015-06-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">15851159</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">15911703</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity />
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">LRG_328t1:c.301T&gt;C</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Ventricular tachycardia</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0042514" Type="CUI" />
+      </Trait>
+    </TraitSet>
+    <Comment>Ventricular tachycardia</Comment>
+  </ClinVarAssertion>
+</ClinVarSet>
+

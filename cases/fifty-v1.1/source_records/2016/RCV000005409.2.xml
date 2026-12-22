@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9536916">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000368.4(TSC1):c.2194C&gt;T (p.His732Tyr) AND FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2015-12-05" ID="62912">
+    <ClinVarAccession Acc="RCV000005409" Version="2" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2002-07-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="8971786">
+        <Attribute Type="Description">Becker et al. (2002) showed that an amino acid change in residue 732 of hamartin from histidine to tyrosine (H732Y) was present in 14 of 40 (35%) cases of focal cortical dysplasia of the Taylor balloon cell type (see 607341) as compared with 2 of 200 (1%) controls. The change was produced by a C-to-T transition at nucleotide 2415 in exon 17 of the TSC1 gene. Exon 17 was the site of a number of other polymorphisms associated with focal cortical dysplasia, as were exons 14 and 22. The H732Y mutation had been previously observed at low frequencies in tuberous sclerosis (191100) and in unaffected individuals (Jones et al., 1997; van Slegtenhorst et al., 1999). Becker et al. (2002) interpreted the change and others as germline polymorphisms that predispose toward the cerebral lesion when combined with LOH in the other allele. The H732T substitution is located in a region of the hamartin protein involved in the interaction domain with tuberin, the product of the TSC2 gene (191092).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">10227394</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12112044</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9328481</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="5103">
+      <Measure Type="single nucleotide variant" ID="20142">
+        <Name>
+          <ElementValue Type="Preferred">NM_000368.4(TSC1):c.2194C&gt;T (p.His732Tyr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.002691065662</Attribute>
+          <XRef DB="dbSNP" ID="118203657" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0014(A)</Attribute>
+          <XRef DB="dbSNP" ID="118203657" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.2194C&gt;T">LRG_486t1:c.2194C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.2194C&gt;T">NM_000368.4:c.2194C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.45969C&gt;T">LRG_486:g.45969C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.45969C&gt;T">NG_012386.1:g.45969C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.132903665G&gt;A" integerValue="38">NC_000009.12:g.132903665G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.135779052G&gt;A" integerValue="37">NC_000009.11:g.135779052G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, non-validated">p.(His732Tyr)</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, previous" Change="c.2194C&gt;T">NM_000368.3:c.2194C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.H732Y:CAT&gt;TAT</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.H732Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.His732Tyr">LRG_486p1:p.His732Tyr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.His732Tyr">NP_000359.1:p.His732Tyr</Attribute>
+          <XRef Type="rs" ID="118203657" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">Exon 17</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000368.4:Ex17</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000368.4:c.2194C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">H732Y</Attribute>
+          <XRef Type="Allelic variant" ID="605284.0007" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">HIS732TYR</Attribute>
+          <XRef Type="Allelic variant" ID="605284.0007" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>9q34.13</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="132903665" stop="132903665" display_start="132903665" display_stop="132903665" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="135779052" stop="135779052" display_start="135779052" display_stop="135779052" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">tuberous sclerosis 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">TSC1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-04-19" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-04-19" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="132891347" stop="132945369" display_start="132891347" display_stop="132945369" variantLength="53360" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="135766734" stop="135820019" display_start="135766734" display_stop="135820019" variantLength="53286" Strand="-" />
+          <XRef ID="7248" DB="Gene" />
+          <XRef Type="MIM" ID="605284" DB="OMIM" />
+          <XRef ID="HGNC:12362" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">10227394</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9328481</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9863590</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">10533067</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16114042</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9924605</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">21309039</ID>
+        </Citation>
+        <XRef ID="TSC1_00144" DB="Tuberous sclerosis database (TSC1)" />
+        <XRef Type="Allelic variant" ID="605284.0007" DB="OMIM" />
+        <XRef Type="rs" ID="118203657" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000368.4(TSC1):c.2194C&gt;T (p.His732Tyr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1413">
+      <Trait ID="10135" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB</ElementValue>
+          <XRef Type="Allelic variant" ID="605284.0007" DB="OMIM" />
+          <XRef ID="607341" DB="OMIM" />
+        </Name>
+        <XRef ID="C1846389" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="25591">
+    <ClinVarSubmissionID localKey="605284.0007_FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB" submitter="OMIM" submitterDate="2012-11-05" title="TSC1, HIS732TYR_FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB" />
+    <ClinVarAccession Acc="SCV000025591" Version="1" Type="SCV" OrgID="3" DateUpdated="2015-10-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2002-07-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="605284.0007" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">Becker et al. (2002) showed that an amino acid change in residue 732 of hamartin from histidine to tyrosine (H732Y) was present in 14 of 40 (35%) cases of focal cortical dysplasia of the Taylor balloon cell type (see 607341) as compared with 2 of 200 (1%) controls. The change was produced by a C-to-T transition at nucleotide 2415 in exon 17 of the TSC1 gene. Exon 17 was the site of a number of other polymorphisms associated with focal cortical dysplasia, as were exons 14 and 22. The H732Y mutation had been previously observed at low frequencies in tuberous sclerosis (191100) and in unaffected individuals (Jones et al., 1997; van Slegtenhorst et al., 1999). Becker et al. (2002) interpreted the change and others as germline polymorphisms that predispose toward the cerebral lesion when combined with LOH in the other allele. The H732T substitution is located in a region of the hamartin protein involved in the interaction domain with tuberin, the product of the TSC2 gene (191092).</Attribute>
+        <Citation>
+          <ID Source="PubMed">12112044</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">9328481</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">10227394</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="607341" Type="MIM" />
+        <XRef DB="OMIM" ID="191100" Type="MIM" />
+        <XRef DB="OMIM" ID="191092" Type="MIM" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">TSC1, HIS732TYR</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">HIS732TYR</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">TSC1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="605284.0007" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">FOCAL CORTICAL DYSPLASIA OF TAYLOR, TYPE IIB</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,306 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000161087",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Conflicting interpretations of pathogenicity",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate reflected one GeneDx pathogenic SCV, evaluated on 2014-07-30. GeneDx attributed L89P to prior VHL syndrome reports, computational prediction and absence from approximately 6,300 ESP samples. These are submitter claims, not independently verified findings.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is stable: both snapshots describe VHL c.266T>C (p.Leu89Pro), variation 182979, allele 180117, for hereditary cancer-predisposing syndrome (MedGen:C0027672).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The RCV aggregate changed to conflicting interpretations. The later snapshot adds Ambry SCV000276228, likely pathogenic, alongside GeneDx SCV000211822, still pathogenic. This documents a confidence difference within the pathogenic direction, rather than an opposing biological interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    },
+    {
+      "text": "GeneDx advanced from version 1 to 2 and its update date changed, but its classification, evaluation date and narrative remained unchanged. No substantive reinterpretation is documented in that SCV.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    },
+    {
+      "text": "Ambry's evaluation date is 2015-06-02 and submission update date is 2016-10-05; the later RCV update is 2016-12-06. These dates describe assessment and record maintenance, not research publication. Neither snapshot lists PubMed IDs; no newly listed paper or genuinely new research is established.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No supplied rationale contradicts the older biological basis. Ambry supplies no comments or descriptions, so its lower confidence cannot be explained. The aggregate conflict label alone does not demonstrate evidence against GeneDx's interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The narrative names historical association and computational studies but supplies no retrievable PMID mapping. Their variant-specific observations, segregation and evidentiary strength cannot be verified here. Rarity and prediction alone do not establish pathogenicity; the supplied narrative does not permit independent assessment of the combined evidence.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected evidence, there is no specific new observation or reinterpretation materially challenging or strengthening the older basis. GeneDx's rationale is repeated and Ambry's new likely-pathogenic assertion provides no biological increment. Experts should reconcile the aggregate conflict terminology with the SCV confidence difference and inspect underlying case evidence if undertaking a full appraisal; this record comparison does not itself supply a biological reason for re-review.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "Underlying assertions cannot be fully appraised: GeneDx's cited observations are available only as an attributed summary, and Ambry supplies no rationale. These material gaps limit source appraisal but do not prevent the scoped no-clear-reason decision for the documented changes.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "Alert because the RCV aggregate classification changed from pathogenic to conflicting interpretations, even though the listed SCVs differ only between pathogenic and likely pathogenic. Identity remains stable; the alert does not establish biological disagreement.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Primary evidence behind GeneDx's author-year references, including variant-specific case observations and any segregation data.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain verified bibliographic mappings and relevant primary-source details for the named reports before independently appraising their support.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        }
+      ]
+    },
+    {
+      "item": "Ambry's rationale and underlying evidence for likely pathogenic classification.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the submission rationale and evidence details to explain the confidence difference and assess whether any observations add materially to GeneDx's basis.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": []
+}

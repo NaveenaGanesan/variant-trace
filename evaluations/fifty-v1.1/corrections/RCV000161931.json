@@ -1,0 +1,264 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000161931",
+  "previous_classification": "Uncertain significance",
+  "later_classification": "Likely benign",
+  "previous_assessment": [
+    {
+      "text": "The snapshots identify the same PTCH1 c.2680G>A (p.Asp894Asn) variant and Gorlin syndrome condition; no identity change is apparent.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate and its sole Invitae submission, SCV000211915.1, were uncertain significance, with no assertion criteria provided. The submission contains no explanatory comments, and its description is 'not provided'; the older biological basis cannot be reconstructed.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The existing Invitae SCV advanced from version 1 to 2 and changed from uncertain significance to likely benign; the RCV aggregate followed that change. This is a revised submission, not an additional submitter.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "Review status changed from no assertion criteria provided to criteria provided, single submitter. Nevertheless, the later supplied submission still gives no rationale, observations, or criteria application.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        }
+      ]
+    },
+    {
+      "text": "Evaluation dates changed from 2015-02-18 to 2015-11-10. The later SCV update is dated 2016-10-29 and the RCV update 2016-12-27; these administrative dates do not establish when biological evidence arose.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        }
+      ]
+    },
+    {
+      "text": "Neither snapshot lists variant-level or submission-level PubMed citations. Their citation union is empty, so there are no papers to retrieve and no documented newly listed citations or new research to appraise.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "There is no contemporaneous submitter disagreement within either supplied snapshot: each contains one Invitae SCV. The temporal shift toward likely benign is documented, but no biological finding supporting or challenging either interpretation is supplied.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The supplied material cannot distinguish new observations, reinterpretation of existing evidence, or an administrative correction as the cause of the change. The later criteria-provided status alone does not explain the biological basis.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "review_need": "cannot_determine",
+  "review_need_rationale": [
+    {
+      "text": "The classification change is unexplained, and the missing submitter rationale blocks expert-review triage. Experts should obtain the evidence supporting both assessments and inspect which observations or criteria changed, including any population, segregation, clinical, or functional evidence actually used. No such evidence categories are documented here.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The records establish identity and assertion history but do not permit appraisal of the evidence behind either assertion: explanatory comments and citations are absent and descriptions are not provided.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification changed from uncertain significance to likely benign, corroborated by the same change in the existing SCV. This independently meets the classification-change alert criterion.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Invitae's original assessment basis and the rationale and supporting evidence for its revised likely-benign assessment.",
+      "effect": "blocks_review_decision",
+      "next_action": "Request the archived evidence summaries and applied criteria for SCV000211915 versions 1 and 2, with an explanation of the change; then assess whether the documented increment materially challenges or strengthens the older basis.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": []
+}

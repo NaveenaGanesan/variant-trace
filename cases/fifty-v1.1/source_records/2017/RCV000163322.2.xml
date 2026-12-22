@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15926477">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000368.4(TSC1):c.1079C&gt;A (p.Thr360Asn) AND Hereditary cancer-predisposing syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-03-23" DateLastUpdated="2016-12-06" ID="390381">
+    <ClinVarAccession Acc="RCV000163322" Version="2" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-07-09">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15361832">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="41687">
+      <Measure Type="single nucleotide variant" ID="50126">
+        <Name>
+          <ElementValue Type="Preferred">NM_000368.4(TSC1):c.1079C&gt;A (p.Thr360Asn)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.000461325542</Attribute>
+          <XRef DB="dbSNP" ID="118203493" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00056(T)</Attribute>
+          <XRef DB="dbSNP" ID="118203493" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs118203493" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1079C&gt;A" Accession="LRG_486t1" Type="HGVS, coding, LRG">LRG_486t1:c.1079C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1079C&gt;A" Accession="NM_000368" Version="4" Type="HGVS, coding, RefSeq">NM_000368.4:c.1079C&gt;A</Attribute>
+          <XRef ID="810697" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.38570C&gt;A" Accession="LRG_486" Type="HGVS, genomic, LRG">LRG_486:g.38570C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.38570C&gt;A" Accession="NG_012386" Version="1" Type="HGVS, genomic, RefSeqGene">NG_012386.1:g.38570C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.132911064G&gt;T" Accession="NC_000009" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000009.12:g.132911064G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.135786451G&gt;T" Accession="NC_000009" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000009.11:g.135786451G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, non-validated">p.(Thr360Asn)</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1079C&gt;A" Accession="NM_000368" Version="3" Type="HGVS, previous">NM_000368.3:c.1079C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.T360N</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr360Asn" Accession="LRG_486p1" Type="HGVS, protein">LRG_486p1:p.Thr360Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Thr360Asn" Accession="NP_000359" Version="1" Type="HGVS, protein, RefSeq">NP_000359.1:p.Thr360Asn</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">Exon 11</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000368.4:c.1079C&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">T360N</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>9q34.13</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="132911064" stop="132911064" display_start="132911064" display_stop="132911064" variantLength="1" referenceAllele="G" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="135786451" stop="135786451" display_start="135786451" display_stop="135786451" variantLength="1" referenceAllele="G" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">tuberous sclerosis 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">TSC1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-04-19" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-04-19" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TSC1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="132891348" stop="132945269" display_start="132891348" display_stop="132945269" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="135766734" stop="135820019" display_start="135766734" display_stop="135820019" variantLength="53286" Strand="-" />
+          <XRef ID="7248" DB="Gene" />
+          <XRef Type="MIM" ID="605284" DB="OMIM" />
+          <XRef ID="HGNC:12362" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <URL>tsc-project.partners.org/index.htm</URL>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">23514105</ID>
+        </Citation>
+        <XRef ID="TSC1_00071" DB="Tuberous sclerosis database (TSC1)" />
+        <XRef Type="rs" ID="118203493" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000368.4(TSC1):c.1079C&gt;A (p.Thr360Asn)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13598">
+      <Trait ID="18746" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+          <XRef ID="699346009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+          <XRef ID="D009386" DB="MeSH" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Tumor predisposition</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cancer predisposition</ElementValue>
+          <XRef ID="Hereditary+Cancer/3345" DB="Genetic Alliance" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000320688" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525919" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552302" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="IARC, 2008">
+          <ID Source="pmc">3075918</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0027672" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="384849">
+    <ClinVarSubmissionID localKey="a62354" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Ambry Genetics" submitterDate="2016-06-24" />
+    <ClinVarAccession Acc="SCV000213850" Version="2" Type="SCV" OrgID="61756" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-07-09">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Ambry Genetics" ID="a62354" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Ambry Autosomal Dominant and X-Linked criteria (10/2015)</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/aH4uL7vL/mid-7377_ambry_classification_scheme_oct_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000368.4:c.1079C&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">TSC1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0027672" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

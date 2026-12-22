@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9790981">
+  <RecordStatus>current</RecordStatus>
+  <Replaces>RCV000151073</Replaces>
+  <Title>NM_000256.3(MYBPC3):c.3190+2T&gt;G AND Primary familial hypertrophic cardiomyopathy</Title>
+  <ReferenceClinVarAssertion DateCreated="2013-05-02" DateLastUpdated="2015-12-17" ID="107410">
+    <ClinVarAccession Acc="RCV000035564" Version="3" Type="RCV" DateUpdated="2015-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-27">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9252595">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="42691">
+      <Measure Type="single nucleotide variant" ID="51861">
+        <Name>
+          <ElementValue Type="Preferred">NM_000256.3(MYBPC3):c.3190+2T&gt;G</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.3190+2T&gt;G">LRG_386t1:c.3190+2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.3190+2T&gt;G">NM_000256.3:c.3190+2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.24148T&gt;G">LRG_386:g.24148T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.24148T&gt;G">NG_007667.1:g.24148T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.47333555A&gt;C" integerValue="38">NC_000011.10:g.47333555A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.47355106A&gt;C" integerValue="37">NC_000011.9:g.47355106A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, incomplete">c.3190+2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000256.3:Intron 29</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice donor variant</Attribute>
+          <XRef ID="SO:0001575" DB="Sequence Ontology" />
+          <XRef ID="NM_000256.3:c.3190+2T&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>11p11.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="47333555" stop="47333555" display_start="47333555" display_stop="47333555" variantLength="1" referenceAllele="A" alternateAllele="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="47355106" stop="47355106" display_start="47355106" display_stop="47355106" variantLength="1" referenceAllele="A" alternateAllele="C" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">myosin binding protein C, cardiac</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MYBPC3</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="47331405" stop="47352701" display_start="47331405" display_stop="47352701" variantLength="21297" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="47352956" stop="47374252" display_start="47352956" display_stop="47374252" variantLength="21297" Strand="-" />
+          <XRef ID="4607" DB="Gene" />
+          <XRef Type="MIM" ID="600958" DB="OMIM" />
+          <XRef ID="HGNC:7551" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="113358486" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000256.3(MYBPC3):c.3190+2T&gt;G</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="2675">
+      <Trait ID="8483" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Primary familial hypertrophic cardiomyopathy</ElementValue>
+          <XRef ID="Primary+familial+hypertrophic+cardiomyopathy/9162" DB="Genetic Alliance" />
+          <XRef ID="83978005" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hypertrophic cardiomyopathy</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cardiomyopathy, hypertrophic</ElementValue>
+          <XRef ID="UWMG_7078192" DB="CSER_CC_NCGL; University of Washington Medical Center" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cardiomyopathy, familial hypertrophic</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HCM</ElementValue>
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">CMH</ElementValue>
+          <XRef Type="MIM" ID="192600" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Hypertrophic cardiomyopathy (HCM) is typically defined by the presence of unexplained left ventricular hypertrophy (LVH). Such LVH occurs in a non-dilated ventricle in the absence of other cardiac or systemic disease capable of producing the observed magnitude of increased LV wall thickness, such as pressure overload (e.g., long-standing hypertension, aortic stenosis) or storage/infiltrative disorders (e.g., Fabry disease, amyloidosis). The clinical manifestations of HCM range from asymptomatic LVH to progressive heart failure to sudden cardiac death (SCD), and vary from individual to individual even within the same family. Common symptoms include shortness of breath (particularly with exertion), chest pain, palpitations, orthostasis, presyncope, and syncope. Most often the LVH of HCM becomes apparent during adolescence or young adulthood, although it may also develop late in life, in infancy, or in childhood.</Attribute>
+          <XRef ID="NBK1768" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000238742" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000302029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324876" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324897" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324898" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324899" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324900" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324908" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324917" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324918" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325012" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327665" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500470" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502550" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509825" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509948" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509955" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511228" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511230" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511232" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511235" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519311" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519384" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520445" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520447" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522257" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525920" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528435" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528536" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528546" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528906" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism">Disease mechanisms vary by gene.</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="mode of inheritance">Autosomal dominant and X-linked</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="mode of inheritance">Various modes of inheritance</Attribute>
+          <XRef ID="GTR000500683" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="OMIM phenotypic series" integerValue="192600">PS192600</Attribute>
+          <XRef Type="Phenotypic series" ID="PS192600" DB="OMIM" />
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="ACC/ESC, 2003">
+          <ID Source="PubMed">14607462</ID>
+        </Citation>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301725</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ESC, 2014">
+          <ID Source="PubMed">25173338</ID>
+        </Citation>
+        <XRef ID="C0949658" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="372128">
+    <ClinVarSubmissionID localKey="NM_000256.3:c.3190+2T&gt;G|MedGen:C0949658" submitter="Blueprint Genetics," submitterDate="2015-02-02" />
+    <ClinVarAccession Acc="SCV000207065" Version="1" Type="SCV" OrgID="500188" DateUpdated="2015-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-27">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+      </ObservedData>
+      <Citation>
+        <ID Source="PubMed">23690394</ID>
+      </Citation>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000256.3:c.3190+2T&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MYBPC3</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Primary familial hypertrophic cardiomyopathy</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0949658" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

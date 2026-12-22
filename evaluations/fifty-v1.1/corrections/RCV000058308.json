@@ -1,0 +1,370 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000058308",
+  "previous_classification": "Pathogenic",
+  "later_classification": "not provided",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern KCNJ2 c.301T>C (p.Cys101Arg), variation 67570, and ventricular tachycardia (MedGen:C2108113); identity is consistent.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate was Pathogenic, reflecting the sole SCV000089828 submission. No assertion criteria, evaluation date, or explanatory comments were provided; two papers were cited.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The same SCV advanced from version 2 to 3 and changed from Pathogenic to not provided; the RCV aggregate followed. This is an existing submission update, not a new submitter or documented biological reinterpretation. The added comment explicitly limits the entry to a literature report that need not reflect the laboratory's clinical interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "The two variant-level citations remain unchanged. PMID 22581653 was newly listed at SCV level, but its 2012 publication predates both archived releases; citation addition does not establish new research between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/release_date"
+        }
+      ]
+    },
+    {
+      "text": "SCV update dates are 2015-06-27 and 2016-10-09; RCV update dates are 2015-12-05 and 2016-12-06. Neither record supplies a last-evaluated date, so these updates cannot be dated as clinical evaluations.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "The scope clarification weakens reliance on the older label as a laboratory clinical assertion, but supplies no benign finding or contradictory biological evidence. The previously cited C101R functional and clinical observations remain part of the literature basis.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The older submission does not explain how it weighted the cited evidence. Retrieved abstracts are current bibliographic records, not historical full-text appraisals; neither detailed assay validity nor variant-specific cohort attribution can be fully assessed.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:15911703",
+          "pointer": "/limitation"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected sources, the explicit correction to literature-report scope explains the loss of assertion without materially challenging the older biological basis. The added methodological citation supplies no C101R-specific increment. Reconcile SCV provenance and intended assertion scope; these changes do not establish a biological reanalysis trigger.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "text": "The existing basis includes C101R clinical association and reported loss-of-function/dominant-negative effects. Expert appraisal should inspect patient attribution and assay methods, but these already cited findings are not a new strengthening event in this comparison.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The scope correction is sufficiently explicit for triage, while the original assertion lacks a weighting rationale and abstract-only access leaves material patient-level and functional evidence unappraised.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:15911703",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV aggregate and its sole SCV changed from Pathogenic to not provided. This classification change warrants an alert even though the documented explanation concerns assertion scope.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Original clinical assertion criteria and evidence-weighting rationale.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the original submitter rationale and reconcile the earlier label with the later literature-only scope.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    },
+    {
+      "item": "Full clinical and electrophysiologic methods/results for PMID 15851159, including C101R-specific patient attribution and assay controls.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain full text for expert assessment of phenotype attribution and functional evidence strength.",
+      "citations": [
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:15851159",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Variant-level cohort data for PMID 15911703; the abstract does not identify C101R carriers.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect full-text variant tables and available family data before attributing cohort findings to C101R.",
+      "citations": [
+        {
+          "source_id": "PMID:15911703",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:15911703",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "15851159",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Reports C101R in an adolescent with polymorphic ventricular tachycardia and loss-of-function plus dominant-negative effects in Xenopus oocytes. This directly informs the older clinical/functional basis. The abstract does not securely assign all severe events to the C101R patient or permit full assay appraisal.",
+        "citations": [
+          {
+            "source_id": "PMID:15851159",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "PMID:15851159",
+            "pointer": "/access_level"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/pmids"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "15911703",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Describes characteristic ECG patterns in KCNJ2-associated Andersen-Tawil syndrome. C101R is not identified in the abstract; variant-specific evidence cannot be established from the cohort summary alone.",
+        "citations": [
+          {
+            "source_id": "PMID:15911703",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22581653",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Describes paralogous annotation and a long-QT variant resource. Its abstract supplies no mapped C101R finding; general predictive performance does not demonstrate this variant's pathogenicity or explain a biological reassessment.",
+        "citations": [
+          {
+            "source_id": "PMID:22581653",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

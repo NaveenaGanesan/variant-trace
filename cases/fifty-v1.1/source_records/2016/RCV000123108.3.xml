@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9777709">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000551.3(VHL):c.463+8C&gt;T AND Von Hippel-Lindau syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2014-06-14" DateLastUpdated="2015-12-11" ID="287970">
+    <ClinVarAccession Acc="RCV000123108" Version="3" Type="RCV" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-08">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9242638">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="127830">
+      <Measure Type="single nucleotide variant" ID="133287">
+        <Name>
+          <ElementValue Type="Preferred">NM_000551.3(VHL):c.463+8C&gt;T</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS2+8C&gt;T</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0002(T)</Attribute>
+          <XRef DB="dbSNP" ID="5030834" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.463+8C&gt;T">LRG_322t1:c.463+8C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.463+8C&gt;T">NM_000551.3:c.463+8C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.10010C&gt;T">LRG_322:g.10010C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.10010C&gt;T">NG_008212.3:g.10010C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.10146644C&gt;T" integerValue="38">NC_000003.12:g.10146644C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.10188328C&gt;T" integerValue="37">NC_000003.11:g.10188328C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_000551.3:c.463+8C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>3p25.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="10146644" stop="10146644" display_start="10146644" display_stop="10146644" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="10188328" stop="10188328" display_start="10188328" display_stop="10188328" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">von Hippel-Lindau tumor suppressor, E3 ubiquitin protein ligase</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">VHL</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=VHL</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Triplosensitivity">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=VHL</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="10141634" stop="10153669" display_start="10141634" display_stop="10153669" variantLength="12036" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="10183318" stop="10195353" display_start="10183318" display_stop="10195353" variantLength="12036" Strand="+" />
+          <XRef ID="7428" DB="Gene" />
+          <XRef Type="MIM" ID="608537" DB="OMIM" />
+          <XRef ID="HGNC:12687" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="5030834" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000551.3(VHL):c.463+8C&gt;T</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="570">
+      <Trait ID="6116" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Von Hippel-Lindau syndrome</ElementValue>
+          <XRef ID="Von+Hippel-Lindau+syndrome/7416" DB="Genetic Alliance" />
+          <XRef ID="7855" DB="Office of Rare Diseases" />
+          <XRef ID="46659004" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Von Hippel-Lindau Syndrome</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">VHL</ElementValue>
+          <XRef Type="MIM" ID="193300" DB="OMIM" />
+          <XRef ID="7855" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Von Hippel-Lindau (VHL) syndrome is characterized by hemangioblastomas of the brain, spinal cord, and retina; renal cysts and clear cell renal cell carcinoma; pheochromocytoma, pancreatic cysts, and neuroendocrine tumors; endolymphatic sac tumors; and epididymal and broad ligament cysts. Cerebellar hemangioblastomas may be associated with headache, vomiting, gait disturbances, or ataxia. Spinal hemangioblastomas and related syrinx usually present with pain. Sensory and motor loss may develop with cord compression. Retinal hemangioblastomas may be the initial manifestation of VHL syndrome and can cause vision loss. Renal cell carcinoma occurs in about 70% of individuals with VHL and is the leading cause of mortality. Pheochromocytomas can be asymptomatic but may cause sustained or episodic hypertension. Pancreatic lesions often remain asymptomatic and rarely cause endocrine or exocrine insufficiency. Endolymphatic sac tumors can cause hearing loss of varying severity, which can be a presenting symptom. Cystadenomas of the epididymis are relatively common. They rarely cause problems, unless bilateral, in which case they may result in infertility.</Attribute>
+          <XRef ID="NBK1463" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000260607" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000321569" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324941" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501584" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501588" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501719" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501720" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501721" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501722" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508339" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508572" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508806" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509054" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509472" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509728" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510817" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520870" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521411" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521897" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522344" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528056" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528533" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adult</Attribute>
+          <XRef ID="892" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="892" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301636</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NANETS, 2010">
+          <ID Source="pmc">3419007</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="KCRNC, 2013">
+          <ID Source="PubMed">24319509</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C0019562" DB="MedGen" />
+        <XRef ID="892" DB="Orphanet" />
+        <XRef Type="MIM" ID="193300" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="287302">
+    <ClinVarSubmissionID localKey="NM_000551.3:c.463+8C&gt;T|MedGen:C0019562" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000166410" Version="3" Type="SCV" OrgID="500031" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-04-08">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000551.3:c.463+8C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">VHL</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Von Hippel-Lindau syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0019562" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

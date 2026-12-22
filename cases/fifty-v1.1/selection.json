@@ -1,0 +1,399 @@
+{
+  "selected_at": "2026-12-21T23:10:18.557677+00:00",
+  "protocol_sha256": "6f349b98a22e0317f59e15edff8b5ab0393f920e74b25585cd2c3f479b3e2a99",
+  "inference_used_for_selection": false,
+  "cases": [
+    {
+      "rcv_accession": "RCV000168932",
+      "variation_id": "188657",
+      "gene": "PKP2",
+      "stratum": "reasoned_change",
+      "rank": "137719e1e3aa4a99f934573ac6f0912a9f1302b69325f64bf6e23685433b5a12"
+    },
+    {
+      "rcv_accession": "RCV000199083",
+      "variation_id": "215987",
+      "gene": "PTCH1",
+      "stratum": "reasoned_change",
+      "rank": "76788e361b9d8e5ef1e71b4bed7805fc991021ac049bbb6e02c91a6140ebff9d"
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "variation_id": "16846",
+      "gene": "DSP",
+      "stratum": "reasoned_change",
+      "rank": "ade23e703e04ea61ad2587814a4f748ef226eff9c10530ba82548e2dd076f03e"
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "variation_id": "12414",
+      "gene": "TNNT2",
+      "stratum": "reasoned_change",
+      "rank": "b701e522fb88f1d8962cacc061fbe5c9db70e46cdb50ce7b34f836193e43720d"
+    },
+    {
+      "rcv_accession": "RCV000035564",
+      "variation_id": "42691",
+      "gene": "MYBPC3",
+      "stratum": "reasoned_change",
+      "rank": "b8182a976648e68762a181875e9c81c17db6254d1db0b2305577fbfd95ce6209"
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "variation_id": "5103",
+      "gene": "TSC1",
+      "stratum": "reasoned_change",
+      "rank": "cd5509e0039e51e59290a801745bd8d9af6538ee4a4ca4617664587c4afc7e20"
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "variation_id": "178282",
+      "gene": "DSP",
+      "stratum": "reasoned_change",
+      "rank": "f6b1e336f9ae795fea0ea311669021d8584834dc501a572f19f4f3868c3e0edd"
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "variation_id": "43395",
+      "gene": "TNNI3",
+      "stratum": "concordant_narrative",
+      "rank": "05d26e9af4615845b804badb878afe8d4ac4d884bf5dea244eb7570ac6de16a1"
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "variation_id": "101292",
+      "gene": "COL3A1",
+      "stratum": "concordant_narrative",
+      "rank": "0b17959ec23a33138040fea117121c4a9af5dd84aa717fbdc2b4cb8d8d21fd73"
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "variation_id": "16703",
+      "gene": "MEN1",
+      "stratum": "concordant_narrative",
+      "rank": "14248ff73b78e1666cfe7ea1b609292fe6d58d6ac109d5af25c6b6eef07a7106"
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "variation_id": "8919",
+      "gene": "KCNJ2",
+      "stratum": "concordant_narrative",
+      "rank": "15e22cbf61282435d8676cf48b10854fd9f6b8275a24743f121557acb1d9e3c2"
+    },
+    {
+      "rcv_accession": "RCV000087651",
+      "variation_id": "101413",
+      "gene": "COL3A1",
+      "stratum": "concordant_narrative",
+      "rank": "169a3b91f76517604275e9c33039a3e13e7257e6b3f5b603dd5cda3ea2ab60f1"
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "variation_id": "336",
+      "gene": "NF1",
+      "stratum": "concordant_narrative",
+      "rank": "1e52bc2738733e0ffcfaaed30b2aab34c03aed33b6c65082ddf2e1a25dfc49be"
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "variation_id": "42690",
+      "gene": "MYBPC3",
+      "stratum": "concordant_narrative",
+      "rank": "1e67e2bff10e9a1d82327cedc9e35615b54c41bfb3845d65010742f524e24d50"
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "variation_id": "359",
+      "gene": "NF1",
+      "stratum": "concordant_narrative",
+      "rank": "2bba8a3bc0ba8d04b9ef993880bb6ae13d7c7082f47b8508947d428a5220fc0f"
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "variation_id": "142604",
+      "gene": "MUTYH",
+      "stratum": "concordant_narrative",
+      "rank": "36272f2f90797cb13a153c568296a4aba79a79026be9b85d88b5897697f70fc3"
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "variation_id": "11989",
+      "gene": "GLDC",
+      "stratum": "concordant_narrative",
+      "rank": "45ec0381afcd23c78d16e95eda8ba24e273646bdfb765f3179d663971574451d"
+    },
+    {
+      "rcv_accession": "RCV000161931",
+      "variation_id": "183067",
+      "gene": "PTCH1",
+      "stratum": "unexplained_change",
+      "rank": "021f45c2c81d72d13a168f2498f30c0cf11aff9856cc87c40d1cbc3e31740c06"
+    },
+    {
+      "rcv_accession": "RCV000163302",
+      "variation_id": "3370",
+      "gene": "FLCN",
+      "stratum": "unexplained_change",
+      "rank": "09476c97da7ae62ae0efef9b21c284b7557b2ff2c908bf5301e955df117f2c45"
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "variation_id": "197932",
+      "gene": "USH2A",
+      "stratum": "unexplained_change",
+      "rank": "13537462bc8574ffa228ce9c918fc7b522d7b4d49e59e739c2dba30f65f6ce88"
+    },
+    {
+      "rcv_accession": "RCV000123108",
+      "variation_id": "127830",
+      "gene": "VHL",
+      "stratum": "unexplained_change",
+      "rank": "13eafa57447b12fcdf2c01fde224a429a89233917e09fe458a6c2b22ad46c3fd"
+    },
+    {
+      "rcv_accession": "RCV000119120",
+      "variation_id": "127931",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "256e6d99dbb3b55cfd6782dbf89b8ee389d250639fd611262e9558d2cf07eed8"
+    },
+    {
+      "rcv_accession": "RCV000157323",
+      "variation_id": "180415",
+      "gene": "MYBPC3",
+      "stratum": "unexplained_change",
+      "rank": "27847d128b71fe237d3d7127390e6ebc4a0c3edc3163a278c226bf43f19c26f4"
+    },
+    {
+      "rcv_accession": "RCV000130724",
+      "variation_id": "134880",
+      "gene": "NF1",
+      "stratum": "unexplained_change",
+      "rank": "2944dd49558cfbc5fa69fb9bc0e48e51e32c96fac5f9381379b8b94f48545819"
+    },
+    {
+      "rcv_accession": "RCV000131762",
+      "variation_id": "142565",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "3cc9ca8668ff1bc933f000750901c17b0b40d8e5acfe92ec25f9cc2120621563"
+    },
+    {
+      "rcv_accession": "RCV000199275",
+      "variation_id": "184005",
+      "gene": "CDH1",
+      "stratum": "unexplained_change",
+      "rank": "45f6dba27ba43447e07065b654d99788cb275fcc2bfabdc7887352ef75ce6154"
+    },
+    {
+      "rcv_accession": "RCV000157468",
+      "variation_id": "180505",
+      "gene": "RYR2",
+      "stratum": "unexplained_change",
+      "rank": "5592699623370845c49e9848092e23586163633e5a489f94864f655b3042c6fb"
+    },
+    {
+      "rcv_accession": "RCV000163322",
+      "variation_id": "41687",
+      "gene": "TSC1",
+      "stratum": "unexplained_change",
+      "rank": "80a4c73cd942c069c2605a33708f12d72a4d62f678b4e3411fbd462ab379bdf3"
+    },
+    {
+      "rcv_accession": "RCV000130180",
+      "variation_id": "141595",
+      "gene": "MUTYH",
+      "stratum": "unexplained_change",
+      "rank": "80c0237b9bef2a968560739f61f39a07d58475120cdaf84f98c80fa73d4e4d8b"
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "variation_id": "44423",
+      "gene": "LAMP2",
+      "stratum": "unexplained_change",
+      "rank": "8fb74d29a56d1c7c99837163ddb6e4743dc53d169003aef9c0c04f004c9f50bb"
+    },
+    {
+      "rcv_accession": "RCV000192021",
+      "variation_id": "66869",
+      "gene": "LMNA",
+      "stratum": "stable_pathogenic",
+      "rank": "0008adbd8c654a9516a3996a0c1bee002f375c372af3ca60696f703b696d3f86"
+    },
+    {
+      "rcv_accession": "RCV000176302",
+      "variation_id": "94537",
+      "gene": "DMD",
+      "stratum": "stable_pathogenic",
+      "rank": "0029aa088532c510525a91e4132fea2858b6f4ca53ebeeef106f69f6a44292ef"
+    },
+    {
+      "rcv_accession": "RCV000157539",
+      "variation_id": "180554",
+      "gene": "TNNT2",
+      "stratum": "stable_pathogenic",
+      "rank": "002f4ff05f2b49286f7616961f5bd57e9a1bcb00ea3ca029510379f60da20487"
+    },
+    {
+      "rcv_accession": "RCV000004541",
+      "variation_id": "4301",
+      "gene": "GBA",
+      "stratum": "stable_pathogenic",
+      "rank": "004774ad18a9b431ac776b325e26385fbb4517020e70bf47ca598e8ad5b049e3"
+    },
+    {
+      "rcv_accession": "RCV000153894",
+      "variation_id": "68598",
+      "gene": "SCN1A",
+      "stratum": "stable_pathogenic",
+      "rank": "0076a9df77620f81862126e9eb618e847287e706a41230ccb2c32dc0be62ab2d"
+    },
+    {
+      "rcv_accession": "RCV000148476",
+      "variation_id": "161226",
+      "gene": "DSP",
+      "stratum": "stable_other",
+      "rank": "0023d34b9c99fe16726f5122be72b4bdfffd3c6ea158d09206edad8c431e6127"
+    },
+    {
+      "rcv_accession": "RCV000195603",
+      "variation_id": "127699",
+      "gene": "STK11",
+      "stratum": "stable_other",
+      "rank": "00343295cc8fb98fe23254895ef5d9ea8ec17ac28ea5f5bc47789b5e953d8b65"
+    },
+    {
+      "rcv_accession": "RCV000168033",
+      "variation_id": "188148",
+      "gene": "PTCH1",
+      "stratum": "stable_other",
+      "rank": "0043547002359152aa8e0e2e363dd2f7e5d38064a57f42dedc021e4fb478aa23"
+    },
+    {
+      "rcv_accession": "RCV000191140",
+      "variation_id": "209202",
+      "gene": "USH2A",
+      "stratum": "stable_other",
+      "rank": "0054ca8028c5b00972dfbc13d86c77f7858f6ea9f74c6adb11775af1953c25d0"
+    },
+    {
+      "rcv_accession": "RCV000030363",
+      "variation_id": "36684",
+      "gene": "PKP2",
+      "stratum": "stable_other",
+      "rank": "02eb372d26f67888e51a187cdc6f50395fd0999c424a027cecb684c1399c09e9"
+    },
+    {
+      "rcv_accession": "RCV000161087",
+      "variation_id": "182979",
+      "gene": "VHL",
+      "stratum": "same_direction_conflict",
+      "rank": "064f80c494b2a4b187dc4761e7cf412a59ed6398ab558c60583a4543cb0ef302"
+    },
+    {
+      "rcv_accession": "RCV000203161",
+      "variation_id": "136845",
+      "gene": "COL3A1",
+      "stratum": "same_direction_conflict",
+      "rank": "124b9306d0eb81df15479092728aaab7981eb88d841df01f67b6d5496ed265aa"
+    },
+    {
+      "rcv_accession": "RCV000119118",
+      "variation_id": "41760",
+      "gene": "MUTYH",
+      "stratum": "same_direction_conflict",
+      "rank": "1a7ccb0278ebeedb428d528d490fce2ad3dd407a18bbb42ebda38c3887ee8609"
+    },
+    {
+      "rcv_accession": "RCV000198311",
+      "variation_id": "139331",
+      "gene": "STK11",
+      "stratum": "same_direction_conflict",
+      "rank": "1d84e2902cab4bb2f693131a750bfea7054027112a587c28b2b81d13661ab6a9"
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "variation_id": "92488",
+      "gene": "GAA",
+      "stratum": "same_direction_conflict",
+      "rank": "210d06a2eaaf071f351547e96762ff6f7eb45b447b0be356f8f1d1ea45fe145b"
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "variation_id": "67570",
+      "gene": "KCNJ2",
+      "stratum": "scope_correction",
+      "rank": "020ddf57b904819a4585218c156ba6ccf08217b880c66ee6197645b803987c30"
+    },
+    {
+      "rcv_accession": "RCV000058292",
+      "variation_id": "67559",
+      "gene": "KCNJ2",
+      "stratum": "scope_correction",
+      "rank": "05f7c9c4bc0a2ea91264cdbbcf436ffdb2060d87ee4eef328f73c43b90f01976"
+    },
+    {
+      "rcv_accession": "RCV000058290",
+      "variation_id": "67557",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "5222c1233fa3617ca8e2ed5135bba80fb9b6121141c70f54ccc06ee6f64a9873"
+    },
+    {
+      "rcv_accession": "RCV000058287",
+      "variation_id": "67554",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "c4c84bd065c58abaef9b2e4267201edd060e255901bcb580c669121b7ab052fd"
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "variation_id": "17635",
+      "gene": "CACNA1C",
+      "stratum": "scope_correction",
+      "rank": "e32a00bff6dfeb8ffe41a7a313c3222d27f5e0b5f59b373b1e256808d7edfc36"
+    }
+  ],
+  "pool_counts": {
+    "stable_pathogenic": 2340,
+    "concordant_narrative": 34,
+    "stable_other": 769,
+    "reasoned_change": 7,
+    "unexplained_change": 45,
+    "same_direction_conflict": 56,
+    "scope_correction": 13
+  },
+  "rejected": {
+    "origins": 875,
+    "identity_or_gene_ambiguity": 811,
+    "prior_development": 3
+  },
+  "selected_genes": {
+    "PKP2": 2,
+    "PTCH1": 3,
+    "DSP": 3,
+    "TNNT2": 2,
+    "MYBPC3": 3,
+    "TSC1": 2,
+    "TNNI3": 1,
+    "COL3A1": 3,
+    "MEN1": 1,
+    "KCNJ2": 3,
+    "NF1": 3,
+    "MUTYH": 3,
+    "GLDC": 1,
+    "FLCN": 1,
+    "USH2A": 2,
+    "VHL": 2,
+    "CDH1": 3,
+    "RYR2": 1,
+    "LAMP2": 1,
+    "LMNA": 1,
+    "DMD": 1,
+    "GBA": 1,
+    "SCN1A": 1,
+    "STK11": 2,
+    "GAA": 1,
+    "CACNA1C": 3
+  }
+}

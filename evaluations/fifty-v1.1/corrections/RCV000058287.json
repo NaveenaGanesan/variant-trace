@@ -1,0 +1,325 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000058287",
+  "previous_classification": "Pathogenic",
+  "later_classification": "not provided",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern CACNA1C c.3343G>A (p.Glu1115Lys), variation 67554, and Brugada syndrome (MedGen:C1142166); variant and condition identity are preserved.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate was Pathogenic, supported by one Pathogenic SCV000089807 version 2 from Royal Brompton/Harefield. No assertion criteria, evaluation date, comments or descriptions were supplied; PMID 20817017 was its sole citation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The same SCV advanced to version 3 and changed to not provided; the RCV aggregate likewise changed to not provided. This is a revised existing submission, not an added independent assessment. Its new comment identifies a literature report and disclaims necessary equivalence to the laboratory's clinical interpretation, supporting an assertion-scope correction rather than a documented biological reinterpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "PMID 20817017 remains cited; PMID 22581653 is newly listed at SCV level. The latter was published in 2012, before the older release, so its addition is not newly published research between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        }
+      ]
+    },
+    {
+      "text": "SCV update dates changed from 2015-06-27 to 2016-10-09; RCV update dates changed from 2015-12-05 to 2017-01-04. Neither snapshot supplies an evaluation date, so these dates do not establish when clinical evidence was evaluated.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "The later entry qualifies the clinical provenance of the older label but supplies no benign classification or specific counterevidence. The added methodological abstract does not document a finding for this variant and condition.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The original study's abstract reports loss of calcium-channel current for two CACNA1C mutations without naming them. It cannot establish that p.Glu1115Lys was tested, or reveal its individual case, segregation and functional evidence. Retrieved abstracts are current bibliographic records, not historical full-text evidence snapshots.",
+      "citations": [
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/limitation"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within inspected evidence, the explicit literature-report scope correction explains removal of the clinical assertion without documenting a biological challenge to the older basis. The added paralogous-annotation method provides no mapped variant-specific increment. Under rubric 1.1, this supports no clear biological review reason; experts should reconcile assertion provenance and inspect original variant-level clinical and functional evidence before relying on the older label.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The scope correction is appraisable, but the evidence underlying the original Pathogenic assertion is not fully appraisable: no submitter rationale is supplied, and the available original-study abstract does not identify this variant's observations. This limits appraisal without blocking the scope-based triage decision.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "Alert because the RCV classification changed from Pathogenic to not provided, accompanied by the same change in its sole SCV. Preserved variant-condition identity and the stated scope correction do not negate the classification-change alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-level cases, segregation, and assay mapping/results from PMID 20817017 are unavailable in the retrieved abstract.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the original article and relevant supplementary tables to map p.Glu1115Lys to reported cases and determine whether it was functionally tested.",
+      "citations": [
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20817017",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "The older submission's variant-specific classification rationale and criteria are absent.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Seek archived submitter documentation and reconcile the former Pathogenic label with the later literature-only scope statement.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "20817017",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes screening J-wave syndrome probands, including Brugada syndrome, and functional loss for two unnamed CACNA1C mutations. The submitter links this paper to the variant, but abstract-only inspection cannot verify variant-specific findings or transfer those functional results to p.Glu1115Lys.",
+        "citations": [
+          {
+            "source_id": "PMID:20817017",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22581653",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "This paper describes paralogous annotation for long-QT genes and reports aggregate predictive performance. Its abstract neither names p.Glu1115Lys nor establishes Brugada-specific clinical or functional evidence; method performance alone does not substantiate this variant's pathogenicity.",
+        "citations": [
+          {
+            "source_id": "PMID:22581653",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

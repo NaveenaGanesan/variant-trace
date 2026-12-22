@@ -1,0 +1,343 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000058292",
+  "previous_classification": "Pathogenic",
+  "later_classification": "not provided",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern KCNJ2 c.1265G>T (p.Arg422Leu) and congenital long QT syndrome, with matching variation and condition identifiers.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate and sole SCV000089812 assessment were Pathogenic. The SCV supplied no assertion criteria, comments, descriptions or evaluation date; PMID 17210839 was its listed evidence.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The same SCV advanced from version 2 to 3 and changed to not provided, mirrored by the RCV aggregate. This is an existing submission update, not an additional submitter or documented biological reinterpretation. Its new comment explicitly limits the entry to a literature report that need not reflect the laboratory's clinical interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "PMID 17210839 remains listed; PMID 22581653 is newly listed at SCV level. Their publication dates, 2007-01-08 and 2012-06-07, precede both snapshots, so the added citation is not newly published research between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    },
+    {
+      "text": "The SCV update dates are 2015-06-27 and 2016-10-09; RCV update dates are 2015-12-05 and 2016-12-06. Neither snapshot supplies a last-evaluated date, so these administrative dates do not establish clinical reevaluation timing.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "The later scope clarification weakens reliance on the old label as a laboratory clinical assertion, but supplies no benign assessment or variant-specific biological contradiction. There is no inter-submitter disagreement in these single-submission snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    },
+    {
+      "text": "The SIDS study abstract reports pooled findings across genes without identifying Arg422Leu; the paralogous-annotation abstract describes a prediction methodology without a mapped finding for this variant. Neither establishes variant-specific pathogenicity from the available text.",
+      "citations": [
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The original variant-level clinical and functional basis cannot be reconstructed from the empty older rationale and abstract-only literature. Current retrieved abstracts are not historical evidence snapshots; no full text was read.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/full_text_read"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/limitation"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Under rubric 1.1, the explicit correction to literature-report scope explains the loss of the assertion without documenting a biological challenge to the older basis. The inspected evidence therefore supplies no clear reason for biological expert reanalysis. Experts should reconcile the assertion's provenance and avoid treating the former label as a current laboratory opinion.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    },
+    {
+      "text": "The newly listed methodological paper provides no attributable Arg422Leu observation in its abstract. Its addition alone does not materially strengthen or challenge the older interpretation; this decision is limited to inspected sources.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The scope correction is appraisable, but underlying pathogenicity evidence is not: the original submission has no explanatory rationale and the cited SIDS abstract lacks variant-level observations and functional results.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification changed from Pathogenic to not provided, with the same change in the existing SCV. This triggers an alert despite the documented nonclinical-scope explanation and absence of a demonstrated biological change.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Original variant-specific rationale and detailed Arg422Leu case/control and functional evidence from PMID 17210839.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "For substantive appraisal, obtain the original rationale and relevant full-text tables or supplements; verify variant identity, phenotype and functional observations. The explicit scope correction already permits triage.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:17210839",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    },
+    {
+      "item": "Variant-specific mapping, if any, underlying the added paralogous-annotation citation.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect the paper's variant entries and mapping before assigning evidence weight; do not transfer generic method performance to Arg422Leu.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids/1"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:22581653",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "17210839",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes screening seven LQTS-associated genes, including KCNJ2, in SIDS cases and controls, with pooled functional conclusions. The submitter links this paper to the variant, but the abstract does not identify Arg422Leu or establish its individual effect.",
+        "citations": [
+          {
+            "source_id": "PMID:17210839",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22581653",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Describes paralogous annotation and aggregate predictive performance for LQTS variants. The abstract supplies no Arg422Leu-specific mapping, segregation or functional finding; it cannot independently substantiate the old pathogenic label.",
+        "citations": [
+          {
+            "source_id": "PMID:22581653",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

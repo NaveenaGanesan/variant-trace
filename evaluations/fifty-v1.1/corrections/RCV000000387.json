@@ -1,0 +1,472 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000000387",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots identify NF1 c.5944-5A>G, variation 359, allele 15398, for neurofibromatosis type 1 (MedGen:C0027831); the variant-condition comparison is valid.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV was Pathogenic, based on OMIM SCV000020531 without assertion criteria. OMIM attributed a four-base exon extension and premature stop to one report, and affected-family observations and protein instability to another.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The RCV remains Pathogenic. OMIM retains its interpretation and descriptions despite a version update. Added Invitae SCV000259361 agrees, while the aggregate review status becomes criteria provided, single submitter; this is a new assessment, not an OMIM reversal.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "Invitae adds attributable claims of segregation in two families, with affected parents/offspring carrying the variant and unaffected offspring lacking it; RT-PCR findings in both families; and three other unrelated affected individuals. The older narrative described one family and one unrelated patient.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "Structured variant citations remain unchanged, but Invitae newly cites 7981692, 18546366 and 24789688 in narrative text. Published in 1994, 2008 and 2014, respectively, these are newly listed evidence, not research published between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:7981692",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:18546366",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:24789688",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/release_date"
+        }
+      ]
+    },
+    {
+      "text": "The aggregate evaluation date changes from 2001-12-01 to 2015-07-09, matching Invitae; its submission update is 2016-10-29 and the later RCV update is 2016-12-06. These dates describe evaluation and record maintenance, not publication.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "There is no submitter classification disagreement. However, the 2001 abstract describes four carriers across two different variants, including one without clinical NF1 signs; it does not map that individual to this variant. This requires pedigree reconciliation before accepting simplified segregation claims.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/classification"
+        },
+        {
+          "source_id": "PMID:11704931",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Exact informative meioses, phenotype ascertainment and independence of reported cases remain unverified. Invitae maps historical aliases to this variant, but the broader cohort abstracts do not identify it; rarity and splice predictions alone add no decisive support.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:10712197",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:18546366",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:24789688",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The specific added family segregation, family-level RNA replication and additional case observations materially strengthen the documented older basis if confirmed. Experts should inspect pedigrees, historical variant mapping, RNA results and case overlap. This is evidence-focused review of an older interpretation, supported by an attributable increment beyond the repeated splice mechanism or agreeing label.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "All five cited papers were retrieved, but 7981692 provides metadata only and the other papers provide abstracts. These permit appraisal of the stated rationale sufficiently for triage, while missing pedigrees, RNA details and variant tables prevent full appraisal of the underlying assertions.",
+      "citations": [
+        {
+          "source_id": "PMID:7981692",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:10712197",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:11704931",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:18546366",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:24789688",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "No alert: classification and variant-condition identity are unchanged, and the added submission agrees without introducing substantive disagreement. The review-status change alone does not trigger an alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Primary pedigree and RNA evidence from 7981692, available here only as metadata.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the primary report for expert verification of segregation, transcript mapping and RT-PCR findings.",
+      "citations": [
+        {
+          "source_id": "PMID:7981692",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "item": "Variant-resolved pedigrees and protein/RNA methods from 11704931, including assignment of the clinically unaffected carrier.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect pedigrees and experimental results to reconcile phenotype and segregation claims.",
+      "citations": [
+        {
+          "source_id": "PMID:11704931",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:11704931",
+          "pointer": "/full_text_read"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "item": "Variant-level case tables from 10712197, 18546366 and 24789688.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Check exact alleles, patient counts and overlap before weighting unrelated-case evidence.",
+      "citations": [
+        {
+          "source_id": "PMID:10712197",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:18546366",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:24789688",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "7981692",
+      "relevance": "unclear",
+      "assessment": {
+        "text": "The title concerns an NF1 intron-31 splice mutation; Invitae attributes variant-specific segregation and RT-PCR to it. Metadata alone cannot independently establish the allele or results.",
+        "citations": [
+          {
+            "source_id": "PMID:7981692",
+            "pointer": "/title"
+          },
+          {
+            "source_id": "PMID:7981692",
+            "pointer": "/access_level"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "10712197",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract reports a broad NF1 mutation survey without identifying this allele. Variant-specific patient and splice claims come from OMIM and Invitae.",
+        "citations": [
+          {
+            "source_id": "PMID:10712197",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "11704931",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "The abstract explicitly identifies IVS31-5A>G, a four-base exon extension and reduced neurofibromin. It supports the existing molecular mechanism; full pedigree attribution remains unavailable.",
+        "citations": [
+          {
+            "source_id": "PMID:11704931",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "18546366",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes DNA/RNA characterization of NF1 mutations, without naming this allele. Invitae supplies the specific affected-person attribution.",
+        "citations": [
+          {
+            "source_id": "PMID:18546366",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24789688",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes an NF1 case series and splicing analyses, without identifying this allele. It cannot independently verify Invitae's specific case claim.",
+        "citations": [
+          {
+            "source_id": "PMID:24789688",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "status": "post_audit_explanation_correction_not_frozen_test_reference",
+  "rcv_accession": "RCV000155023",
+  "original_reference_sha256": "54b91ea8deeb6614e0d8094895754ce480a91fa816eb44b2a13a75e8770a0c39",
+  "original_entry_sha256": "16f7d3223e904be4d5de931af2a04ff659f5cb2fa979416d85308bc94d15bda1",
+  "source_file": "output/fifty-v1.1/single-pass/inputs/RCV000155023.json",
+  "source_sha256": "dc076a1c2a049651f2196a460808ada614e2073853572a10f1184c6596818433",
+  "original_reason": "The newly represented SCV attributes clinical observations and experimental intron retention/premature termination beyond the older unexplained assertions.",
+  "corrected_reason": "The older LMM rationale already reported cardiac observations, one affected segregating relative, and intron-7 retention producing premature termination, while retaining reservations about segregation and functional evidence. The newly represented Invitae SCV explicitly invokes a pathogenic truncation mechanism and assigns stronger weight to that splice consequence. The review basis is documented reinterpretation and weighting, not a newly discovered RNA effect. Experts should inspect disease-specific applicability, case overlap, segregation and the differing evidentiary reservations without adopting the stronger clinical label as truth.",
+  "decisive_citations": [
+    {
+      "source_id": "old",
+      "pointer": "/submissions/0/comments/0",
+      "value_sha256": "3cdcd132114afa83f74ed343eb23ecf18a909b42bc2f76f56499d3d59a0cbb48"
+    },
+    {
+      "source_id": "new",
+      "pointer": "/submissions/0/comments/0",
+      "value_sha256": "16b8d7339fc42dead9f1350921e2368c8df984de7c3da8beba2496212cc15e22"
+    }
+  ],
+  "corrected_reference_entry": {
+    "rcv_accession": "RCV000155023",
+    "variation_id": "178282",
+    "gene": "DSP",
+    "stratum": "reasoned_change",
+    "rank": "f6b1e336f9ae795fea0ea311669021d8584834dc501a572f19f4f3868c3e0edd",
+    "review_need": "review_warranted",
+    "review_need_status": "provisional_source_reviewed_policy_reference",
+    "evidence_coverage": "important_gaps_remain",
+    "change_alert": true,
+    "reason": "The older LMM rationale already reported cardiac observations, one affected segregating relative, and intron-7 retention producing premature termination, while retaining reservations about segregation and functional evidence. The newly represented Invitae SCV explicitly invokes a pathogenic truncation mechanism and assigns stronger weight to that splice consequence. The review basis is documented reinterpretation and weighting, not a newly discovered RNA effect. Experts should inspect disease-specific applicability, case overlap, segregation and the differing evidentiary reservations without adopting the stronger clinical label as truth.",
+    "decisive_citations": [
+      {
+        "source_id": "old",
+        "pointer": "/variant_name",
+        "value_sha256": "6c18a05d7de7e6c88bbe985386ee90dad9b40f7ecaeb60f026d3e49969d44208"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/condition_name",
+        "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/classification",
+        "value_sha256": "644fc6e432422ca3cea9f8b77a5eca4399c42e7a9c01b68fed5add2280be1353"
+      },
+      {
+        "source_id": "old",
+        "pointer": "/submissions",
+        "value_sha256": "f77d798929bcc4cad341b9e720081cdfcc3601b0420176c3d97381cbc82052fb"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/variant_name",
+        "value_sha256": "95df54a55698c338f56a6a8afc948276c2caa9cc54a39b0908976d736061f9a1"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/condition_name",
+        "value_sha256": "cc8b0f446a6dd192d2e0361bd276dc5ba69e926cca5dfe3aad904cf8081ec06e"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/classification",
+        "value_sha256": "c46bdf23741ee828d9b8de2ae4a0d147914b3152d254da76dad27b2bf3dd50cd"
+      },
+      {
+        "source_id": "new",
+        "pointer": "/submissions",
+        "value_sha256": "94f87421c92b9d0d00813fad95b8621ca6eb8d74cdc875e01425049a600f31d4"
+      }
+    ],
+    "acceptable_alternatives": [],
+    "clinical_expert_review": "pending"
+  },
+  "review_need_changed": false,
+  "original_answer_key_changed": false,
+  "original_test_rescored": false
+}

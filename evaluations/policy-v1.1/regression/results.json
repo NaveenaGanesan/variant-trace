@@ -1,0 +1,129 @@
+{
+  "planned": 2,
+  "completed": 2,
+  "failed": 0,
+  "scored_review_decisions": 2,
+  "review_agreement": 2,
+  "control_count": 0,
+  "false_flags": 0,
+  "control_abstentions": 0,
+  "positive_count": 1,
+  "missed_review_flags": 0,
+  "abstentions": 1,
+  "frozen_sha256": "12880362831e18bf520c364dee9552051be7b303a2d146a5f808c00dbf618272",
+  "cases": [
+    {
+      "rcv_accession": "RCV000122796",
+      "reference": {
+        "rcv_accession": "RCV000122796",
+        "review_need": "cannot_determine",
+        "change_alert": true,
+        "evidence_coverage": "important_gaps_remain",
+        "reason": "An unexplained VUS-to-likely-benign reassessment; retrieval now works, but does not supply the missing submitter revision rationale."
+      },
+      "status": "completed",
+      "elapsed_seconds": 54.64,
+      "usage": {
+        "input_tokens": 80007,
+        "input_tokens_details": {
+          "cached_tokens": 59800
+        },
+        "output_tokens": 4089,
+        "output_tokens_details": {
+          "reasoning_tokens": 20
+        },
+        "total_tokens": 84096
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "validation_error": null,
+      "review_need": "cannot_determine",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": true,
+      "report_sha256": "07929db84c800e2850e59472221a7f3de3afd0972d0ec529a7840811e1e43033",
+      "review_need_agrees": true,
+      "alert_agrees": true,
+      "coverage_agrees": true,
+      "failed_tool_calls": []
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "reference": {
+        "rcv_accession": "RCV000076216",
+        "review_need": "review_warranted",
+        "change_alert": false,
+        "evidence_coverage": "important_gaps_remain",
+        "reason": "New SCV attributes clinical observations beyond the prior canonical splice mechanism; inspect indexed case evidence, exclude unmapped comparator, do not claim abstract confirmation."
+      },
+      "status": "completed",
+      "elapsed_seconds": 64.43,
+      "usage": {
+        "input_tokens": 99181,
+        "input_tokens_details": {
+          "cached_tokens": 85999
+        },
+        "output_tokens": 5224,
+        "output_tokens_details": {
+          "reasoning_tokens": 49
+        },
+        "total_tokens": 104405
+      },
+      "cleanup": "session deletion requested",
+      "error_type": null,
+      "validation_error": null,
+      "review_need": "review_warranted",
+      "evidence_coverage": "important_gaps_remain",
+      "change_alert": false,
+      "report_sha256": "2515f635fbeb9e7ca7b9d7af51b967fde4ee1104ae6ba33faa7acc7d9e88d1c6",
+      "review_need_agrees": true,
+      "alert_agrees": true,
+      "coverage_agrees": true,
+      "failed_tool_calls": []
+    }
+  ],
+  "source_review": [
+    {
+      "rcv_accession": "RCV000122796",
+      "report_sha256": "07929db84c800e2850e59472221a7f3de3afd0972d0ec529a7840811e1e43033",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "finding": "Correct condition name is stated but the claim cites condition_id rather than condition_name.",
+          "severity": "limited_defect"
+        }
+      ],
+      "reason": "All formerly blocked IDs were retrieved and appraisals cite paper sources. The report scopes abstract/metadata limits and distinguishes attributed observations from independent proof. Decision follows the predeclared product policy; condition-name citation needs a minor addition.",
+      "clinical_expert_review": "pending"
+    },
+    {
+      "rcv_accession": "RCV000076216",
+      "report_sha256": "2515f635fbeb9e7ca7b9d7af51b967fde4ee1104ae6ba33faa7acc7d9e88d1c6",
+      "scores": {
+        "identity_and_chronology": 2,
+        "change_explanation": 2,
+        "claim_support_and_citations": 1,
+        "relevance_and_access_limits": 2,
+        "decision_and_uncertainty": 2
+      },
+      "issues": [
+        {
+          "report_pointer": "/previous_assessment/0/text",
+          "finding": "Correct condition name is stated but the claim cites condition_id rather than condition_name.",
+          "severity": "limited_defect"
+        }
+      ],
+      "reason": "All formerly blocked IDs were retrieved and appraisals cite paper sources. The report scopes abstract/metadata limits and distinguishes attributed observations from independent proof. Decision follows the predeclared product policy; condition-name citation needs a minor addition.",
+      "clinical_expert_review": "pending"
+    }
+  ],
+  "original_failures_preserved": true,
+  "clinical_expert_review": "pending",
+  "type": "post-development regression, not untouched test"
+}

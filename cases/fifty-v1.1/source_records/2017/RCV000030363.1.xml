@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15825759">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004572.3(PKP2):c.336+17T&gt;G AND Cardiomyopathy</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2016-12-06" ID="87866">
+    <ClinVarAccession Acc="RCV000030363" Version="1" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="483">Autosomal unknown</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15256472">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="36684">
+      <Measure Type="single nucleotide variant" ID="45345">
+        <Name>
+          <ElementValue Type="Preferred">NM_004572.3(PKP2):c.336+17T&gt;G</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00018(C)</Attribute>
+          <XRef DB="dbSNP" ID="185681814" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs185681814" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0004(C)</Attribute>
+          <XRef DB="dbSNP" ID="185681814" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.336+17T&gt;G" Accession="LRG_398t1" Type="HGVS, coding, LRG">LRG_398t1:c.336+17T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.336+17T&gt;G" Accession="NM_004572" Version="3" Type="HGVS, coding, RefSeq">NM_004572.3:c.336+17T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.22944T&gt;G" Accession="LRG_398" Type="HGVS, genomic, LRG">LRG_398:g.22944T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.22944T&gt;G" Accession="NG_009000" Version="1" Type="HGVS, genomic, RefSeqGene">NG_009000.1:g.22944T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.32878903A&gt;C" Accession="NC_000012" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000012.12:g.32878903A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.33031837A&gt;C" Accession="NC_000012" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000012.11:g.33031837A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology" />
+          <XRef ID="NM_004572.3:c.336+17T&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>12p11.21</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="32878903" stop="32878903" display_start="32878903" display_stop="32878903" variantLength="1" referenceAllele="A" alternateAllele="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="33031837" stop="33031837" display_start="33031837" display_stop="33031837" variantLength="1" referenceAllele="A" alternateAllele="C" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">plakophilin 2</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">PKP2</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-12-17" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PKP2</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-12-17" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PKP2</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="12" Accession="NC_000012.12" start="32790746" stop="32896846" display_start="32790746" display_stop="32896846" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="12" Accession="NC_000012.11" start="32943679" stop="33049779" display_start="32943679" display_stop="33049779" variantLength="106101" Strand="-" />
+          <XRef ID="5318" DB="Gene" />
+          <XRef Type="MIM" ID="602861" DB="OMIM" />
+          <XRef ID="HGNC:9024" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="185681814" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004572.3(PKP2):c.336+17T&gt;G</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="8589">
+      <Trait ID="16502" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Cardiomyopathy</ElementValue>
+          <XRef ID="Cardiomyopathy/1090" DB="Genetic Alliance" />
+          <XRef ID="85898001" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">CMYO</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="mode of inheritance">Various modes of inheritance</Attribute>
+          <XRef ID="GTR000500688" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="AHRQ, 2013">
+          <ID Source="BookShelf">NBK248310</ID>
+        </Citation>
+        <XRef ID="C0878544" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="57180">
+    <ClinVarSubmissionID localKey="PKP2_336+17T_G_112410" submitter="LabCorp" title="PKP2:c.336+17T&gt;G and Cardiomyopathy" />
+    <ClinVarAccession Acc="SCV000053030" Version="1" Type="SCV" OrgID="500026" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2011-08-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>uncertain</Description>
+    </ClinicalSignificance>
+    <CustomAssertionScore Type="QOD" Value="0" />
+    <CustomAssertionScore Type="aFXN" Value="NA" />
+    <CustomAssertionScore Type="pFXN" Value="0" />
+    <CustomAssertionScore Type="pbGP" Value="NA" />
+    <CustomAssertionScore Type="tbGP" Value="NA" />
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">autosomal unknown</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/pttb9itm/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Tissue>Blood</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <Purpose>assert pathogenicity</Purpose>
+        <MethodType>curation</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles">1</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_004572.3:c.336+17T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Description">intronic mutation</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">PKP2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Cardiomyopathy</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">CMYO</ElementValue>
+        </Symbol>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

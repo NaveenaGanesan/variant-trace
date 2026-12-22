@@ -1,0 +1,1392 @@
+{
+  "access": "Current metadata/abstracts; no historical full-text appraisal",
+  "unique_papers": 141,
+  "papers": [
+    {
+      "rcv_accession": "RCV000168932",
+      "pmid": "15489853",
+      "title": "Mutations in the desmosomal protein plakophilin-2 are common in arrhythmogenic right ventricular cardiomyopathy.",
+      "first_publication_date": "2004-10-17",
+      "access_level": "abstract",
+      "abstract_sha256": "a36551ab9d3e36c037d7e9976bf69e71e21f36295efc30ae10b813b7ba45a612",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168932",
+      "pmid": "20400443",
+      "title": "Desmosomal gene analysis in arrhythmogenic right ventricular dysplasia/cardiomyopathy: spectrum of mutations and clinical impact in practice.",
+      "first_publication_date": "2010-04-16",
+      "access_level": "abstract",
+      "abstract_sha256": "a35bd1dfb9dfadb145442072818ae3e291ee2fad7b754c58fdea3e1d2bde7d3d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000199083",
+      "pmid": "15459969",
+      "title": "Spectrum of PTCH mutations in Italian nevoid basal cell-carcinoma syndrome patients: identification of thirteen novel alleles.",
+      "first_publication_date": "2004-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "91a7102eb264468ab2826c7feaa7911a97db0e8e78ca95ab77b91eac0b93bbd9",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "16917092",
+      "title": "Desmosomal dysfunction due to mutations in desmoplakin causes arrhythmogenic right ventricular dysplasia/cardiomyopathy.",
+      "first_publication_date": "2006-08-17",
+      "access_level": "abstract",
+      "abstract_sha256": "af59d547140817d8e21656ff9cdc35000fe444f5196f9d5e730cbd9a5c3aebf1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "17363426",
+      "title": "Review on the genetics of arrhythmogenic right ventricular dysplasia.",
+      "first_publication_date": "2007-03-15",
+      "access_level": "abstract",
+      "abstract_sha256": "4fc351cd2ae9197a69f8cc653adb0cac31c8e798715428eb0facfd6b9255e920",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "17499243",
+      "title": "Plakins in development and disease.",
+      "first_publication_date": "2007-04-19",
+      "access_level": "abstract",
+      "abstract_sha256": "b999a3abb8a97dd5799e7f7e6211ed0c52c40d06f94dda2babbc6cb23c76ae01",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "18382419",
+      "title": "Mechanisms of disease: molecular genetics of arrhythmogenic right ventricular dysplasia/cardiomyopathy.",
+      "first_publication_date": "2008-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "393e790151cea458c06e211b8630656dab8523ed0c82e7465db28d7bc3642d62",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "18632414",
+      "title": "Arrhythmogenic right ventricular dysplasia: clinical characteristics and identification of novel desmosome gene mutations.",
+      "first_publication_date": "2008-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "95f18d6a0d1665284a532103e948806d905670e96b8d634290d19f88890099f8",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "19178614",
+      "title": "Unique epidermolytic bullous dermatosis with associated lethal cardiomyopathy related to novel desmoplakin mutations.",
+      "first_publication_date": "2008-10-29",
+      "access_level": "abstract",
+      "abstract_sha256": "2114c9b6c08d591e95e1c5f50c9312dfd2b710afe666d2877fa96392e2f413f2",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "19892887",
+      "title": "Animal models of arrhythmogenic cardiomyopathy.",
+      "first_publication_date": "2009-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "d5d30db0ea291ab78a999c13ca6ca7e0e7d3a2ca3f2a2857ab4940f083953c90",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "20129281",
+      "title": "Multiple mutations in desmosomal proteins encoding genes in arrhythmogenic right ventricular cardiomyopathy/dysplasia.",
+      "first_publication_date": "2009-10-12",
+      "access_level": "abstract",
+      "abstract_sha256": "66a61d5074b74c6023377f1a1a3b1c46becbf3e6eea32f19a3e2417dfe4d9201",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "20152563",
+      "title": "Compound and digenic heterozygosity contributes to arrhythmogenic right ventricular cardiomyopathy.",
+      "first_publication_date": "2010-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "6b98855b21c9e2f9f1d93258ebfed3bd934c4158e3fb5df6e2ad7dda427abccb",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018340",
+      "pmid": "27435932",
+      "title": "Postmortem genetic screening for the identification, verification, and reporting of genetic variants contributing to the sudden death of the young.",
+      "first_publication_date": "2016-07-19",
+      "access_level": "abstract",
+      "abstract_sha256": "26f2d182ef9de418f49ea7f19caad5a178483e44e35071f2c56842a542dee808",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "11684629",
+      "title": "Novel cardiac troponin T mutation as a cause of familial dilated cardiomyopathy.",
+      "first_publication_date": "2001-10-01",
+      "access_level": "abstract",
+      "abstract_sha256": "505da1026e5217e68d04eea5bfdba528342a53658556e9c90c65aeb87327d98f",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "14654368",
+      "title": "Cardiac troponin T mutation R141W found in dilated cardiomyopathy stabilizes the troponin T-tropomyosin interaction and causes a Ca2+ desensitization.",
+      "first_publication_date": "2003-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "b1d6a5679a9d4db1314d61ee3d909efcd491594d92c51eb2703bf503c1bc9860",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "15769782",
+      "title": "Mutation screening in dilated cardiomyopathy: prominent role of the beta myosin heavy chain gene.",
+      "first_publication_date": "2005-03-15",
+      "access_level": "abstract",
+      "abstract_sha256": "7a9d276bb1f9c16b71350ac27b7dac4f091c5b85ec877c16e506516cecba3202",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "18349139",
+      "title": "Differential interactions of thin filament proteins in two cardiac troponin T mouse models of hypertrophic and dilated cardiomyopathies.",
+      "first_publication_date": "2008-03-18",
+      "access_level": "abstract",
+      "abstract_sha256": "fac591ee385c536d3e224656160d4b191d97a5a4230937e73cf8ec4adc6140ef",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "18606313",
+      "title": "The changes of the cardiac structure and function in cTnTR141W transgenic mice.",
+      "first_publication_date": "2008-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "0871219a01aed7533c87bfaf0695573b59851ddb375c49c2ce027dfd7d8f973c",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "21846512",
+      "title": "Clinical and mutational spectrum in a cohort of 105 unrelated patients with dilated cardiomyopathy.",
+      "first_publication_date": "2011-08-04",
+      "access_level": "abstract",
+      "abstract_sha256": "427971cfba40b626cda40aca1ac524a1b2334be914583a70e6d4d3a85838bdc6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "23539503",
+      "title": "Familial dilated cardiomyopathy mutations uncouple troponin I phosphorylation from changes in myofibrillar Ca²⁺ sensitivity.",
+      "first_publication_date": "2013-03-27",
+      "access_level": "abstract",
+      "abstract_sha256": "575a89beca10312aa3d2c2d0f6b26e8002926683848015b43c84dbadfd38dba3",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "24367593",
+      "title": "Effects of troponin T cardiomyopathy mutations on the calcium sensitivity of the regulated thin filament and the actomyosin cross-bridge kinetics of human β-cardiac myosin.",
+      "first_publication_date": "2013-12-18",
+      "access_level": "abstract",
+      "abstract_sha256": "131aa37db143c3a71178c6e0057db06682180b3bbaf6e2240caa9e2a259fc6cd",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "24992688",
+      "title": "A novel arginine to tryptophan (R144W) mutation in troponin T (cTnT) gene in an indian multigenerational family with dilated cardiomyopathy (FDCM).",
+      "first_publication_date": "2014-07-03",
+      "access_level": "abstract",
+      "abstract_sha256": "6939c83004ebcfb62faa5eee4e8f0ea3953315e55d2d2e6b9389e2d947e26252",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000168968",
+      "pmid": "26656454",
+      "title": "Exome Sequencing Identifies Pathogenic and Modifier Mutations in a Child With Sporadic Dilated Cardiomyopathy.",
+      "first_publication_date": "2015-12-09",
+      "access_level": "abstract",
+      "abstract_sha256": "2be61ca2a17900bd37395627634f78d4fd3740f835e160c93ab8e11b1cd94e12",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000035564",
+      "pmid": "23690394",
+      "title": "Comparison of echocardiographic and cardiac magnetic resonance imaging in hypertrophic cardiomyopathy sarcomere mutation carriers without left ventricular hypertrophy.",
+      "first_publication_date": "2013-05-20",
+      "access_level": "abstract",
+      "abstract_sha256": "6700615a396df7165d4428ad8aa227321d1feff26371e570a0338f29df502009",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000035564",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "9328481",
+      "title": "Molecular genetic and phenotypic analysis reveals differences between TSC1 and TSC2 associated familial and sporadic tuberous sclerosis.",
+      "first_publication_date": "1997-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "fae938d17667b3e5869b5f3a591d7d87cc03b172fd0ecf991602983ba87b942c",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "9863590",
+      "title": "Mutations in the TSC1 gene account for a minority of patients with tuberous sclerosis.",
+      "first_publication_date": "1998-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "f0ee856cd5e8871571e98037231fab8ca8efb97853b9cb663bdfec2a7339f82a",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "9924605",
+      "title": "Comprehensive mutational analysis of the TSC1 gene: observations on frequency of mutation, associated features, and nonpenetrance.",
+      "first_publication_date": "1998-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "29431ec9e73f7669bec1b1063d80d92858433597d0bb93328079057ccdc2870a",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "10227394",
+      "title": "Mutational spectrum of the TSC1 gene in a cohort of 225 tuberous sclerosis complex patients: no evidence for genotype-phenotype correlation.",
+      "first_publication_date": "1999-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "b43a29fcced088ca10903782652d4338556b3b0f32aaea59be583f79fa703641",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "10533067",
+      "title": "Analysis of both TSC1 and TSC2 for germline mutations in 126 unrelated patients with tuberous sclerosis.",
+      "first_publication_date": "1999-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "fe70e17819b54ae328fe34df004c145ab69cea295c333107a136982310039b07",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "12112044",
+      "title": "Focal cortical dysplasia of Taylor's balloon cell type: mutational analysis of the TSC1 gene indicates a pathogenic relationship to tuberous sclerosis.",
+      "first_publication_date": "2002-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "bb580a3b6a9a438c3410b80a1c42d863f55a6198cb082ba90e1b3d93b082f090",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "16114042",
+      "title": "Analysis of 65 tuberous sclerosis complex (TSC) patients by TSC2 DGGE, TSC1/TSC2 MLPA, and TSC1 long-range PCR sequencing, and report of 28 novel mutations.",
+      "first_publication_date": "2005-10-01",
+      "access_level": "abstract",
+      "abstract_sha256": "16cc4faaea0fe17d8e752ec203b84bf200cae6b0af8c8b44bed09d2d6ba2fc1c",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "19175396",
+      "title": "Focal cortical dysplasia: a genotype-phenotype analysis of polymorphisms and mutations in the TSC genes.",
+      "first_publication_date": "2009-01-21",
+      "access_level": "abstract",
+      "abstract_sha256": "610e7a2f65497764f1a03fe8a1bfb83903dca4768a3d7ca8ee080f5b5b72f7c9",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000005409",
+      "pmid": "21309039",
+      "title": "Functional assessment of variants in the TSC1 and TSC2 genes identified in individuals with Tuberous Sclerosis Complex.",
+      "first_publication_date": "2011-03-08",
+      "access_level": "abstract",
+      "abstract_sha256": "030bf8739d3b1588ca61bddb2a28473f586421dcbf537b4056eddd7cf7373365",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "10594734",
+      "title": "Striate palmoplantar keratoderma resulting from desmoplakin haploinsufficiency.",
+      "first_publication_date": "1999-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "c0cf2790d520276f63cfb05484c93cc07a74f75d4c8b0577dc117f1dcbd55643",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "19095136",
+      "title": "Left-dominant arrhythmogenic cardiomyopathy: an under-recognized clinical entity.",
+      "first_publication_date": "2008-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "afc5041377f12ab6fa97c1ea5bf847f756e5eb0b6c9f69b52e8bca8bc0eb6115",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "19279339",
+      "title": "A new diagnostic test for arrhythmogenic right ventricular cardiomyopathy.",
+      "first_publication_date": "2009-03-01",
+      "access_level": "abstract",
+      "abstract_sha256": "ec765d4f51d399afa6a1d2198a62cd0fd22b36c51fc44b1d1358b9cde3d2709d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "20864495",
+      "title": "Wide spectrum of desmosomal mutations in Danish patients with arrhythmogenic right ventricular cardiomyopathy.",
+      "first_publication_date": "2010-09-23",
+      "access_level": "abstract",
+      "abstract_sha256": "767ca7d6322e31743e70ccf9d8d2a3c758a419e4ac7a5491a2ad7ff615c5d674",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000155023",
+      "pmid": "24503780",
+      "title": "The landscape of genetic variation in dilated cardiomyopathy as surveyed by clinical DNA sequencing.",
+      "first_publication_date": "2014-02-06",
+      "access_level": "abstract",
+      "abstract_sha256": "f51b9765843ed863c8fd4f574f6a6e85d9e864c1146f81898603fb9d3883e6a1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "12707239",
+      "title": "Hypertrophic cardiomyopathy: distribution of disease genes, spectrum of mutations, and implications for a molecular diagnosis strategy.",
+      "first_publication_date": "2003-04-21",
+      "access_level": "abstract",
+      "abstract_sha256": "928126660bfb9fdb68dc89daebfffe72529813b5f28024e052953aceabaa73fa",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "15607392",
+      "title": "Frequency and clinical expression of cardiac troponin I mutations in 748 consecutive families with hypertrophic cardiomyopathy.",
+      "first_publication_date": "2004-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "6a35e86fa451ee42967f0eb4e4dfde91609590077ee5801594b09d281d195eaf",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "20624503",
+      "title": "Prevalence and spectrum of mutations in a cohort of 192 unrelated patients with hypertrophic cardiomyopathy.",
+      "first_publication_date": "2010-07-30",
+      "access_level": "abstract",
+      "abstract_sha256": "63d4e846b495ff7ea5eb84334fc33884910696fef93ca2f75d238fa9e452cf64",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "22301726",
+      "title": "Hypertrophic cardiomyopathy and planned in vitro fertilization. Genetic testing and clinical evaluation.",
+      "first_publication_date": "2012-06-01",
+      "access_level": "abstract",
+      "abstract_sha256": "9e0bac9f1502649d34cd7e99dbe39de79d89e774597aa5988b279da82d8858d0",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "23540544",
+      "title": "Dramatically different phenotypic expressions of hypertrophic cardiomyopathy in male cousins undergoing cardiac transplantation with identical disease-causing gene mutation.",
+      "first_publication_date": "2013-03-27",
+      "access_level": "abstract",
+      "abstract_sha256": "e5e3fd7ddfba6f4e74407700b50461641e78e54f48407d236b0006e5251f0a73",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157533",
+      "pmid": "26169204",
+      "title": "Identification of rare variants in TNNI3 with atrial fibrillation in a Chinese GeneID population.",
+      "first_publication_date": "2015-07-14",
+      "access_level": "abstract",
+      "abstract_sha256": "1010f0d96aaecbf6a6a78c0af31f95d65cef928cfab1249ea6ba9d1f7c6658af",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "pmid": "7695699",
+      "title": "Crystal and molecular structure of a collagen-like peptide at 1.9 A resolution.",
+      "first_publication_date": "1994-10-01",
+      "access_level": "abstract",
+      "abstract_sha256": "eddc77fcea7a86c9a2742f58c47aa5fee26c7f5e6f5747c5a53486c7e24805b1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "pmid": "19344236",
+      "title": "Collagen structure and stability.",
+      "first_publication_date": "2009-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "242f0d9b2ec7423ce3104f9519eb92534d7d98fb3b29077d0a1afcfd38781e8a",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "pmid": "24922459",
+      "title": "Survival is affected by mutation type and molecular mechanism in vascular Ehlers-Danlos syndrome (EDS type IV).",
+      "first_publication_date": "2014-06-12",
+      "access_level": "abstract",
+      "abstract_sha256": "71b812ee6e16e9755bf79872ea40a40fb0a7714ba70db75cf49a2384f7b4521d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000087530",
+      "pmid": "25758994",
+      "title": "The type of variants at the COL3A1 gene associates with the phenotype and severity of vascular Ehlers-Danlos syndrome.",
+      "first_publication_date": "2015-03-11",
+      "access_level": "abstract",
+      "abstract_sha256": "645bf1db3a32bb002c85e56a00fd89a0a89d798d93f89d2e04a3b32af66ade05",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "9215689",
+      "title": "Germline mutations of the MEN1 gene in familial multiple endocrine neoplasia type 1 and related states.",
+      "first_publication_date": "1997-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "e3e0543d7deead77621b4840ecf669ae5eb194483a29fd7a26861388e0d00533",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "9241276",
+      "title": "Somatic mutation of the MEN1 gene in parathyroid tumours.",
+      "first_publication_date": "1997-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "621384d88b737a6198d9b2bd2a76efcc21594a6471b92af08ddc07790f6874a7",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "9463336",
+      "title": "Characterization of mutations in patients with multiple endocrine neoplasia type 1.",
+      "first_publication_date": "1998-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "7f8c3948a4f516d6c001829931aa7656caec931cac1af8e928e5227222c6c70e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "9683585",
+      "title": "Germ-line mutation analysis in patients with multiple endocrine neoplasia type 1 and related disorders.",
+      "first_publication_date": "1998-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "6c338f63fd2c5d5c994cb31a05b8387c0e48187db1741fcbc9dcf408bbc13273",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "9709921",
+      "title": "Mutation analysis of the MEN1 gene in multiple endocrine neoplasia type 1, familial acromegaly and familial isolated hyperparathyroidism.",
+      "first_publication_date": "1998-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cb8aaa3ff81ffba7e3de10fd3c31d72ab7e9ef770ee306e354faa18247458b3b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "10730900",
+      "title": "Multiple endocrine neoplasia type 1.",
+      "first_publication_date": "1999-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "b3cd95b77e4f371ac86d3337ec9edb8ae42a59d7fefc29e80e35a2673073d13d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "10762295",
+      "title": "Clinical features of multiple endocrine neoplasia type 1 (MEN1) phenocopy without germline MEN1 gene mutations: analysis of 20 Japanese sporadic cases with MEN1.",
+      "first_publication_date": "2000-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "eedf5bc8f0508d42530ea95c22434806a575bd7b97515adc08a5d9a2a2c3fbf6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "11303512",
+      "title": "Founder effect in multiple endocrine    neoplasia type 1 (MEN 1) in Finland.",
+      "first_publication_date": "2001-03-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "11836268",
+      "title": "Pituitary disease in MEN type 1 (MEN1): data from the France-Belgium MEN1 multicenter study.",
+      "first_publication_date": "2002-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "efa4ca8d4ae6935c242dd467da3300980236fdcd344254670b20bf03a35548fb",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "12050235",
+      "title": "Frequent occurrence of an intron 4 mutation in multiple endocrine neoplasia type 1.",
+      "first_publication_date": "2002-06-01",
+      "access_level": "abstract",
+      "abstract_sha256": "1ddb0987727b5afd6d89eddc6b0e8b2e2f7769e2a1f291187086c3a0bc1207bc",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "12112656",
+      "title": "Germline mutation profile of MEN1 in multiple endocrine neoplasia type 1: search for correlation between phenotype and the functional domains of the MEN1 protein.",
+      "first_publication_date": "2002-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "01f14aa3e1665470f1b7884f7554c5e2f8f7bcf75a66e248acf269340a0fc323",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "12652570",
+      "title": "Efficient mutation detection in MEN1 gene using a combination of single-strand conformation polymorphism (MDGA) and heteroduplex analysis.",
+      "first_publication_date": "2003-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "212ff7b7923238cc47fc9da8fe71e1a3c3bac5c7a309ebad9efdc3b3215b5744",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "14985373",
+      "title": "Genetic testing in familial isolated hyperparathyroidism: unexpected results and their implications.",
+      "first_publication_date": "2004-03-01",
+      "access_level": "abstract",
+      "abstract_sha256": "2302ffa821959faa88587a7b7ca9243e1cd7b58d69829a3b4b929207751e8d9e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "15044367",
+      "title": "Tumor suppressor menin regulates expression of insulin-like growth factor binding protein 2.",
+      "first_publication_date": "2004-03-24",
+      "access_level": "abstract",
+      "abstract_sha256": "749c26fbdd577c13e90f0497e7560e09a489d735bff7b1ff77022abafbdd0b92",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "15254225",
+      "title": "Menin missense mutants associated with multiple endocrine neoplasia type 1 are rapidly degraded via the ubiquitin-proteasome pathway.",
+      "first_publication_date": "2004-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "1b209d992b0b83f9cea9affc3750588039cfe6e6e909e8e24ac03e1826522f70",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "16430712",
+      "title": "Genetic analyses in familial isolated hyperparathyroidism: implication for clinical assessment and surgical management.",
+      "first_publication_date": "2006-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "b5ce63a35344e505e1b19f5931bc56f5265efe6ceaf099f0c20b1d00bc99d825",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "17766710",
+      "title": "Multiple endocrine neoplasia type 1 in Northern Finland; clinical features and genotype phenotype correlation.",
+      "first_publication_date": "2007-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "a44e34914a03a3ff363ea34369e965d0b8ed3c5395bf20b25920d5e1b5e61212",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000018183",
+      "pmid": "21819486",
+      "title": "Correlation of mutant menin stability with clinical expression of multiple endocrine neoplasia type 1 and its incomplete forms.",
+      "first_publication_date": "2011-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "572851b8c57cdc60d541d55da7ea3fe56f54b0584c76a48b718f4b17a5275489",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17074",
+      "title": "Regulation of acid proteases during growth, quiescence and starvation in normal and transformed cells.",
+      "first_publication_date": "1977-05-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "11371347",
+      "title": "Mutations in Kir2.1 cause the developmental and episodic electrical phenotypes of Andersen's syndrome.",
+      "first_publication_date": "2001-05-01",
+      "access_level": "abstract",
+      "abstract_sha256": "2f28b8284564db094fb550c49748620c0ea611c67c4fd5155317bd7a29012859",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "12163457",
+      "title": "Functional and clinical characterization of KCNJ2 mutations associated with LQT7 (Andersen syndrome).",
+      "first_publication_date": "2002-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "d1f36f8a3dcfdd19feb13bf7fedbe38d7e015ff9e9a74ba53505022156348bb0",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "12796536",
+      "title": "PIP2 binding residues of Kir2.1 are common targets of mutations causing Andersen syndrome.",
+      "first_publication_date": "2003-06-01",
+      "access_level": "abstract",
+      "abstract_sha256": "8579e190c8a2b24b1866f1c0427f0e3478d8921a8f9a4c94a55857145ebc672b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "12909315",
+      "title": "Andersen mutations of KCNJ2 suppress the native inward rectifier current IK1 in a dominant-negative fashion.",
+      "first_publication_date": "2003-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "45b18be32ab9347e166194128dbd91fbc423a2a5ce3c58dce73519d40fa53b0b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "15852530",
+      "title": "KCNJ2 mutation in intractable ventricular arrhythmia with Andersen's syndrome.",
+      "first_publication_date": "2005-04-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "16217063",
+      "title": "Andersen-Tawil syndrome: new potassium channel mutations and possible phenotypic variation.",
+      "first_publication_date": "2005-10-01",
+      "access_level": "abstract",
+      "abstract_sha256": "38fc4f3899a7206a46fab91cb6f8f356e4148c6ebe371cb3a24f580b36122077",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17074642",
+      "title": "A family with Andersen-Tawil syndrome and dilated cardiomyopathy.",
+      "first_publication_date": "2006-07-21",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17074643",
+      "title": "Andersen-Tawil syndrome: an ever-expanding phenotype?",
+      "first_publication_date": "2006-08-24",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17119796",
+      "title": "Andersen syndrome: an association of periodic paralysis, cardiac arrhythmia and dysmorphic abnormalities.",
+      "first_publication_date": "2006-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "e223dd37539bd9fcc7721d002517b526cfaf566e023c23f56b9ad04c1b85f747",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17211524",
+      "title": "Mutations of KCNJ2 gene associated with Andersen-Tawil syndrome in Korean families.",
+      "first_publication_date": "2007-01-09",
+      "access_level": "abstract",
+      "abstract_sha256": "0621d5118382b036dc1bc6a38d21a4fec2e0b57f0f0db87fb03d052f1f3e29df",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17221872",
+      "title": "Genotype-phenotype correlations of KCNJ2 mutations in Japanese patients with Andersen-Tawil syndrome.",
+      "first_publication_date": "2007-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "25a7639d8334eb6608c0f183e5e78d26fc8f171cff75595463ce4b8f3424f72b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "17568571",
+      "title": "Impaired interaction between the slide helix and the C-terminus of Kir2.1: a novel mechanism of Andersen syndrome.",
+      "first_publication_date": "2007-05-10",
+      "access_level": "abstract",
+      "abstract_sha256": "a05345c2f3a2ec5dc258002d2597c6ed2ffb7f6600463dda9d38c27593430ccf",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "22589293",
+      "title": "Phenotype variability in patients carrying KCNJ2 mutations.",
+      "first_publication_date": "2012-05-15",
+      "access_level": "abstract",
+      "abstract_sha256": "ac39bd12866e722443233dae1af15e417a556435441086bf229369a67c608964",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000009474",
+      "pmid": "25415519",
+      "title": "Andersen-Tawil syndrome with early fixed myopathy.",
+      "first_publication_date": "2014-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "b5575894d1b64bdec1d4b15d9edfad700bc645d97a21d621fc67f6aa34ad0664",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000087651",
+      "pmid": "24922459",
+      "title": "Survival is affected by mutation type and molecular mechanism in vascular Ehlers-Danlos syndrome (EDS type IV).",
+      "first_publication_date": "2014-06-12",
+      "access_level": "abstract",
+      "abstract_sha256": "71b812ee6e16e9755bf79872ea40a40fb0a7714ba70db75cf49a2384f7b4521d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "1568247",
+      "title": "Somatic mutations in the neurofibromatosis 1 gene in human tumors.",
+      "first_publication_date": "1992-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "1cfb1947edfa6ca386792242469696f24de37d1f571d96471b9008cc3482383d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "8264648",
+      "title": "Functional significance of lysine 1423 of neurofibromin and characterization of a second site suppressor which rescues mutations at this residue and suppresses RAS2Val-19-activated phenotypes.",
+      "first_publication_date": "1994-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "26142e3864042b3db652aa3af419da9134e1c9bbc2f8b2cf376cbc8028936759",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "9003501",
+      "title": "Mutational and functional analysis of the neurofibromatosis type 1 (NF1) gene.",
+      "first_publication_date": "1997-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "20373c8f82561a9eb0b37d9c5279b44fbad6703d6205fd3f73d1308e7bfe4dca",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "14722917",
+      "title": "Characterization of the somatic mutational spectrum of the neurofibromatosis type 1 (NF1) gene in neurofibromatosis patients with benign and malignant tumors.",
+      "first_publication_date": "2004-02-01",
+      "access_level": "abstract",
+      "abstract_sha256": "267407a3261d52a3671cdf710ee7d717ee4d88bf94b1d068d87a605bce1000e8",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "16614224",
+      "title": "CTCF mediates interchromosomal colocalization between Igf2/H19 and Wsb1/Nf1.",
+      "first_publication_date": "2006-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "9c0ae9714b9013ee6ec3baf80b21309861205e9648bc374712257437ba9af615",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "22155606",
+      "title": "Neurofibromatosis type 1-associated tumours: their somatic mutational spectrum and pathogenesis.",
+      "first_publication_date": "2011-10-01",
+      "access_level": "abstract",
+      "abstract_sha256": "7fb9822e4b75f65904c519f8bdc20cd88ee281041eab74b9c38ab739d8de44b5",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "22807134",
+      "title": "Assessment of the potential pathogenicity of missense mutations identified in the GTPase-activating protein (GAP)-related domain of the neurofibromatosis type-1 (NF1) gene.",
+      "first_publication_date": "2012-08-06",
+      "access_level": "abstract",
+      "abstract_sha256": "eec2006c25e64fd66d83504aa22c1913727a0714600211bc120f73a26483f080",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000364",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "pmid": "12110947",
+      "title": "Mutations in the cardiac myosin-binding protein C gene are the predominant cause of familial hypertrophic cardiomyopathy in eastern Finland.",
+      "first_publication_date": "2002-04-11",
+      "access_level": "abstract",
+      "abstract_sha256": "61aac659a94c7fdc8221ede52c08e5272745fe66a7110cac022e1002e75c77fa",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "pmid": "22462493",
+      "title": "Two founder mutations in the alpha-tropomyosin and the cardiac myosin-binding protein C genes are common causes of hypertrophic cardiomyopathy in the Finnish population.",
+      "first_publication_date": "2012-04-02",
+      "access_level": "abstract",
+      "abstract_sha256": "7704d895308952e7e53e89c0542cc6b344a355eb7d4e4ac5bf5656f886e806eb",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000035563",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "pmid": "7981692",
+      "title": "Characterization of an intron 31 splice junction mutation in the neurofibromatosis type 1 (NF1) gene.",
+      "first_publication_date": "1994-07-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "pmid": "10712197",
+      "title": "Minor lesion mutational spectrum of the entire NF1 gene does not explain its high mutability but points to a functional domain upstream of the GAP-related domain.",
+      "first_publication_date": "2000-03-01",
+      "access_level": "abstract",
+      "abstract_sha256": "0183a32312e53c255f1ffca86b795ee97955ac4e13acf72548a66e2a7329a3f0",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "pmid": "11704931",
+      "title": "Spinal neurofibromatosis without café-au-lait macules in two families with null mutations of the NF1 gene.",
+      "first_publication_date": "2001-10-18",
+      "access_level": "abstract",
+      "abstract_sha256": "9ba6b2ad0d4af63f88da5f4b8be1d076ecbca9e485589596955d1406e8b3ece6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "pmid": "18546366",
+      "title": "Nature and mRNA effect of 282 different NF1 point mutations: focus on splicing alterations.",
+      "first_publication_date": "2008-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "977f4d132d9c1c8f4d4f68404ca709915fc59c1a8225eed0c047efe61d7fcf99",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000000387",
+      "pmid": "24789688",
+      "title": "Fifty-four novel mutations in the NF1 gene and integrated analyses of the mutations that modulate splicing.",
+      "first_publication_date": "2014-04-24",
+      "access_level": "abstract",
+      "abstract_sha256": "afecc59cad2b8f3a58c5361f919dadc3ac109e46f779ecd62c84003606e068d8",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "16140997",
+      "title": "Multiplicity in polyp count and extracolonic manifestations in 40 Dutch patients with MYH associated polyposis coli (MAP).",
+      "first_publication_date": "2005-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "2a3f8ec5b1ca964dc503867d53f145a26578c3c95a3dc80adc100f87eea6a0ac",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "16557584",
+      "title": "MUTYH-associated polyposis: 70 of 71 patients with biallelic mutations present with an attenuated or atypical phenotype.",
+      "first_publication_date": "2006-08-01",
+      "access_level": "abstract",
+      "abstract_sha256": "235e6165c4ac8673e6a6783db0f3ecf3173d514972c9865bbf4213e17875d2f4",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "16616356",
+      "title": "Novel findings in Swedish patients with MYH-associated polyposis: mutation detection and clinical characterization.",
+      "first_publication_date": "2006-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "d1c88d83bcb9e6ea830f6af207fbdb559852c1d799586345ad19d30a7a79d54c",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "19732775",
+      "title": "Expanded extracolonic tumor spectrum in MUTYH-associated polyposis.",
+      "first_publication_date": "2009-09-02",
+      "access_level": "abstract",
+      "abstract_sha256": "b41567440641e954ce00ab7f543a5fdd6bb993f316fb9199eff0a26d1beba5ca",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "19836313",
+      "title": "Adenine removal activity and bacterial complementation with the human MutY homologue (MUTYH) and Y165C, G382D, P391L and Q324R variants associated with colorectal cancer.",
+      "first_publication_date": "2009-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "4d5ae9a4cb7fcfc915b0e92e986c9f717beb7f54612139118d94dd433db5543b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "20848659",
+      "title": "Adenine DNA glycosylase activity of 14 human MutY homolog (MUTYH) variant proteins found in patients with colorectal polyposis and cancer.",
+      "first_publication_date": "2010-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "f4aa0c62fdfb2231b12282277ded2e3081d167f502b14b1a06ca2f23aa1cb089",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "23322991",
+      "title": "Impaired suppressive activities of human MUTYH variant proteins against oxidative mutagenesis.",
+      "first_publication_date": "2012-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "9f7922e39992cdc7c77aa4930fffc1b3974b6b342a9371256158b413220c3ef4",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191934",
+      "pmid": "25820570",
+      "title": "Functional Complementation Assay for 47 MUTYH Variants in a MutY-Disrupted Escherichia coli Strain.",
+      "first_publication_date": "2015-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "50e754baa61dd0c0ca5b25412b7e6a116342fa1a4c3ff4af40b9a1d1f8a0dd7c",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "pmid": "15272469",
+      "title": "Glycine encephalopathy (nonketotic hyperglycinaemia) : review and update.",
+      "first_publication_date": "2004-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "eedc712cf3d057f1b8f0d79235a8ba1e0c58fd78dee8976d26136d2525d60863",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "pmid": "15824356",
+      "title": "Glycine decarboxylase mutations: a distinctive phenotype of nonketotic hyperglycinemia in adults.",
+      "first_publication_date": "2005-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "efdb7436b11884c48f8428a60d57f4d5a4af1e1c6f37d07f2faec7025f7da526",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "pmid": "16450403",
+      "title": "Comprehensive mutation analysis of GLDC, AMT, and GCSH in nonketotic hyperglycinemia.",
+      "first_publication_date": "2006-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "530f85ba31cadfd134bd84a6e3b9ae8a7112cbf263184fd0422cc3d15194ba83",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "pmid": "26179960",
+      "title": "Biochemical and molecular predictors for prognosis in nonketotic hyperglycinemia.",
+      "first_publication_date": "2015-08-10",
+      "access_level": "abstract",
+      "abstract_sha256": "f4d766745b32bd2820df889ac7537beb5790e14d3f551c8e39786b7eb3f5f3a1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000012769",
+      "pmid": "27362913",
+      "title": "The genetic basis of classic nonketotic hyperglycinemia due to mutations in GLDC and AMT.",
+      "first_publication_date": "2016-06-30",
+      "access_level": "abstract",
+      "abstract_sha256": "a19996c7782a2b45412669607694bf97865670d78f295426fd082933321ee355",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "20507924",
+      "title": "Novel mutations in the long isoform of the USH2A gene in patients with Usher syndrome type II or non-syndromic retinitis pigmentosa.",
+      "first_publication_date": "2010-05-27",
+      "access_level": "abstract",
+      "abstract_sha256": "409fada66447c27b792a326eccd200c3e3be4720d3bb94303f85eb52e5e3e1e7",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "21151602",
+      "title": "Mutation analysis of 272 Spanish families affected by autosomal recessive retinitis pigmentosa using a genotyping microarray.",
+      "first_publication_date": "2010-12-03",
+      "access_level": "abstract",
+      "abstract_sha256": "219c3cd5edfcc779fae02e32e8af1a3f42c08c04c15be5871e7f52bd2de81219",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "22004887",
+      "title": "Mutational screening of the USH2A gene in Spanish USH patients reveals 23 novel pathogenic mutations.",
+      "first_publication_date": "2011-10-17",
+      "access_level": "abstract",
+      "abstract_sha256": "805d4f506e8a8cc94f96194b885de2ba237ac97a4411ab180396b5a720f3c9b8",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "22135276",
+      "title": "Comprehensive sequence analysis of nine Usher syndrome genes in the UK National Collaborative Usher Study.",
+      "first_publication_date": "2011-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "8a3561051cf6757150052b26188dc5ad8778a3770ad4072d2dc592cc25b58653",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "22334370",
+      "title": "Next-generation genetic testing for retinitis pigmentosa.",
+      "first_publication_date": "2012-03-19",
+      "access_level": "abstract",
+      "abstract_sha256": "4b470f6f9bad4478ad9d7258f04525ca28de9a7a5a1293afe79cc6f212fe6b24",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "25097241",
+      "title": "Dependable and efficient clinical utility of target capture-based deep sequencing in molecular diagnosis of retinitis pigmentosa.",
+      "first_publication_date": "2014-08-05",
+      "access_level": "abstract",
+      "abstract_sha256": "ddb2980286f8b0167ce70bf834353004f0bebd487cd768a6d8cbce7d650cc4dc",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "25472526",
+      "title": "Next-generation sequencing-based molecular diagnosis of 82 retinitis pigmentosa probands from Northern Ireland.",
+      "first_publication_date": "2014-12-04",
+      "access_level": "abstract",
+      "abstract_sha256": "996db73e04afdc4539b40b215cf765099ecddf80d18c750ea50eb788d4261c4e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "25649381",
+      "title": "A detailed clinical and molecular survey of subjects with nonsyndromic USH2A retinopathy reveals an allelic hierarchy of disease-causing variants.",
+      "first_publication_date": "2015-02-04",
+      "access_level": "abstract",
+      "abstract_sha256": "3a2b8fced6b4adb785f9bb481b304dedec066f0038c6101090005bc5e3894c85",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000190637",
+      "pmid": "25999674",
+      "title": "The efficacy of microarray screening for autosomal recessive retinitis pigmentosa in routine clinical practice.",
+      "first_publication_date": "2015-04-28",
+      "access_level": "abstract",
+      "abstract_sha256": "7dfcc22e437f220854feef203b48b6888a4e49bd67a05aee52b5d3373a092726",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000199275",
+      "pmid": "9195232",
+      "title": "An efficient and reliable multiplex PCR-SSCP mutation analysis test applied to the human E-cadherin gene.",
+      "first_publication_date": "1997-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "903c2997cfbb265bd13bfcdb36e31988734948baa9158b554ddf0268ff6ab3dd",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000163322",
+      "pmid": "23514105",
+      "title": "Lack of association of rare functional variants in TSC1/TSC2 genes with autism spectrum disorder.",
+      "first_publication_date": "2013-03-20",
+      "access_level": "abstract",
+      "abstract_sha256": "27baddcdad3390a396493c0e4de33328cb11d7546ebaea77ede84b0b20dab45d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "pmid": "16565504",
+      "title": "Generalized lysosome-associated membrane protein-2 defect explains multisystem clinical involvement and allows leukocyte diagnostic screening in Danon disease.",
+      "first_publication_date": "2006-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "1abbc8e4d2d2a22a4696a2740313498b5994a6b7df22f093f63885f3db9a7881",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "pmid": "18312451",
+      "title": "Cardioembolic stroke in Danon disease.",
+      "first_publication_date": "2008-02-26",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000037412",
+      "pmid": "24033266",
+      "title": "A systematic approach to assessing the clinical significance of genetic variants.",
+      "first_publication_date": "2013-11-01",
+      "access_level": "abstract",
+      "abstract_sha256": "cbbecd3121a881c91e4847d2291a77bf6fb7d2818f6f48cd856c5ed7a9a2c37e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000192021",
+      "pmid": "15121795",
+      "title": "LMNA mutation in a 45 year old Japanese subject with Hutchinson-Gilford progeria syndrome.",
+      "first_publication_date": "2004-05-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157539",
+      "pmid": "19412328",
+      "title": "Coding sequence mutations identified in MYH7, TNNT2, SCN5A, CSRP3, LBD3, and TCAP from 313 patients with familial or idiopathic dilated cardiomyopathy.",
+      "first_publication_date": "2008-05-01",
+      "access_level": "abstract",
+      "abstract_sha256": "574bb743719589cbeea33cfd979cf820876d7222dc171b4617404a81f801f02b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000157539",
+      "pmid": "20031601",
+      "title": "Clinical and functional characterization of TNNT2 mutations identified in patients with dilated cardiomyopathy.",
+      "first_publication_date": "2009-05-15",
+      "access_level": "abstract",
+      "abstract_sha256": "4ce89be24020103ceb2cd758e37495585c2fce39778192d6f3d8fa8cdb9d6939",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000004541",
+      "pmid": "1301953",
+      "title": "Gaucher disease: four rare alleles encoding F213I, P289L, T323I, and R463C in type 1 variants.",
+      "first_publication_date": "1992-01-01",
+      "access_level": "metadata_only",
+      "abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000004541",
+      "pmid": "1840477",
+      "title": "A new glucocerebrosidase-gene missense mutation responsible for neuronopathic Gaucher disease in Japanese patients.",
+      "first_publication_date": "1991-12-01",
+      "access_level": "abstract",
+      "abstract_sha256": "bd9ae3db8be30dc3d5aaa2f9dd2d0bf80f01692eccf4361493d09e8904b872cb",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000153894",
+      "pmid": "12083760",
+      "title": "Significant correlation of the SCN1A mutations and severe myoclonic epilepsy in infancy.",
+      "first_publication_date": "2002-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "9e6b4102bb40d39cdb3c8eb7da0373d860282c9b700c6e52155af2f5d68a95ff",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191140",
+      "pmid": "24088041",
+      "title": "Clinical whole-exome sequencing for the diagnosis of mendelian disorders.",
+      "first_publication_date": "2013-10-02",
+      "access_level": "abstract",
+      "abstract_sha256": "68f9dcb5235de70a16168648d75cb19ccda0a257f2c846b638f75bef1111378b",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000191140",
+      "pmid": "26633545",
+      "title": "Molecular diagnostic experience of whole-exome sequencing in adult patients.",
+      "first_publication_date": "2015-12-03",
+      "access_level": "abstract",
+      "abstract_sha256": "e128cafe8c69bd55ac8dbdd58cb4d6b616f3be4d11a311eeff72b363008d95b2",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "pmid": "7717400",
+      "title": "Leaky splicing mutation in the acid maltase gene is associated with delayed onset of glycogenosis type II.",
+      "first_publication_date": "1995-04-01",
+      "access_level": "abstract",
+      "abstract_sha256": "7b1f72b0169675786ac738deeeff2653364d3fc5043a41ab7697fd31106ba492",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "pmid": "9521422",
+      "title": "Glycogen Storage Disease type II: genetic and biochemical analysis of novel mutations in infantile patients from Turkish ancestry.",
+      "first_publication_date": "1998-01-01",
+      "access_level": "abstract",
+      "abstract_sha256": "7a4c8b6e03c1f829db052eac9e3eb7d3b51642436df3f878c0927475a740407f",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "pmid": "17616415",
+      "title": "Glycogen storage disease type II in Spanish patients: high frequency of c.1076-1G>C mutation.",
+      "first_publication_date": "2007-07-05",
+      "access_level": "abstract",
+      "abstract_sha256": "8aaa41e7594040706650e3b116a081c7ac1d64a8168bebdc4a1f2d24dab0f71e",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000169616",
+      "pmid": "24008937",
+      "title": "[Two new mutations in the gene that codes for acid alpha-glucosidase in an adolescent with late-onset Pompe disease].",
+      "first_publication_date": "2013-09-01",
+      "access_level": "abstract",
+      "abstract_sha256": "dbafc48ea7aeff8087443ed25196573054166b44134e9c26c8e3414b832a58a8",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "pmid": "15851159",
+      "title": "Polymorphic ventricular tachycardia and KCNJ2 mutations.",
+      "first_publication_date": "2004-07-01",
+      "access_level": "abstract",
+      "abstract_sha256": "070fe4344c8ccde5edb891be8e457a91d064fcc5c5eb169d005bd40091c34c5f",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "pmid": "15911703",
+      "title": "Electrocardiographic features in Andersen-Tawil syndrome patients with KCNJ2 mutations: characteristic T-U-wave patterns predict the KCNJ2 genotype.",
+      "first_publication_date": "2005-05-23",
+      "access_level": "abstract",
+      "abstract_sha256": "15bc625a9ade65659f3072869b5a362e8a6c94057e96c87be41b949263d25770",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058308",
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "first_publication_date": "2012-06-07",
+      "access_level": "abstract",
+      "abstract_sha256": "3fe9ffccde3344b0912b512dbe30e3af42df9428ed79e250bd054f99adc3c5d6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058292",
+      "pmid": "17210839",
+      "title": "Prevalence of long-QT syndrome gene variants in sudden infant death syndrome.",
+      "first_publication_date": "2007-01-08",
+      "access_level": "abstract",
+      "abstract_sha256": "91ed943421efdfdda7a2c0f1856c859d4a549297c995713e617eb2e888aeb403",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058292",
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "first_publication_date": "2012-06-07",
+      "access_level": "abstract",
+      "abstract_sha256": "3fe9ffccde3344b0912b512dbe30e3af42df9428ed79e250bd054f99adc3c5d6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058290",
+      "pmid": "20817017",
+      "title": "Mutations in the cardiac L-type calcium channel associated with inherited J-wave syndromes and sudden cardiac death.",
+      "first_publication_date": "2010-10-14",
+      "access_level": "abstract",
+      "abstract_sha256": "b933fc879738868cae2287234cd44af096addf3a66ef5960b474457b4f17b9a1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058290",
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "first_publication_date": "2012-06-07",
+      "access_level": "abstract",
+      "abstract_sha256": "3fe9ffccde3344b0912b512dbe30e3af42df9428ed79e250bd054f99adc3c5d6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058287",
+      "pmid": "20817017",
+      "title": "Mutations in the cardiac L-type calcium channel associated with inherited J-wave syndromes and sudden cardiac death.",
+      "first_publication_date": "2010-10-14",
+      "access_level": "abstract",
+      "abstract_sha256": "b933fc879738868cae2287234cd44af096addf3a66ef5960b474457b4f17b9a1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058287",
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "first_publication_date": "2012-06-07",
+      "access_level": "abstract",
+      "abstract_sha256": "3fe9ffccde3344b0912b512dbe30e3af42df9428ed79e250bd054f99adc3c5d6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "pmid": "17224476",
+      "title": "Loss-of-function mutations in the cardiac calcium channel underlie a new clinical entity characterized by ST-segment elevation, short QT intervals, and sudden cardiac death.",
+      "first_publication_date": "2007-01-15",
+      "access_level": "abstract",
+      "abstract_sha256": "15f823e2cc5f66a13cb29301a07b8173159a1c4c1a020da18369bd02ea878685",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "pmid": "20817017",
+      "title": "Mutations in the cardiac L-type calcium channel associated with inherited J-wave syndromes and sudden cardiac death.",
+      "first_publication_date": "2010-10-14",
+      "access_level": "abstract",
+      "abstract_sha256": "b933fc879738868cae2287234cd44af096addf3a66ef5960b474457b4f17b9a1",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "pmid": "22385640",
+      "title": "The Brugada syndrome mutation A39V does not affect surface expression of neuronal rat Cav1.2 channels.",
+      "first_publication_date": "2012-03-02",
+      "access_level": "abstract",
+      "abstract_sha256": "779ce0106351c25ae096617bf9015d1b6a3747f062b48ddcc631cc84eb799e6d",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    },
+    {
+      "rcv_accession": "RCV000058283",
+      "pmid": "22581653",
+      "title": "Paralogous annotation of disease-causing variants in long QT syndrome genes.",
+      "first_publication_date": "2012-06-07",
+      "access_level": "abstract",
+      "abstract_sha256": "3fe9ffccde3344b0912b512dbe30e3af42df9428ed79e250bd054f99adc3c5d6",
+      "review_scope": "Title/date/access and source-attributed relevance; no full-text verification of clinical truth."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000190637",
+  "previous_classification": "Likely pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern USH2A c.10073G>A (p.Cys3358Tyr) and Usher syndrome type 2A, with matching variant and condition identifiers.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV reflected one likely-pathogenic SCV. LMM cited two heterozygous RP individuals, one compound heterozygous RP individual and two compound heterozygous Usher individuals, population rarity and predictions, while acknowledging incomplete evidence.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "LMM revised SCV000245680 from likely pathogenic to pathogenic, reporting over ten RP individuals, at least five compound heterozygotes with a pathogenic second allele, and two atypical Usher presentations with later hearing loss. This is a substantive revised case-based rationale.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "The later record also adds Emory SCV000331781, classified pathogenic with two existing citations but no narrative. This agreeing submission is separate from LMM's revision.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        }
+      ]
+    },
+    {
+      "text": "Four papers are newly listed: 25097241, 25472526, 25649381 and 25999674. Their publication dates span August 2014–April 2015, after the older evaluation but before its January 2016 release: newly listed does not mean newly published between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "PMID:25097241",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:25472526",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:25999674",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    },
+    {
+      "text": "LMM's evaluation moved from August 2014 to January 2016; its submission update was October 2016 and the RCV update December 2016. These dates describe different events.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "The variant-specific abstract associates Cys3358Tyr predominantly with nonsyndromic retinal disease and proposes hearing preservation for retinal-specific alleles. This complicates extrapolation to the RCV's Usher condition despite LMM's atypical-Usher claims; it does not establish benignity.",
+      "citations": [
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "Population observations changed from ESP counts to 33/66704 European ExAC chromosomes; LMM considers both compatible with recessive carriage. Rarity and predictions alone do not establish pathogenicity.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Independence of reported cases, confirmed phase, second-allele classifications and age-dependent hearing findings cannot be verified from the submitter summary and available abstract.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The expanded attributable case and compound-heterozygosity evidence materially strengthens the older basis, while the exact-variant phenotype study raises condition specificity. Experts should inspect case overlap, phase, segregation, second alleles and longitudinal audiology before reassessing the older interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The narrative supports review triage, but decisive patient-level genotypes, pedigrees and audiology are unavailable through abstract-only retrieval. Emory's assertion also lacks a supplied rationale, limiting appraisal of the underlying submissions.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification changes from likely pathogenic to pathogenic, accompanied by LMM's matching SCV revision. The alert is justified by these classification changes, independently of the added agreeing submitter and review-status change.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Patient-level tables, pedigrees and hearing assessments underlying the expanded case summary and phenotype association.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited full reports and supplements for expert verification of unique cases, phase, second alleles, segregation and hearing trajectories.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments/0"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:25649381",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Emory's variant-specific reasoning and evidence weighting.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the submission rationale; determine whether it adds independent observations or reuses published cases.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "20507924",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "USH2A screening and computational missense scoring; the abstract does not identify Cys3358Tyr or verify its reported cases.",
+        "citations": [
+          {
+            "source_id": "PMID:20507924",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "21151602",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Spanish RP cohort screening; no variant-specific genotype or phenotype is supplied in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:21151602",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22004887",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "USH2A screening includes segregation and selected minigene studies; the abstract does not establish an assay result for Cys3358Tyr.",
+        "citations": [
+          {
+            "source_id": "PMID:22004887",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22135276",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Usher cohort study distinguishes phase-informed missense categories; variant-specific phase and segregation remain unavailable.",
+        "citations": [
+          {
+            "source_id": "PMID:22135276",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "22334370",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "RP sequencing cohort with segregation analysis; the abstract does not identify this variant or confirm its reported compound heterozygote.",
+        "citations": [
+          {
+            "source_id": "PMID:22334370",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24033266",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "General variant-assessment framework; it supplies no variant-specific pathogenicity evidence in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:24033266",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25097241",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "RP sequencing validation and diagnostic cohort; assay performance does not establish this variant's pathogenicity.",
+        "citations": [
+          {
+            "source_id": "PMID:25097241",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25472526",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Northern Ireland RP cohort with diagnostic reassessment; this variant and its individual observations are not specified in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:25472526",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25649381",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Explicitly identifies c.10073G>A (Cys3358Tyr) among alleles predominantly associated with nonsyndromic retinal degeneration; variable audiology motivates condition-specific review.",
+        "citations": [
+          {
+            "source_id": "PMID:25649381",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25999674",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "RP microarray cohort and diagnostic yield; the abstract does not establish this variant's genotype, phase or phenotype.",
+        "citations": [
+          {
+            "source_id": "PMID:25999674",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

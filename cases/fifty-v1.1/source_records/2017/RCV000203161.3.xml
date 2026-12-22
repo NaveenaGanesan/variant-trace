@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16882177">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000090.3(COL3A1):c.1804C&gt;A (p.Pro602Thr) AND Ehlers-Danlos syndrome, type 4</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-12-26" DateLastUpdated="2016-12-17" ID="482862">
+    <ClinVarAccession Acc="RCV000203161" Version="3" Type="RCV" DateUpdated="2016-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-06-14">
+      <ReviewStatus>criteria provided, conflicting interpretations</ReviewStatus>
+      <Description>Conflicting interpretations of pathogenicity</Description>
+      <Explanation DataSource="ClinVar" Type="public">Benign(2);Likely benign(1)</Explanation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="16037789">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="16038566">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="16038566">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="136845">
+      <Measure Type="single nucleotide variant" ID="140548">
+        <Name>
+          <ElementValue Type="Preferred">NM_000090.3(COL3A1):c.1804C&gt;A (p.Pro602Thr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00440(A)</Attribute>
+          <XRef DB="dbSNP" ID="35795890" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs35795890" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0046(A)</Attribute>
+          <XRef DB="dbSNP" ID="35795890" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1804C&gt;A" Accession="LRG_3t1" Type="HGVS, coding, LRG">LRG_3t1:c.1804C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1804C&gt;A" Accession="NM_000090" Version="3" Type="HGVS, coding, RefSeq">NM_000090.3:c.1804C&gt;A</Attribute>
+          <XRef ID="292772" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.27835C&gt;A" Accession="LRG_3" Type="HGVS, genomic, LRG">LRG_3:g.27835C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.27835C&gt;A" Accession="NG_007404" Version="1" Type="HGVS, genomic, RefSeqGene">NG_007404.1:g.27835C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.188997207C&gt;A" Accession="NC_000002" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000002.12:g.188997207C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.189861933C&gt;A" Accession="NC_000002" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000002.11:g.189861933C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.P602T:CCT&gt;ACT</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Pro602Thr" Accession="LRG_3p1" Type="HGVS, protein">LRG_3p1:p.Pro602Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Pro602Thr" Accession="P02461" Type="HGVS, protein">P02461:p.Pro602Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Pro602Thr" Accession="NP_000081" Version="1" Type="HGVS, protein, RefSeq">NP_000081.1:p.Pro602Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000090.3:c.1804C&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">P602T</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>2q32.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="188997207" stop="188997207" display_start="188997207" display_stop="188997207" variantLength="1" referenceAllele="C" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="189861933" stop="189861933" display_start="189861933" display_stop="189861933" variantLength="1" referenceAllele="C" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">collagen type III alpha 1 chain</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">COL3A1</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="188974373" stop="189012746" display_start="188974373" display_stop="189012746" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="189839098" stop="189877471" display_start="189839098" display_stop="189877471" variantLength="38374" Strand="+" />
+          <XRef ID="1281" DB="Gene" />
+          <XRef Type="MIM" ID="120180" DB="OMIM" />
+          <XRef ID="HGNC:2201" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef ID="P02461#VAR_001775" DB="UniProtKB" />
+        <XRef Type="rs" ID="35795890" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000090.3(COL3A1):c.1804C&gt;A (p.Pro602Thr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6334">
+      <Trait ID="1585" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Ehlers-Danlos syndrome, type 4</ElementValue>
+          <XRef ID="Ehlers-Danlos+Syndrome+Vascular+Type/2491" DB="Genetic Alliance" />
+          <XRef ID="17025000" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Ehlers-Danlos Syndrome Type IV</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">EDS4</ElementValue>
+          <XRef Type="MIM" ID="130050" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">EDS IV</ElementValue>
+          <XRef Type="MIM" ID="130050" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Vascular Ehlers-Danlos Syndrome (vEDS) is characterized by thin, translucent skin; easy bruising; characteristic facial appearance (in some individuals); and arterial, intestinal, and/or uterine fragility. Vascular dissection or rupture, gastrointestinal perforation, or organ rupture are the presenting signs in the majority of adults identified to have vEDS. Arterial rupture may be preceded by aneurysm, arteriovenous fistulae, or dissection but also may occur spontaneously. Neonates may present with clubfoot and/or congenital dislocation of the hips. In childhood, inguinal hernia, pneumothorax, recurrent joint subluxation or dislocation, and bruising can occur. Pregnancy for women with vEDS has an estimated 5.3% risk for death from peripartum arterial rupture or uterine rupture. One fourth of individuals with vEDS, confirmed by laboratory testing, experienced a major complication by age 20 years and more than 80% by age 40 years. The median age of death in this reviewed population was 50 years.</Attribute>
+          <XRef ID="NBK1494" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000500400" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500403" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501094" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510815" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510818" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519266" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519381" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525815" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525816" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525817" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525925" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528496" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Infancy</Attribute>
+          <XRef ID="286" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="286" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">ehlers_danlos_syndrome_type_iv_2</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301667</ID>
+          <ID Source="BookShelf">NBK1494</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2010">
+          <ID Source="pmc">2987428</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="Orphanet, 2013">
+          <URL>https://www.orpha.net/data/patho/Pro/en/Emergency_Ehlers-DanlosTypeIV-enPro4042.pdf</URL>
+          <CitationText>Orphanet Emergency Guidelines: Type IV Ehlers-Danlos Syndrome</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AHA/ASA, 2014">
+          <ID Source="PubMed">25355838</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="CCS, 2014">
+          <ID Source="PubMed">24882528</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ESC, 2014">
+          <ID Source="PubMed">25173340</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2016">
+          <ID Source="PubMed">27854360</ID>
+          <ID Source="DOI">10.1038/gim.2016.190</ID>
+        </Citation>
+        <XRef ID="C0268338" DB="MedGen" />
+        <XRef ID="286" DB="Orphanet" />
+        <XRef Type="MIM" ID="130050" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="481682" SubmissionName="exome2015-07-31">
+    <ClinVarSubmissionID localKey="NM_000090.3:c.1804C&gt;A|Ehlers-Danlos syndrome, type 4" submitter="Division of Genomic Diagnostics,The Children's Hospital of Philadelphia" submitterDate="2015-08-10" />
+    <ClinVarAccession Acc="SCV000257625" Version="2" Type="SCV" OrgID="165021" DateUpdated="2016-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-07-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">DGD Variant Analysis Guidelines</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/q5qzurm4/dgd_variant_analysis_guidelines.docx</URL>
+        <CitationText>DGD_Variant_Analysis_Guidelines.docx</CitationText>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000090.3:c.1804C&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">COL3A1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Ehlers-Danlos syndrome, type 4</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+    <StudyDescription>Clinical exome data</StudyDescription>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="538679" SubmissionName="2016June">
+    <ClinVarSubmissionID localKey="NM_000090.3:c.1804C&gt;A|MedGen:C0268338" submittedAssembly="GRCh37" submitter="Invitae" submitterDate="2016-06-10" />
+    <ClinVarAccession Acc="SCV000283455" Version="1" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-02-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000090.3:c.1804C&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">COL3A1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0268338" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="739038" SubmissionName="ICSL_2016Q4">
+    <ClinVarSubmissionID localKey="292772|Ehlers-Danlos Syndrome, Vascular Type" submittedAssembly="GRCh37" submitter="Illumina Clinical Services Laboratory,Illumina" submitterDate="2016-10-18" />
+    <ClinVarAccession Acc="SCV000425517" Version="2" Type="SCV" OrgID="504895" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-06-14">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Illumina Clinical Services Laboratory" ID="292772" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ICSL Variant Classification 20161018</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/4jQgNGYk/ICSL_Variant_Classification_20161018.pdf</URL>
+        <CitationText>ICSL_Variant_Classification_20161018.pdf</CitationText>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000090.3:c.1804C&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">COL3A1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Ehlers-Danlos Syndrome, Vascular Type</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

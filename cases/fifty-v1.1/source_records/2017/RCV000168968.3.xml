@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="16359223">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_001001430.2(TNNT2):c.421C&gt;T (p.Arg141Trp) AND Familial hypertrophic cardiomyopathy 2</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-03-29" DateLastUpdated="2016-12-07" ID="399031">
+    <ClinVarAccession Acc="RCV000168968" Version="3" Type="RCV" DateUpdated="2016-12-07" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-02-05">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15622137">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="12414">
+      <Measure Type="single nucleotide variant" ID="27453">
+        <Name>
+          <ElementValue Type="Preferred">NM_001001430.2(TNNT2):c.421C&gt;T (p.Arg141Trp)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0006(T)</Attribute>
+          <XRef DB="dbSNP" ID="74315379" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.421C&gt;T" Accession="NM_001001430" Version="1" Type="HGVS, coding">NM_001001430.1:c.421C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.421C&gt;T" Accession="NM_001001430" Version="2" Type="HGVS, coding, RefSeq">NM_001001430.2:c.421C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.451C&gt;T" Accession="NM_000364" Version="3" Type="HGVS, coding, RefSeq">NM_000364.3:c.451C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.18342C&gt;T" Accession="NG_007556" Version="1" Type="HGVS, genomic, RefSeqGene">NG_007556.1:g.18342C&gt;T</Attribute>
+          <Citation Type="general">
+            <ID Source="PubMed">11684629</ID>
+          </Citation>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.201364336G&gt;A" Accession="NC_000001" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000001.11:g.201364336G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.201333464G&gt;A" Accession="NC_000001" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000001.10:g.201333464G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.451C&gt;T" Accession="NM_000364" Version="2" Type="HGVS, previous">NM_000364.2:c.451C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.R141W:CGG&gt;TGG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg151Trp" Accession="P45379" Type="HGVS, protein">P45379:p.Arg151Trp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg141Trp" Accession="NP_001001430" Version="1" Type="HGVS, protein, RefSeq">NP_001001430.1:p.Arg141Trp</Attribute>
+          <XRef Type="rs" ID="74315379" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg151Trp" Accession="NP_000355" Version="2" Type="HGVS, protein, RefSeq">NP_000355.2:p.Arg151Trp</Attribute>
+          <XRef Type="rs" ID="74315379" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001001430.1:EXON 10</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001001430.2:EXON 10B</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001001430.2:c.421C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R141W</Attribute>
+          <XRef Type="Allelic variant" ID="191045.0007" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R151W</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ARG141TRP</Attribute>
+          <XRef Type="Allelic variant" ID="191045.0007" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>1q32.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="201364336" stop="201364336" display_start="201364336" display_stop="201364336" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="201333464" stop="201333464" display_start="201333464" display_stop="201333464" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">troponin T2, cardiac type</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">TNNT2</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-15" Type="Haploinsufficiency">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TNNT2</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2015-11-15" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=TNNT2</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="201359008" stop="201377828" display_start="201359008" display_stop="201377828" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="201328141" stop="201346804" display_start="201328141" display_stop="201346804" variantLength="18664" Strand="-" />
+          <XRef ID="7139" DB="Gene" />
+          <XRef Type="MIM" ID="191045" DB="OMIM" />
+          <XRef ID="HGNC:11949" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef ID="P45379#VAR_016198" DB="UniProtKB" />
+        <XRef Type="Allelic variant" ID="191045.0007" DB="OMIM" />
+        <XRef Type="rs" ID="74315379" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_001001430.2(TNNT2):c.421C&gt;T (p.Arg141Trp)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="3368">
+      <Trait ID="679" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Familial hypertrophic cardiomyopathy 2</ElementValue>
+          <XRef ID="Familial+hypertrophic+cardiomyopathy+2/8391" DB="Genetic Alliance" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">TNNT2-Related Familial Hypertrophic Cardiomyopathy</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">CMH2</ElementValue>
+          <XRef Type="MIM" ID="115195" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">KFS</ElementValue>
+          <XRef ID="GTR000325425" DB="Genetic Testing Registry (GTR)" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Hypertrophic cardiomyopathy (HCM) is typically defined by the presence of unexplained left ventricular hypertrophy (LVH). Such LVH occurs in a non-dilated ventricle in the absence of other cardiac or systemic disease capable of producing the observed magnitude of increased LV wall thickness, such as pressure overload (e.g., long-standing hypertension, aortic stenosis) or storage/infiltrative disorders (e.g., Fabry disease, amyloidosis). The clinical manifestations of HCM range from asymptomatic LVH to progressive heart failure to sudden cardiac death (SCD), and vary from individual to individual even within the same family. Common symptoms include shortness of breath (particularly with exertion), chest pain, palpitations, orthostasis, presyncope, and syncope. Most often the LVH of HCM becomes apparent during adolescence or young adulthood, although it may also develop late in life, in infancy, or in childhood.</Attribute>
+          <XRef ID="NBK1768" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000238742" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326234" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500436" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509948" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509955" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510784" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511279" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523356" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528433" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530101" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">cardiomyopathy_hypertrophic_2</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301725</ID>
+          <ID Source="BookShelf">NBK1768</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21267010</ID>
+        </Citation>
+        <XRef ID="C1861864" DB="MedGen" />
+        <XRef Type="MIM" ID="115195" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="540880" SubmissionName="2016June">
+    <ClinVarSubmissionID localKey="NM_001001430.2:c.421C&gt;T|MedGen:C1861864" submittedAssembly="GRCh37" submitter="Invitae" submitterDate="2016-06-10" />
+    <ClinVarAccession Acc="SCV000285650" Version="1" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-02-05">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Comment>This sequence change replaces arginine with tryptophan at codon 141 of the TNNT2 protein (p.Arg141Trp). The arginine residue is highly conserved and there is a moderate physicochemical difference between arginine and tryptophan. This variant is not present in population databases (ExAC no frequency). This variant has been reported in individuals and families affected with dilated cardiomyopathy (DCM), segregating with the disease in two multigenerational families (PMID: 11684629, 15769782, 21846512, 24992688). In addition, this variant has been shown to occur de novo in an individual affected with DCM (PMID: 26656454). Experimental studies have shown that this missense alters the myofibrillar Ca2+ sensitivity (PMID: 14654368, 23539503, 24367593). Furthermore, transgenic mice that express this variant exhibited dilated hearts and decreased systolic function (PMID: 18349139, 18606313). In summary, this rare missense variant has been found in multiple affected individuals, segregates with the disease and has been found to have an impact on protein function. For these reasons, it has been classified as Pathogenic.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001001430.2:c.421C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">TNNT2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C1861864" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

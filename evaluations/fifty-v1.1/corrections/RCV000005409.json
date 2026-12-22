@@ -1,0 +1,446 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000005409",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Uncertain significance",
+  "previous_assessment": [
+    {
+      "text": "Identity is preserved: TSC1 c.2194C>T (p.His732Tyr), with the same condition identifier MedGen:C1846389 despite revised condition wording.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV and sole OMIM SCV were Pathogenic without assertion criteria. OMIM attributed to Becker H732Y in 14/40 cases versus 2/200 controls and a germline predisposition hypothesis involving loss of heterozygosity (LOH), while acknowledging unaffected carriers.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/review_status"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The same SCV000025591 changes to Uncertain significance, mirrored by the RCV; no new submitter appears. OMIM explicitly attributes reclassification to Gumbinger (2009) and Rendtorff (2005).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "PMID 19175396 is newly listed; PMID 16114042 was already variant-listed but is newly attached to the SCV. These are older studies incorporated into revised interpretation, not research published between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:16114042",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    },
+    {
+      "text": "Evaluation dates move from 2002-07-01 to 2009-06-01; RCV update dates move from 2015-12-05 to 2016-12-06. These dates describe different events, not publication timing.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "Gumbinger's abstract reports similar TSC sequence-variation frequencies in FCD patients and the normal population, challenging the older enrichment/predisposition basis. OMIM additionally attributes an H732Y polymorphism interpretation to Rendtorff. Neither establishes a definitive benign classification here.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "text": "Becker's abstract retains supporting observations of exon-17 enrichment and LOH in 11 cases. These competing findings require reconciliation rather than treating the later conclusion as settled.",
+      "citations": [
+        {
+          "source_id": "PMID:12112044",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Gumbinger's abstract does not identify H732Y-specific counts; Rendtorff's abstract does not expose its H732Y interpretation. The variant-specific attribution therefore depends on OMIM's narrative.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:16114042",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "text": "The narrative contains legacy nucleotide numbering and an H732T mention alongside H732Y. Original variant mapping should be checked; the structured variant identity remains consistent.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The documented reinterpretation materially challenges the older case-control enrichment and LOH predisposition rationale. Experts should compare H732Y counts, control selection, FCD subtype comparability, tissue testing and variant-specific LOH, and verify Rendtorff's polymorphism attribution. This warrants review without deciding clinical truth.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:12112044",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The supplied rationale suffices for review triage, but abstract-only access leaves material variant-level evidence behind both the original association and later reinterpretation unavailable for appraisal.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:12112044",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:16114042",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification changes from Pathogenic to Uncertain significance, accompanied by the same change in the existing OMIM SCV.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Becker and Gumbinger variant-level tables, subgroup denominators, control ascertainment and H732Y-specific LOH results.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain original tables and methods for expert comparison of the association and its attempted replication.",
+      "citations": [
+        {
+          "source_id": "PMID:12112044",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19175396",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        }
+      ]
+    },
+    {
+      "item": "Rendtorff's original H732Y evidence and basis for calling it a polymorphism.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect the full variant entry and supporting observations to verify OMIM's attribution.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:16114042",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:16114042",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "9328481",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC mutation-spectrum study; abstract lacks H732Y observations. OMIM links it to affected and unaffected carriers, which cannot be independently checked here.",
+        "citations": [
+          {
+            "source_id": "PMID:9328481",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "9863590",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC1 screening reports truncating or absent-protein changes; no H732Y-specific finding appears in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:9863590",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "9924605",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC mutation and penetrance study concerns chain-terminating changes; its abstract does not establish H732Y effects.",
+        "citations": [
+          {
+            "source_id": "PMID:9924605",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "10227394",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC1 cohort and genotype-phenotype analysis; H732Y observations attributed by OMIM are not detailed in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:10227394",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "10533067",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC1/TSC2 germline screening; abstract provides no H732Y-specific or FCD association result.",
+        "citations": [
+          {
+            "source_id": "PMID:10533067",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "12112044",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Original FCD association evidence, mapped to H732Y by OMIM. Abstract reports exon-17 enrichment and LOH, but lacks variant-level tables.",
+        "citations": [
+          {
+            "source_id": "PMID:12112044",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "16114042",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "TSC diagnostic strategy and cohort study. OMIM attributes an H732Y polymorphism assessment, absent from the abstract; assay discussion does not establish H732Y function.",
+        "citations": [
+          {
+            "source_id": "PMID:16114042",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/descriptions/2"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19175396",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "FCD study challenges TSC polymorphism predisposition at cohort level. Abstract does not identify H732Y-specific counts, limiting direct variant inference.",
+        "citations": [
+          {
+            "source_id": "PMID:19175396",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "21309039",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Functional survey of TSC variants; aggregate classifications do not identify an H732Y assay result. No variant-specific functional conclusion is supported.",
+        "citations": [
+          {
+            "source_id": "PMID:21309039",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

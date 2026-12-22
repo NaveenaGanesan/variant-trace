@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15926457">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_144997.5(FLCN):c.1333G&gt;A (p.Ala445Thr) AND Hereditary cancer-predisposing syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-03-23" DateLastUpdated="2016-12-06" ID="390361">
+    <ClinVarAccession Acc="RCV000163302" Version="2" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-10-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15359079">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="3370">
+      <Measure Type="single nucleotide variant" ID="18409">
+        <Name>
+          <ElementValue Type="Preferred">NM_144997.5(FLCN):c.1333G&gt;A (p.Ala445Thr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.001922189759</Attribute>
+          <XRef DB="dbSNP" ID="41419545" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00272(T)</Attribute>
+          <XRef DB="dbSNP" ID="41419545" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs41419545" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0008(T)</Attribute>
+          <XRef DB="dbSNP" ID="41419545" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1333G&gt;A" Accession="LRG_325t1" Type="HGVS, coding, LRG">LRG_325t1:c.1333G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.*6095G&gt;A" Accession="NM_144606" Version="5" Type="HGVS, coding, RefSeq">NM_144606.5:c.*6095G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1333G&gt;A" Accession="NM_144997" Version="5" Type="HGVS, coding, RefSeq">NM_144997.5:c.1333G&gt;A</Attribute>
+          <XRef ID="150013" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.26905G&gt;A" Accession="LRG_325" Type="HGVS, genomic, LRG">LRG_325:g.26905G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.26905G&gt;A" Accession="NG_008001" Version="2" Type="HGVS, genomic, RefSeqGene">NG_008001.2:g.26905G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.17215284C&gt;T" Accession="NC_000017" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000017.11:g.17215284C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.17118598C&gt;T" Accession="NC_000017" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000017.10:g.17118598C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.26905G&gt;A" Accession="NG_008001" Version="1" Type="HGVS, previous">NG_008001.1:g.26905G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.A445T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.[Ala445Thr]</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala445Thr" Accession="LRG_325p1" Type="HGVS, protein">LRG_325p1:p.Ala445Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala445Thr" Accession="Q8NFG4" Type="HGVS, protein">Q8NFG4:p.Ala445Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala445Thr" Accession="NP_659434" Version="2" Type="HGVS, protein, RefSeq">NP_659434.2:p.Ala445Thr</Attribute>
+          <XRef Type="rs" ID="41419545" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_144997.5:EXON 12</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_144997.5:c.1333G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A445T</Attribute>
+          <XRef Type="Allelic variant" ID="607273.0008" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ALA445THR</Attribute>
+          <XRef Type="Allelic variant" ID="607273.0008" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>17p11.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="17215284" stop="17215284" display_start="17215284" display_stop="17215284" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="17118598" stop="17118598" display_start="17118598" display_stop="17118598" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">folliculin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">FLCN</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2016-11-10" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=FLCN</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2016-11-10" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=FLCN</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="17206945" stop="17237188" display_start="17206945" display_stop="17237188" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="17115525" stop="17140501" display_start="17115525" display_stop="17140501" variantLength="24977" Strand="-" />
+          <XRef ID="201163" DB="Gene" />
+          <XRef Type="MIM" ID="607273" DB="OMIM" />
+          <XRef ID="HGNC:27310" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef ID="Q8NFG4#VAR_025361" DB="UniProtKB" />
+        <XRef Type="Allelic variant" ID="607273.0008" DB="OMIM" />
+        <XRef Type="rs" ID="41419545" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_144997.5(FLCN):c.1333G&gt;A (p.Ala445Thr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="13598">
+      <Trait ID="18746" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+          <XRef ID="699346009" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neoplastic Syndromes, Hereditary</ElementValue>
+          <XRef ID="D009386" DB="MeSH" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Tumor predisposition</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cancer predisposition</ElementValue>
+          <XRef ID="Hereditary+Cancer/3345" DB="Genetic Alliance" />
+        </Name>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000320688" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520026" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520029" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520030" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525919" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552078" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552245" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552302" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="IARC, 2008">
+          <ID Source="pmc">3075918</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0027672" DB="MedGen" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="384829">
+    <ClinVarSubmissionID localKey="a62382" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Ambry Genetics" submitterDate="2016-06-24" />
+    <ClinVarAccession Acc="SCV000213830" Version="2" Type="SCV" OrgID="61756" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-10-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Ambry Genetics" ID="a62382" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Ambry Autosomal Dominant and X-Linked criteria (10/2015)</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/aH4uL7vL/mid-7377_ambry_classification_scheme_oct_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_144997.5:c.1333G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">FLCN</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary cancer-predisposing syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0027672" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

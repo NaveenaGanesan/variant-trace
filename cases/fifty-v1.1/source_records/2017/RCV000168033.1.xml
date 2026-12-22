@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="17071265">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000264.3(PTCH1):c.4051A&gt;G (p.Asn1351Asp) AND Gorlin syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-03-29" DateLastUpdated="2016-12-27" ID="398096">
+    <ClinVarAccession Acc="RCV000168033" Version="1" Type="RCV" DateUpdated="2016-12-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="16244780">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="188148">
+      <Measure Type="single nucleotide variant" ID="186099">
+        <Name>
+          <ElementValue Type="Preferred">NM_000264.3(PTCH1):c.4051A&gt;G (p.Asn1351Asp)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.3853A&gt;G" Accession="LRG_515t2" Type="HGVS, coding, LRG">LRG_515t2:c.3853A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4051A&gt;G" Accession="LRG_515t1" Type="HGVS, coding, LRG">LRG_515t1:c.4051A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.3853A&gt;G" Accession="NM_001083602" Version="1" Type="HGVS, coding, RefSeq">NM_001083602.1:c.3853A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4051A&gt;G" Accession="NM_000264" Version="3" Type="HGVS, coding, RefSeq">NM_000264.3:c.4051A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.74761A&gt;G" Accession="LRG_515" Type="HGVS, genomic, LRG">LRG_515:g.74761A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.74761A&gt;G" Accession="NG_007664" Version="1" Type="HGVS, genomic, RefSeqGene">NG_007664.1:g.74761A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.95447205T&gt;C" Accession="NC_000009" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000009.12:g.95447205T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.98209487T&gt;C" Accession="NC_000009" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000009.11:g.98209487T&gt;C</Attribute>
+          <XRef ID="37" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asn1285Asp" Accession="LRG_515p2" Type="HGVS, protein">LRG_515p2:p.Asn1285Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asn1351Asp" Accession="LRG_515p1" Type="HGVS, protein">LRG_515p1:p.Asn1351Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asn1285Asp" Accession="NP_001077071" Version="1" Type="HGVS, protein, RefSeq">NP_001077071.1:p.Asn1285Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Asn1351Asp" Accession="NP_000255" Version="2" Type="HGVS, protein, RefSeq">NP_000255.2:p.Asn1351Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000264.3:c.4051A&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">N1285D</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">N1351D</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>9q22.32</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="95447205" stop="95447205" display_start="95447205" display_stop="95447205" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="98209487" stop="98209487" display_start="98209487" display_stop="98209487" variantLength="1" referenceAllele="T" alternateAllele="C" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">patched 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">PTCH1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2011-12-01" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PTCH1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2011-12-01" Type="Triplosensitivity">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PTCH1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="95442982" stop="95516965" display_start="95442982" display_stop="95516965" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="98205263" stop="98279246" display_start="98205263" display_stop="98279246" variantLength="73984" Strand="-" />
+          <XRef ID="5727" DB="Gene" />
+          <XRef Type="MIM" ID="601309" DB="OMIM" />
+          <XRef ID="HGNC:9585" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="786204103" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000264.3(PTCH1):c.4051A&gt;G (p.Asn1351Asp)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="940">
+      <Trait ID="381" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Gorlin syndrome</ElementValue>
+          <XRef ID="Nevoid+basal+cell+carcinoma+syndrome/5216" DB="Genetic Alliance" />
+          <XRef ID="gorlin-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="69408002" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Basal cell nevus syndrome</ElementValue>
+          <XRef ID="UWMG_1854558" DB="CSER_CC_NCGL; University of Washington Medical Center" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">BCNS</ElementValue>
+          <XRef Type="MIM" ID="109400" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Nevoid basal cell carcinoma syndrome (NBCCS) is characterized by the development of multiple jaw keratocysts, frequently beginning in the second decade of life, and/or basal cell carcinomas (BCCs) usually from the third decade onward. Approximately 60% of individuals have a recognizable appearance with macrocephaly, frontal bossing, coarse facial features, and facial milia. Most individuals have skeletal anomalies (e.g., bifid ribs, wedge-shaped vertebrae). Ectopic calcification, particularly in the falx, is present in more than 90% of affected individuals by age 20 years. Cardiac and ovarian fibromas occur in approximately 2% and 20% of individuals respectively. Approximately 5% of all children with NBCCS develop medulloblastoma (primitive neuroectodermal tumor [PNET]), generally the desmoplastic subtype. The risk of developing medulloblastoma is substantially higher in individuals with an SUFU pathogenic variant (33%) than in those with a PTCH1 pathogenic variant (&lt;2%). Peak incidence is at age one to two years. Life expectancy in NBCCS is not significantly different from average.</Attribute>
+          <XRef ID="NBK1151" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000323827" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327662" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510942" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522328" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528473" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adolescent</Attribute>
+          <XRef ID="377" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="377" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">basal_cell_nevus_syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301330</ID>
+          <ID Source="BookShelf">NBK1151</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21304560</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0004779" DB="MedGen" />
+        <XRef ID="377" DB="Orphanet" />
+        <XRef Type="MIM" ID="109400" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="395346">
+    <ClinVarSubmissionID localKey="NM_000264.3:c.4051A&gt;G|MedGen:C0004779" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000218685" Version="2" Type="SCV" OrgID="500031" DateUpdated="2016-10-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-10-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Uncertain significance</Description>
+      <Comment>This sequence change replaces asparagine with aspartic acid at codon 1351 of the PTCH1 protein (p.Asn1351Asp). The asparagine residue is weakly conserved and there is a small physicochemical difference between asparagine and aspartic acid. This sequence change has not been published in the literature and is not present in population databases. Algorithms developed to predict the effect of missense changes on protein structure and function (SIFT, PolyPhen-2, Align-GVGD) all suggest that this sequence change is likely to be tolerated, but these predictions have not been confirmed by published functional studies. In summary, this is a novel missense change that is not predicted to affect protein function or cause disease. However the evidence is insufficient at this time to prove that conclusively. It has been classified as a Variant of Uncertain Significance.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000264.3:c.4051A&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">PTCH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Gorlin syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0004779" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

@@ -1,0 +1,14 @@
+{
+  "rubric_version": "1.1",
+  "approval_basis": "User instruction to proceed with all four steps",
+  "prompt_sha256": "312375026966554e7457345d4a9d99b6bf670846e515425892d7618f338e63c2",
+  "schema_sha256": "89e99370bbee95567ebd7f2ab132dca03468ae212b3b10c9c808bd7a9c008bb4",
+  "rubric_sha256": "ba88dda65a325640ee90f629032068e6f90c30487c1b7fff03a11fefa0af7044",
+  "prior_commit": "40cc3d7",
+  "changes": [
+    "Three general policy clarifications",
+    "Report version tag 1.1"
+  ],
+  "clinical_adjudication": "pending",
+  "old_scores_changed": false
+}

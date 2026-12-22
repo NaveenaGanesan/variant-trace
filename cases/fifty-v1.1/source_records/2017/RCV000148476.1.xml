@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="17115068">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_004415.3(DSP):c.1696G&gt;A (p.Ala566Thr) AND Arrhythmogenic right ventricular cardiomyopathy</Title>
+  <ReferenceClinVarAssertion DateCreated="2014-12-04" DateLastUpdated="2016-12-31" ID="348276">
+    <ClinVarAccession Acc="RCV000148476" Version="1" Type="RCV" DateUpdated="2016-12-31" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-06-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+      <XRef ID="UWMG_5551509" DB="CSER_CC_NCGL; University of Washington Medical Center" />
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="16290248">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="161226">
+      <Measure Type="single nucleotide variant" ID="171102">
+        <Name>
+          <ElementValue Type="Preferred">NM_004415.3(DSP):c.1696G&gt;A (p.Ala566Thr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00018(A)</Attribute>
+          <XRef DB="dbSNP" ID="148147581" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs148147581" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0002(A)</Attribute>
+          <XRef DB="dbSNP" ID="148147581" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1696G&gt;A" Accession="LRG_423t1" Type="HGVS, coding, LRG">LRG_423t1:c.1696G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1696G&gt;A" Accession="NM_001008844" Version="2" Type="HGVS, coding, RefSeq">NM_001008844.2:c.1696G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1696G&gt;A" Accession="NM_004415" Version="3" Type="HGVS, coding, RefSeq">NM_004415.3:c.1696G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.33922G&gt;A" Accession="LRG_423" Type="HGVS, genomic, LRG">LRG_423:g.33922G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.33922G&gt;A" Accession="NG_008803" Version="1" Type="HGVS, genomic, RefSeqGene">NG_008803.1:g.33922G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.7570558G&gt;A" Accession="NC_000006" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000006.12:g.7570558G&gt;A</Attribute>
+          <XRef ID="UWMG_5551509" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.7570791G&gt;A" Accession="NC_000006" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000006.11:g.7570791G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1696G&gt;A" Accession="NM_001008844" Version="1" Type="HGVS, previous">NM_001008844.1:c.1696G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.1696G&gt;A" Accession="NM_004415" Version="2" Type="HGVS, previous">NM_004415.2:c.1696G&gt;A</Attribute>
+          <XRef ID="647386" DB="Illumina Clinical Services Laboratory,Illumina" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.A566T:GCC&gt;ACC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala566Thr" Accession="LRG_423p1" Type="HGVS, protein">LRG_423p1:p.Ala566Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala566Thr" Accession="NP_001008844" Version="1" Type="HGVS, protein, RefSeq">NP_001008844.1:p.Ala566Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Ala566Thr" Accession="NP_004406" Version="2" Type="HGVS, protein, RefSeq">NP_004406.2:p.Ala566Thr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_004415.2:EXON 13</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_004415.3:c.1696G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A566T</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>6p24.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7570558" stop="7570558" display_start="7570558" display_stop="7570558" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7570791" stop="7570791" display_start="7570791" display_stop="7570791" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">desmoplakin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-14" Type="Haploinsufficiency">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DSP</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2016-01-14" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=DSP</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="6" Accession="NC_000006.12" start="7541575" stop="7586717" display_start="7541575" display_stop="7586717" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="6" Accession="NC_000006.11" start="7541869" stop="7586945" display_start="7541869" display_stop="7586945" variantLength="45077" Strand="+" />
+          <XRef ID="1832" DB="Gene" />
+          <XRef Type="MIM" ID="125647" DB="OMIM" />
+          <XRef ID="HGNC:3052" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="148147581" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_004415.3(DSP):c.1696G&gt;A (p.Ala566Thr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="8771">
+      <Trait ID="6619" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Arrhythmogenic right ventricular cardiomyopathy</ElementValue>
+          <XRef ID="Arrhythmogenic+Right+Ventricular+Cardiomyopathy/587" DB="Genetic Alliance" />
+          <XRef ID="5847" DB="Office of Rare Diseases" />
+          <XRef ID="281170005" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Arrhythmogenic right ventricular dysplasia</ElementValue>
+          <XRef Type="Phenotypic series" ID="PS107970" DB="OMIM" />
+          <XRef ID="5847" DB="Office of Rare Diseases" />
+          <XRef ID="253528005" DB="SNOMED CT" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">ARVD</ElementValue>
+          <XRef ID="5847" DB="Office of Rare Diseases" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">ARVC</ElementValue>
+          <XRef ID="5847" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Arrhythmogenic right ventricular dysplasia/cardiomyopathy (ARVD/C) is characterized by progressive fibrofatty replacement of the myocardium that predisposes to ventricular tachycardia and sudden death in young individuals and athletes. It primarily affects the right ventricle; with time, it may also involve the left ventricle. The presentation of disease is highly variable even within families, and some affected individuals may not meet established clinical criteria. The mean age at diagnosis is 31 years (±13; range: 4-64 years).</Attribute>
+          <XRef ID="NBK1131" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GeneReviews short">NBK1131</Attribute>
+          <XRef ID="NBK1131" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000260587" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000292131" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000292137" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000292145" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323820" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323822" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324491" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324761" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324914" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327665" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500211" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500448" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500470" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500472" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502847" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505544" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000505596" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000508876" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509945" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509946" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509947" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511172" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515873" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519267" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519311" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519384" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520445" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520446" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520488" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520494" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522202" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522203" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522257" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000523333" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000525920" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528497" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528500" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528511" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528516" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528536" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528908" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552114" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552329" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="mode of inheritance">Various modes of inheritance</Attribute>
+          <XRef ID="GTR000500684" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301310</ID>
+          <ID Source="BookShelf">NBK1131</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="AHRQ, 2013">
+          <ID Source="BookShelf">NBK248310</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="HRS/EHRA, 2012">
+          <ID Source="PubMed">21810866</ID>
+        </Citation>
+        <XRef ID="C0349788" DB="MedGen" />
+        <XRef Type="Phenotypic series" ID="PS107970" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="347648" SubmissionName="ESP 6500 variant annotation">
+    <ClinVarSubmissionID localKey="UWMG_5551509" submitter="CSER_CC_NCGL; University of Washington Medical Center" submitterDate="2014-08-28" />
+    <ClinVarAccession Acc="SCV000190178" Version="1" Type="SCV" OrgID="505295" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-06-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="UW Medical Genetics" ID="UWMG_5551509" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal dominant inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001008844.1:c.1696G&gt;A</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="6" start="7570791" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">DSP</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="148147581" Type="rsNumber" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Cardiomyopathy, arrhythmogenic right ventricular</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+    <StudyName>ESP 6500 variant annotation</StudyName>
+    <StudyDescription>Variants classified for the Actionable exomic incidental findings in 6503 participants: challenges of variant classification manuscript</StudyDescription>
+    <Comment>Variants classified for the Actionable exomic incidental findings in 6503 participants: challenges of variant classification manuscript</Comment>
+  </ClinVarAssertion>
+</ClinVarSet>
+

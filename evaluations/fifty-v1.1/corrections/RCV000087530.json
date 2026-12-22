@@ -1,0 +1,372 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000087530",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern COL3A1 c.2168G>A (p.Gly723Asp) and Ehlers-Danlos syndrome, type 4; variant and condition identity are unchanged.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older RCV aggregate and sole SCV000120417 were Pathogenic. The SCV supplied no assertion criteria, comments, descriptions, citations or evaluation date, leaving its underlying basis undocumented.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The later RCV remains Pathogenic. New Invitae SCV000283458 agrees and supplies a rationale; the retained SCV remains Pathogenic without a rationale. This is an added assessment, not a documented reinterpretation by the original submitter.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        }
+      ]
+    },
+    {
+      "text": "Invitae attributes this exact variant to affected patients and cites PMID 24922459. It also invokes population absence, predictions and triple-helix glycine biology. These are newly documented claims relative to the empty older rationale, not independently verified observations.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "Four papers are newly cited in the narrative despite empty structured PMID lists. All were published before the older January 2016 release, so no genuinely new research between snapshots is established.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "PMID:7695699",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:19344236",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:25758994",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    },
+    {
+      "text": "The aggregate review status changes to criteria provided, single submitter. Invitae evaluated on March 8, 2016, updated its SCV on October 29, and the RCV updated December 6; these are distinct from publication dates. The retained SCV also has a changed submitter name and update date without changed interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No opposing SCV classification is present. However, Invitae first describes one affected individual and later two patients without reconciling them; it expressly notes no published functional confirmation of predictions. Rarity, predictions and general structural context do not independently establish pathogenicity.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The clinical abstracts do not name Gly723Asp, so variant mapping, patient independence, phenotype specificity and segregation remain unverified. Whether the original laboratory already considered these cases is unknown.",
+      "citations": [
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:25758994",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The specific increment is Invitae’s attributable report of this variant in affected patients, absent from the older documented basis. This adds clinical support worth expert review even though the labels agree. Experts should verify the cited variant-level cases, reconcile one versus two patients, assess independence and phenotype, and separate clinical observations from structural context, rarity and predictions. This is review triage, not confirmation of pathogenicity.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The explicit clinical claim supports triage, but its underlying case evidence cannot be appraised from the available abstract. The older submitter’s basis is also absent. These material gaps limit appraisal without removing the documented reason for review.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "There is no classification change, substantive submitter disagreement or identity change. The added concordant SCV and review-status improvement do not trigger an alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-level case tables, pedigrees and provenance supporting Invitae’s affected-patient claim, including reconciliation of one versus two patients.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited study’s relevant case material and submitter clarification; verify exact variant mapping, phenotype, segregation and duplicate cases.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:24922459",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "item": "Original laboratory evidence and assessment rationale.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the original SCV evidence to establish whether newly documented observations add independent support or repeat previously considered cases.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "7695699",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes a collagen-like peptide with a Gly-to-Ala substitution and structural effects. It provides general mechanistic context, not a Gly723Asp assay or mapped clinical comparator.",
+        "citations": [
+          {
+            "source_id": "PMID:7695699",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19344236",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract reviews collagen structure and stability. It provides background, without variant-specific clinical or functional evidence.",
+        "citations": [
+          {
+            "source_id": "PMID:19344236",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "24922459",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes COL3A1 natural history in 1,231 individuals and mutation-class associations. Invitae cites it for this variant, but the abstract does not establish the exact variant or case count; variant-specific relevance remains unverified.",
+        "citations": [
+          {
+            "source_id": "PMID:24922459",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25758994",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract reports variant-group associations in 215 patients, including glycine substitutions. It supports disease and mutation-class context but does not identify Gly723Asp or validate its individual effect.",
+        "citations": [
+          {
+            "source_id": "PMID:25758994",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

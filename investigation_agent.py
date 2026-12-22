@@ -23,7 +23,7 @@ from citation_inventory import POLICY_VERSION, citation_inventory
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DATA = ROOT / "cases/public-five"
-RUBRIC_VERSION = "1.0"
+RUBRIC_VERSION = "1.1"
 
 
 class StrictModel(BaseModel):
@@ -90,9 +90,13 @@ class RubricInvestigation(StrictModel):
     paper_assessments: list[PaperAssessment]
 
 
+class CurrentInvestigation(RubricInvestigation):
+    rubric_version: Literal["1.1"]
+
+
 def parse_report(raw):
     value = json.loads(raw)
-    model = RubricInvestigation if "rubric_version" in value else Investigation
+    model = CurrentInvestigation if value.get("rubric_version") == "1.1" else RubricInvestigation if "rubric_version" in value else Investigation
     return model.model_validate(value)
 
 
@@ -145,7 +149,7 @@ Do not quote abstracts; paraphrase concisely. Never claim to have read full text
 For each factual statement or inference cite specific fields using returned source_id and
 RFC6901 pointer relative to its data object: /classification, NOT /data/classification.
 Cite both old and new for comparisons. No invented URLs or sources.
-Apply rubric version 1.0 to expert REVIEW of an older interpretation, not a new diagnosis.
+Apply rubric version 1.1 to expert REVIEW of an older interpretation, not a new diagnosis.
 Return three independent decisions with cited rationales:
 1. change_alert: true for a classification change, changed substantive submitter disagreement,
    or record-identity change. An agreeing new submission or review-status-only change is false.
@@ -158,6 +162,18 @@ Return three independent decisions with cited rationales:
    no_clear_reason when the inspected older basis remains unchallenged and changes are
    administrative, agreeing or unrelated. A new agreeing submission's missing rationale
    alone does NOT force cannot_determine. No-clear-reason is scoped to inspected evidence.
+   Apply these general clarifications after checking identity and specific biological findings:
+   - Explicit correction to literature-catalogue/nonclinical assertion scope, without a
+     documented biological challenge, supports no_clear_reason; alert on the changed label
+     and retain provenance reconciliation. An unexplained loss of assertion remains unresolved.
+   - A new aggregate conflict label with only pathogenic/likely-pathogenic SCVs or only
+     benign/likely-benign SCVs does not alone supply a biological review reason. Preserve
+     confidence differences, inspect all rationales, and alert on the changed aggregate label.
+     Do not group uncertain significance with either direction.
+   - A concordant new SCV warrants review only when specific attributable observations or
+     reinterpretation materially add to the older basis. Name that increment and the expert
+     check it motivates. A repeated mechanism, label, citation count, rarity or prediction
+     alone is insufficient. Do not use an unmapped comparator variant as support.
 3. evidence_coverage: adequate_for_source_appraisal if the evidence behind relevant assertions
    can be appraised; otherwise important_gaps_remain. This concerns underlying assertions,
    not whether a triage decision is possible. Review-warranted AND important-gaps can coexist,
@@ -409,9 +425,9 @@ def render_report(report, store, destination):
     destination.write_text("\n".join(lines), encoding="utf-8")
 
 
-def run_case(client, directory, accession, output, model="gpt-6-astra", max_cents=200):
+def run_case(client, directory, accession, output, model="gpt-6-astra", max_cents=200, cache=ROOT / "data/literature"):
     from openai.lib.beta.agents import FunctionTool
-    store = EvidenceStore(directory, accession)
+    store = EvidenceStore(directory, accession, cache=cache)
     destination = Path(output) / accession
     destination.mkdir(parents=True, exist_ok=True)
     mission = {"rcv_accession": accession, "task": "explanation_of_known_updates", "review_notes_provided": False,
@@ -427,7 +443,7 @@ def run_case(client, directory, accession, output, model="gpt-6-astra", max_cent
              "spend_limit_cents": max_cents, "notes_provided": False, "events": {},
              "instructions_sha256": hashlib.sha256(INSTRUCTIONS.encode()).hexdigest(),
              "rubric_version": RUBRIC_VERSION,
-             "output_schema_sha256": hashlib.sha256(json.dumps(RubricInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest(),
+             "output_schema_sha256": hashlib.sha256(json.dumps(CurrentInvestigation.model_json_schema(), sort_keys=True).encode()).hexdigest(),
              "implementation_sha256": digest(Path(__file__)),
              "citation_policy": POLICY_VERSION,
              "citation_implementation_sha256": digest(ROOT / "citation_inventory.py")}
@@ -442,7 +458,7 @@ def run_case(client, directory, accession, output, model="gpt-6-astra", max_cent
                          "files": [{"type": "inline", "path": "/workspace/mission.json",
                                     "data": base64.b64encode(json.dumps(mission).encode()).decode()}]},
             input="Investigate the case in /workspace/mission.json. Use the retrieval tools, write /workspace/outputs/report.json, and return the structured report.",
-            output_type=RubricInvestigation, tool_handlers={record_tool.name: record_tool, paper_tool.name: paper_tool},
+            output_type=CurrentInvestigation, tool_handlers={record_tool.name: record_tool, paper_tool.name: paper_tool},
             spend_control={"limit": max_cents}, stream=True,
         ).with_result_collection() as stream:
             for event in stream:

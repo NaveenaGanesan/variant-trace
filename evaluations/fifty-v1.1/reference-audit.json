@@ -1,0 +1,13 @@
+{
+  "timing": "Post-inference source audit; original reference remains unchanged",
+  "issues": [
+    {
+      "rcv_accession": "RCV000155023",
+      "field": "reason",
+      "severity": "reference_rationale_defect",
+      "finding": "The frozen explanation calls the older assertions unexplained, but LMM already supplied cardiac cases, one segregating relative and intron-retention evidence. The generated report correctly identifies the older rationale.",
+      "effect": "Review-warranted label may still follow documented reinterpretation/weighting, but reference rationale is not evidence of a new molecular finding. Retain original labels and separately disclose this limitation; do not claim independent adjudication.",
+      "source_pointer": "old:/submissions/0/comments/0"
+    }
+  ]
+}

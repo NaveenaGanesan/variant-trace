@@ -1,0 +1,492 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15804439">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000267.3(NF1):c.4267A&gt;G (p.Lys1423Glu) AND Neurofibromatosis, type 1</Title>
+  <ReferenceClinVarAssertion DateCreated="2012-08-13" DateLastUpdated="2016-12-06" ID="57867">
+    <ClinVarAccession Acc="RCV000000364" Version="5" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-08-04">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+      <XRef ID="59137672" DB="Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine" />
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="15230160">
+        <Attribute Type="Description">In a patient with neurofibromatosis type I (NF1; 162200) and affected members of his family, Li et al. (1992) found an AAG-to-GAG transition at codon 1423 in the NF1 gene, resulting in the substitution of glutamic acid for lysine (K1423E).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16614224</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="15230160">
+        <Attribute Type="Description">The same mutation or a mutation in the same codon leading to substitution of glutamine for lysine through an A-to-C transversion was also observed by Li et al. (1992) as a somatic mutation in adenocarcinoma of the colon, myelodysplastic syndrome, and anaplastic astrocytoma.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16614224</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15230383">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+      <ObservedData ID="15230383">
+        <Attribute integerValue="1" Type="NumFamiliesWithVariant" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="336">
+      <Measure Type="single nucleotide variant" ID="15375">
+        <Name>
+          <ElementValue Type="Preferred">NM_000267.3(NF1):c.4267A&gt;G (p.Lys1423Glu)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00001(G)</Attribute>
+          <XRef DB="dbSNP" ID="137854550" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs137854550" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4267A&gt;G" Accession="LRG_214t1" Type="HGVS, coding, LRG">LRG_214t1:c.4267A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4330A&gt;G" Accession="LRG_214t2" Type="HGVS, coding, LRG">LRG_214t2:c.4330A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4267A&gt;G" Accession="NM_000267" Version="3" Type="HGVS, coding, RefSeq">NM_000267.3:c.4267A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.4330A&gt;G" Accession="NM_001042492" Version="2" Type="HGVS, coding, RefSeq">NM_001042492.2:c.4330A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.168524A&gt;G" Accession="LRG_214" Type="HGVS, genomic, LRG">LRG_214:g.168524A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.168524A&gt;G" Accession="NG_009018" Version="1" Type="HGVS, genomic, RefSeqGene">NG_009018.1:g.168524A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.31258500A&gt;G" Accession="NC_000017" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000017.11:g.31258500A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.29585518A&gt;G" Accession="NC_000017" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000017.10:g.29585518A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Lys1423Glu" Accession="LRG_214p1" Type="HGVS, protein">LRG_214p1:p.Lys1423Glu</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Lys1444Glu" Accession="LRG_214p2" Type="HGVS, protein">LRG_214p2:p.Lys1444Glu</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Lys1423Glu" Accession="NP_000258" Version="1" Type="HGVS, protein, RefSeq">NP_000258.1:p.Lys1423Glu</Attribute>
+          <XRef Type="rs" ID="137854550" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Lys1444Glu" Accession="NP_001035957" Version="1" Type="HGVS, protein, RefSeq">NP_001035957.1:p.Lys1444Glu</Attribute>
+          <XRef Type="rs" ID="137854550" DB="dbSNP" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001042492.2:EXON 32</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000267.3:c.4267A&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">K1423E</Attribute>
+          <XRef Type="Allelic variant" ID="613113.0005" DB="OMIM" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">K1444E</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">LYS1423GLU</Attribute>
+          <XRef Type="Allelic variant" ID="613113.0005" DB="OMIM" />
+        </AttributeSet>
+        <CytogeneticLocation>17q11.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="31258500" stop="31258500" display_start="31258500" display_stop="31258500" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="29585518" stop="29585518" display_start="29585518" display_stop="29585518" variantLength="1" referenceAllele="A" alternateAllele="G" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">neurofibromin 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">NF1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-12" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=NF1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-12" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=NF1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="31094927" stop="31377677" display_start="31094927" display_stop="31377677" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="29421944" stop="29704694" display_start="29421944" display_stop="29704694" variantLength="282751" Strand="+" />
+          <XRef ID="4763" DB="Gene" />
+          <XRef Type="MIM" ID="613113" DB="OMIM" />
+          <XRef ID="HGNC:7765" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="Allelic variant" ID="613113.0005" DB="OMIM" />
+        <XRef Type="rs" ID="137854550" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000267.3(NF1):c.4267A&gt;G (p.Lys1423Glu)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="96">
+      <Trait ID="5630" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Neurofibromatosis, type 1</ElementValue>
+          <XRef ID="Neurofibromatosis+type+1/5174" DB="Genetic Alliance" />
+          <XRef ID="92824003" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">NEUROFIBROMATOSIS, TYPE I</ElementValue>
+          <XRef Type="MIM" ID="162200" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0001" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0002" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0003" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0004" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0005" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0006" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0007" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0008" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0009" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0012" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0013" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0014" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0015" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0016" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0021" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0022" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0023" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0024" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0025" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0029" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0030" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0031" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0032" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0037" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0038" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0040" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0041" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0042" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0043" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0044" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0046" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">NEUROFIBROMATOSIS, PERIPHERAL TYPE</ElementValue>
+          <XRef Type="MIM" ID="162200" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Neurofibromatosis-Noonan syndrome</ElementValue>
+          <XRef ID="R34" DB="Programa de Pós-Graduação em Ciências Genômicas e Biotecnologia,Universidade Católica de Brasília" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">NEUROFIBROMATOSIS, TYPE I, SOMATIC</ElementValue>
+          <XRef Type="Allelic variant" ID="613113.0026" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="613113.0027" DB="OMIM" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">NF1</ElementValue>
+          <XRef Type="MIM" ID="162200" DB="OMIM" />
+          <XRef ID="7866" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Neurofibromatosis 1 (NF1) is characterized by multiple café-au-lait spots, axillary and inguinal freckling, multiple cutaneous neurofibromas, and iris Lisch nodules. Learning disabilities are present in at least 50% of individuals with NF1. Less common but potentially more serious manifestations include plexiform neurofibromas, optic nerve and other central nervous system gliomas, malignant peripheral nerve sheath tumors, scoliosis, tibial dysplasia, and vasculopathy.</Attribute>
+          <XRef ID="NBK1109" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000260605" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000335545" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500115" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500672" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500881" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500970" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500971" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500972" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501087" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501088" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509686" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510677" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510679" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511186" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511188" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514608" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514981" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515566" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520410" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521399" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521546" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522322" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528459" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528533" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529068" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551630" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552305" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Infancy</Attribute>
+          <XRef ID="636" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000260605" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000335545" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500115" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500672" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500881" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500970" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500971" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500972" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501087" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501088" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509686" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510677" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510679" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511186" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000511188" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514608" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514981" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515566" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520393" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520410" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521399" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521505" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000521546" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522322" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528459" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528529" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528533" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528913" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529017" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000529068" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551630" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552183" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552305" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1:3,000</Attribute>
+          <Citation Type="general">
+            <URL>http://onlinelibrary.wiley.com/doi/10.1002/1098-1004(200006)15:6%3C541::AID-HUMU6%3E3.0.CO;2-N/pdf</URL>
+          </Citation>
+          <Citation Type="general">
+            <ID Source="PubMed">10862084</ID>
+          </Citation>
+          <XRef ID="GTR000500115" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-5 / 10 000</Attribute>
+          <XRef ID="636" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Neoplasm</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">neurofibromatosis_type_1</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301288</ID>
+          <ID Source="BookShelf">NBK1109</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="ASCO, 2010">
+          <ID Source="PubMed">20065170</ID>
+        </Citation>
+        <Citation Type="Position Statement" Abbrev="ASHG/ACMG, 1995">
+          <ID Source="pmc">1801355</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2007">
+          <ID Source="PubMed">17636453</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2008">
+          <ID Source="pmc">3111019</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NANETS, 2010">
+          <ID Source="pmc">3419007</ID>
+        </Citation>
+        <XRef ID="C0027831" DB="MedGen" />
+        <XRef ID="636" DB="Orphanet" />
+        <XRef Type="MIM" ID="162200" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="20508">
+    <ClinVarSubmissionID localKey="613113.0005_NEUROFIBROMATOSIS, TYPE I" submitter="OMIM" submitterDate="2016-08-04" title="NF1, LYS1423GLU_NEUROFIBROMATOSIS, TYPE I" />
+    <ClinVarAccession Acc="SCV000020508" Version="3" Type="SCV" OrgID="3" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-08-04">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="OMIM" ID="613113.0005" Type="Allelic variant" />
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In a patient with neurofibromatosis type I (NF1; 162200) and affected members of his family, Li et al. (1992) found an AAG-to-GAG transition at codon 1423 in the NF1 gene, resulting in the substitution of glutamic acid for lysine (K1423E).</Attribute>
+        <Citation>
+          <ID Source="PubMed">16614224</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="162200" Type="MIM" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">The same mutation or a mutation in the same codon leading to substitution of glutamine for lysine through an A-to-C transversion was also observed by Li et al. (1992) as a somatic mutation in adenocarcinoma of the colon, myelodysplastic syndrome, and anaplastic astrocytoma.</Attribute>
+        <Citation>
+          <ID Source="PubMed">16614224</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">NF1, LYS1423GLU</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">LYS1423GLU</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">NF1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="613113.0005" Type="Allelic variant" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">NEUROFIBROMATOSIS, TYPE I</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="507823" SubmissionName="LMM_All_April_2016">
+    <ClinVarSubmissionID localKey="59137672|OMIM:162200" submittedAssembly="GRCh37" submitter="Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine" submitterDate="2016-04-26" />
+    <ClinVarAccession Acc="SCV000271424" Version="1" Type="SCV" OrgID="21766" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-06-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">14722917</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1568247</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22155606</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22807134</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">8264648</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9003501</ID>
+      </Citation>
+      <Comment>The p.Lys1444Glu variant in NF1 (p.Lys1423Glu on transcript NM_000267.3) has been previously reported in at least 5 individuals with Neurofibromatosis type 1 and segregated with disease in 4 affected family members from 1 family (Li 1992, Upadhyaya 1997, Upadhyaya 2004, Laycock-VanSpyke 2011 ). In addition, it has been identified as a somatic variant in individuals with colon adenocarcinoma, anaplastic astrocytoma, and myelodysplasitc syndrome (Li 1992). This variant has also been identified in 1/65426 European chromosomes by the Exome Aggregation Consortium (ExAC, http://exac.broadinstitute.org; dbSNP rs137854550). Please note that for diseases with variable expressivity, pathogenic variants may be present at a low frequency in the general population. Furthermore, in-vitro functional studies provide some evidence that this variant may impact protein function (Li 1992, Poullet 1994, Thomas 2012). This variant is located in the last three bases of the exon, which is part of the 5’ splice region, and computational tools suggest a possible impact to splicing. However, in vitro assays and computational tools may not accurately represent biological function. In summary, this variant meets our criteria to be classified as pathogenic for neurofibromatosis type 1 in an autosomal dominant manner (http://www.partners.org/personalizedmedicine/LMM) based upon segregation studies and functional evidence.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Laboratory for Molecular Medicine" ID="59137672" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal dominant inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LMM Criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">24033266</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+        <FamilyData NumFamiliesWithVariant="1" />
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NM_001042492.2:c.4330A&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">p.Lys1444Glu</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001042492.2:EXON 32</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000017.10:g.29585518A&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">NF1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="137854550" Type="rsNumber" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="162200" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

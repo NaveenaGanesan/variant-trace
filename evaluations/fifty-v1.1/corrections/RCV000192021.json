@@ -1,0 +1,339 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000192021",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate was Pathogenic, supported by one GeneReviews submission, SCV000196628.1, also Pathogenic, without assertion criteria or an explanatory description; it cited PMID 15121795.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is preserved: both snapshots describe LMNA c.1868C>G (p.Thr623Ser), variation 66869, allele 77766, for Hutchinson-Gilford syndrome (MedGen:C0033300).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The same single SCV, classification, review status, citation and absent rationale persist. No revised interpretation, new submission or newly listed research is documented.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        }
+      ]
+    },
+    {
+      "text": "RCV and SCV update dates advance from 2015-12-30 to 2016-12-17, while evaluation remains 2015-01-08; releases advance from 2016-01-04 to 2017-01-04. These are administrative changes in the supplied fields, not documented reevaluation. The cited paper was published in 2004.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "Neither snapshot documents submitter disagreement or a biological challenge. However, the Pathogenic assertion lacks a stated evidentiary rationale, and paper metadata cannot independently substantiate it.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The paper title establishes LMNA/progeria context but does not identify this exact variant. With no abstract or full text, variant mapping, clinical observations and any experimental evidence cannot be assessed.",
+      "citations": [
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/title"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/full_text_read"
+        }
+      ]
+    }
+  ],
+  "review_need": "no_clear_reason",
+  "review_need_rationale": [
+    {
+      "text": "Within the inspected evidence, there is no specific new observation or reinterpretation challenging or materially strengthening the older basis. The unchanged assertion and citation, with date-only updates, supply no clear reason for expert re-review under rubric 1.1. This does not validate pathogenicity; missing original support limits appraisal without blocking this change-based triage.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The underlying assertion cannot be fully appraised: neither snapshot provides criteria or rationale, and the only cited paper has metadata-only access with an empty abstract. These are material gaps even though the documented changes permit triage.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "There is no classification change, substantive submitter disagreement or identity change: both RCV aggregates and the same sole SCV remain Pathogenic for the same variant and condition.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "GeneReviews assertion criteria and variant-specific rationale.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the original submission rationale and evidence mapping for SCV000196628 to assess the basis of its Pathogenic assertion.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/comments"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions"
+        }
+      ]
+    },
+    {
+      "item": "Variant mapping and supporting observations from PMID 15121795; no abstract was supplied and no full text was retrieved.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the article and verify the exact allele and condition, then inspect the reported clinical and any functional evidence before appraising the original assertion.",
+      "citations": [
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:15121795",
+          "pointer": "/full_text_read"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids/0"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "15121795",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Metadata describes an LMNA mutation in a Japanese adult with Hutchinson-Gilford progeria syndrome. The title supports disease context only; exact-variant relevance and findings cannot be established. Published in 2004 and cited in both snapshots, it is not newly listed research. No full text was read.",
+        "citations": [
+          {
+            "source_id": "PMID:15121795",
+            "pointer": "/title"
+          },
+          {
+            "source_id": "PMID:15121795",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "PMID:15121795",
+            "pointer": "/access_level"
+          },
+          {
+            "source_id": "PMID:15121795",
+            "pointer": "/full_text_read"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/pmids/0"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/0/pmids/0"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9854035">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000264.3(PTCH1):c.945+1G&gt;A AND Gorlin syndrome</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-10-11" DateLastUpdated="2015-12-23" ID="474390">
+    <ClinVarAccession Acc="RCV000199083" Version="1" Type="RCV" DateUpdated="2015-12-23" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-05-02">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9297255">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="215987">
+      <Measure Type="single nucleotide variant" ID="212745">
+        <Name>
+          <ElementValue Type="Preferred">NM_000264.3(PTCH1):c.945+1G&gt;A</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.747+1G&gt;A">LRG_515t2:c.747+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.945+1G&gt;A">LRG_515t1:c.945+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.747+1G&gt;A">NM_001083602.1:c.747+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.945+1G&gt;A">NM_000264.3:c.945+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.41577G&gt;A">LRG_515:g.41577G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.41577G&gt;A">NG_007664.1:g.41577G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.95480389C&gt;T" integerValue="38">NC_000009.12:g.95480389C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.98242671C&gt;T" integerValue="37">NC_000009.11:g.98242671C&gt;T</Attribute>
+          <XRef ID="37" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice donor variant</Attribute>
+          <XRef ID="SO:0001575" DB="Sequence Ontology" />
+          <XRef ID="NM_000264.3:c.945+1G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <CytogeneticLocation>9q22.32</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="95480389" stop="95480389" display_start="95480389" display_stop="95480389" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="98242671" stop="98242671" display_start="98242671" display_stop="98242671" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">patched 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">PTCH1</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2011-12-01" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PTCH1</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2011-12-01" Type="Triplosensitivity">Little evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>http://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=PTCH1</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="9" Accession="NC_000009.12" start="95442981" stop="95516964" display_start="95442981" display_stop="95516964" variantLength="73984" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="9" Accession="NC_000009.11" start="98205263" stop="98279246" display_start="98205263" display_stop="98279246" variantLength="73984" Strand="-" />
+          <XRef ID="5727" DB="Gene" />
+          <XRef Type="MIM" ID="601309" DB="OMIM" />
+          <XRef ID="HGNC:9585" DB="HGNC" />
+        </MeasureRelationship>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000264.3(PTCH1):c.945+1G&gt;A</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="940">
+      <Trait ID="381" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Gorlin syndrome</ElementValue>
+          <XRef ID="Nevoid+basal+cell+carcinoma+syndrome/5216" DB="Genetic Alliance" />
+          <XRef ID="gorlin-syndrome" DB="Genetics Home Reference" />
+          <XRef ID="69408002" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Nevoid basal cell carcinoma syndrome</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">BCNS</ElementValue>
+          <XRef Type="MIM" ID="109400" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">NBCCS</ElementValue>
+          <XRef Type="MIM" ID="109400" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Nevoid basal cell carcinoma syndrome (NBCCS) is characterized by the development of multiple jaw keratocysts, frequently beginning in the second decade of life, and/or basal cell carcinomas (BCCs) usually from the third decade onward. Approximately 60% of individuals have a recognizable appearance with macrocephaly, frontal bossing, coarse facial features, and facial milia. Most individuals have skeletal anomalies (e.g., bifid ribs, wedge-shaped vertebrae). Ectopic calcification, particularly in the falx, is present in more than 90% of affected individuals by age 20 years. Cardiac and ovarian fibromas occur in approximately 2% and 20% of individuals respectively. Approximately 5% of all children with NBCCS develop medulloblastoma (primitive neuroectodermal tumor [PNET]), generally the desmoplastic subtype. The risk of developing medulloblastoma is substantially higher in individuals with an SUFU pathogenic variant (33%) than in those with a PTCH1 pathogenic variant (&lt;2%). Peak incidence is at age one to two years. Life expectancy in NBCCS is not significantly different from average.</Attribute>
+          <XRef ID="NBK1151" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000323827" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000327662" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000510942" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522328" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528473" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528930" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adolescent</Attribute>
+          <XRef ID="377" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="377" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301330</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="NSGC, 2004">
+          <ID Source="PubMed">15604628</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21304560</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <XRef ID="C0004779" DB="MedGen" />
+        <XRef ID="377" DB="Orphanet" />
+        <XRef Type="MIM" ID="109400" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="468783" SubmissionName="2015September">
+    <ClinVarSubmissionID localKey="NM_000264.3:c.945+1G&gt;A|MedGen:C0004779" submitter="Invitae" submitterDate="2015-09-11" />
+    <ClinVarAccession Acc="SCV000253689" Version="1" Type="SCV" OrgID="500031" DateUpdated="2015-12-11" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-05-02">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+      <Comment>This sequence change affects a donor splice site in intron 6. It is expected to disrupt mRNA splicing and likely results in an absent or disrupted protein product. While this particular variant has not been reported in the literature, truncating variants in PTCH1 are known to be pathogenic (PMID: 15459969). For these reasons, this variant has been classified as Likely Pathogenic.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <URL>https://www.invitae.com/en/variant-classification/</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000264.3:c.945+1G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">PTCH1</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Gorlin syndrome</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0004779" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

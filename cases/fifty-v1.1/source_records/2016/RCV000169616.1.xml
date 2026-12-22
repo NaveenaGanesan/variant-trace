@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9654445">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000152.3(GAA):c.668G&gt;A (p.Arg223His) AND Glycogen storage disease, type II</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-03-29" DateLastUpdated="2015-12-05" ID="399679">
+    <ClinVarAccession Acc="RCV000169616" Version="1" Type="RCV" DateUpdated="2015-12-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-02-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+      <XRef ID="282323" DB="Counsyl" />
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9117262">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="92488">
+      <Measure Type="single nucleotide variant" ID="98397">
+        <Name>
+          <ElementValue Type="Preferred">NM_000152.3(GAA):c.668G&gt;A (p.Arg223His)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.672408489695</Attribute>
+          <XRef DB="dbSNP" ID="1042395" />
+          <XRef DB="NHLBI GO Exome Sequencing Project (ESP)" ID="ESP6500SI-V2" URL="http://evs.gs.washington.edu/EVS/" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.3976(G)</Attribute>
+          <XRef DB="dbSNP" ID="1042395" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.668G&gt;A">LRG_673t1:c.668G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.668G&gt;A">NM_000152.3:c.668G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.9315G&gt;A">LRG_673:g.9315G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.9315G&gt;A">NG_009822.1:g.9315G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.80105870G&gt;A" integerValue="38">NC_000017.11:g.80105870G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.78079669G&gt;A" integerValue="37">NC_000017.10:g.78079669G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Arg223His">LRG_673p1:p.Arg223His</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Arg223His">NP_000143.2:p.Arg223His</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000152.3:Ex3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_000152.3:c.668G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R223H</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>17q25.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="80105870" stop="80105870" display_start="80105870" display_stop="80105870" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="78079669" stop="78079669" display_start="78079669" display_stop="78079669" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">glucosidase, alpha; acid</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">GAA</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="17" Accession="NC_000017.11" start="80101530" stop="80119880" display_start="80101530" display_stop="80119880" variantLength="18341" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="17" Accession="NC_000017.10" start="78075354" stop="78093678" display_start="78075354" display_stop="78093678" variantLength="18325" Strand="+" />
+          <XRef ID="2548" DB="Gene" />
+          <XRef Type="MIM" ID="606800" DB="OMIM" />
+          <XRef ID="HGNC:4065" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef Type="rs" ID="1042395" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000152.3(GAA):c.668G&gt;A (p.Arg223His)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1104">
+      <Trait ID="1936" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Glycogen storage disease, type II</ElementValue>
+          <XRef ID="Glycogen+Storage+Disease+Type+2/3122" DB="Genetic Alliance" />
+          <XRef ID="237967002" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GLYCOGEN STORAGE DISEASE II</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606800.0012" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606800.0014" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606800.0015" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="606800.0018" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ACID ALPHA-GLUCOSIDASE DEFICIENCY</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GLYCOGENOSIS, GENERALIZED, CARDIAC FORM</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GSD II</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Deficiency of alpha-glucosidase</ElementValue>
+          <XRef ID="124462004" DB="SNOMED CT" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Pompe disease</ElementValue>
+          <XRef ID="pompe-disease" DB="Genetics Home Reference" />
+          <XRef ID="5714" DB="Office of Rare Diseases" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Glycogen storage disease type 2</ElementValue>
+          <XRef ID="5714" DB="Office of Rare Diseases" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Glycogen Storage Disease Type II (Pompe Disease)</ElementValue>
+          <XRef ID="NBK1261" DB="GeneReviews" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">GSD2</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">AMD</ElementValue>
+          <XRef Type="MIM" ID="232300" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Glycogen storage disease type II (GSD II), or Pompe disease, is classified by age of onset, organ involvement, severity, and rate of progression. Classic infantile-onset Pompe disease may be apparent in utero but more often presents in the first two months of life with hypotonia, generalized muscle weakness, cardiomegaly and hypertrophic cardiomyopathy, feeding difficulties, failure to thrive, respiratory distress, and hearing loss. Without treatment by enzyme replacement therapy (ERT), classic infantile-onset Pompe disease commonly results in death in the first year of life from progressive left ventricular outflow obstruction. The non-classic variant of infantile-onset Pompe disease usually presents within the first year of life with motor delays and/or slowly progressive muscle weakness, typically resulting in death from ventilatory failure in early childhood. Cardiomegaly can be seen, but heart disease is not a major source of morbidity. Late-onset (i.e., childhood, juvenile, and adult-onset) Pompe disease is characterized by proximal muscle weakness and respiratory insufficiency; clinically significant cardiac involvement is uncommon in the late-onset form.</Attribute>
+          <XRef ID="NBK1261" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000246735" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000311736" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325412" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501650" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501652" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502897" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502942" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502944" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502950" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000502955" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000506559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000507585" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519366" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519384" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520061" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520062" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520063" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522285" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Antenatal</Attribute>
+          <XRef ID="365" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 1 000 000</Attribute>
+          <XRef ID="365" DB="Orphanet" />
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301438</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2006">
+          <ID Source="pmc">3110959</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ESC, 2014">
+          <ID Source="PubMed">25173338</ID>
+        </Citation>
+        <XRef ID="C0017921" DB="MedGen" />
+        <XRef ID="365" DB="Orphanet" />
+        <XRef Type="MIM" ID="232300" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="397898" SubmissionName="Counsyl_2015_03_01">
+    <ClinVarSubmissionID localKey="NM_000152.3(GAA):c.668G&gt;A" localKeyIsSubmitted="1" submitter="Counsyl" submitterDate="2015-03-11" />
+    <ClinVarAccession Acc="SCV000221142" Version="1" Type="SCV" OrgID="320494" DateUpdated="2015-06-27" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-02-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely benign</Description>
+      <Citation>
+        <ID Source="PubMed">7717400</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9521422</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">17616415</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24008937</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Counsyl" ID="282323" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Counsyl Autosomal and X-linked Recessive Disease Classification criteria (2015)</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/4yisoce9/mdi-5618_320494_counsyl_autosomal_and_x-linked_recessive_disease_classification_criteria_(2015).pdf</URL>
+        <CitationText>Counsyl Autosomal and X-linked Recessive Disease Classification criteria (2015)</CitationText>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000152.3:c.668G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">GAA</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Glycogen storage disease, type II</ElementValue>
+        </Name>
+        <XRef DB="OMIM" ID="232300" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

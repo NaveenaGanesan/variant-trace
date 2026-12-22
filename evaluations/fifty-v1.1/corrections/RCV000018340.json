@@ -1,0 +1,417 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000018340",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Uncertain significance",
+  "previous_assessment": [
+    {
+      "text": "The snapshots concern the same DSP c.88G>A (p.Val30Met) allele and ARVC type 8 condition. Genomic coordinates are unchanged despite transcript version .2 becoming .3.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/locations"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/locations"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older pathogenic RCV aggregate contained one OMIM SCV, SCV000038619.2, without assertion criteria. Its description attributed identification in an affected patient to Yang et al.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "The existing OMIM SCV was revised to version 3 and uncertain significance; no additional submitter appears. OMIM states that phenotype contribution was unconfirmed and reports 149/47,946 ExAC alleles, including one homozygous individual, attributed to Hamosh (2016).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        }
+      ]
+    },
+    {
+      "text": "RCV update dates changed from 2015-12-05 to 2016-12-06, while last evaluation remains 2006-09-15 and review status remains unchanged. These dates do not date the underlying research.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "PMID 27435932 is newly listed and was published on 2016-07-19, after the older release. This is new research, but its abstract supplies no Val30Met-specific finding; the revised SCV still lists only PMID 16917092.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/pmids"
+        },
+        {
+          "source_id": "PMID:27435932",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:27435932",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "OMIM’s population observation challenges the older causal interpretation. Conversely, the original abstract reports V30M localization and plakoglobin-binding defects and embryonic abnormalities during transgene attempts. These functional observations require reconciliation with population evidence; the R2834H mouse findings cannot be transferred to V30M.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "The ExAC observation is a submitter-attributed report, without ancestry, quality, or carrier phenotype details. A homozygous observation alone does not establish clinical benignity.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        }
+      ]
+    },
+    {
+      "text": "Paper access is abstract-only and current bibliography, not a historical full-text appraisal; the original experimental controls and clinical segregation cannot be assessed fully.",
+      "citations": [
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/limitation"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The documented population observation and explicit reconsideration of phenotype contribution materially challenge the older patient-based pathogenic assertion. Experts should inspect population frequency compatibility, carrier ascertainment, segregation, and the clinical relevance of the V30M functional assays. This supports review without assigning a new clinical classification.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The stated rationale is sufficient for review triage, but the underlying population data and full experimental/clinical evidence are unavailable, limiting appraisal of both assertions.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "change_alert": true,
+  "change_alert_reason": [
+    {
+      "text": "Both the RCV aggregate and its sole OMIM SCV changed from pathogenic to uncertain significance, triggering an alert independently of the review decision.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/classification"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Underlying ExAC counts, ancestry strata, quality metrics, and homozygote phenotype/ascertainment.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited historical population extract and evaluate compatibility with the proposed disease model.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0/descriptions/2"
+        }
+      ]
+    },
+    {
+      "item": "Original V30M assay controls, experimental detail, patient data, and segregation evidence beyond the abstract.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect the original article and supplements for variant-specific clinical and functional support.",
+      "citations": [
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:16917092",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "item": "Variant-level tables for newly listed PMID 27435932; its abstract does not identify Val30Met.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Check tables for exact allele mapping before using this paper as variant-specific evidence.",
+      "citations": [
+        {
+          "source_id": "PMID:27435932",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:27435932",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "16917092",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Reports V30M in a proband screen and V30M-specific localization/binding defects; embryonic findings require full-method appraisal. Adult transgenic results concern R2834H.",
+        "citations": [
+          {
+            "source_id": "PMID:16917092",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "17363426",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Genetics review; abstract provides no Val30Met-specific evidence.",
+        "citations": [
+          {
+            "source_id": "PMID:17363426",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "17499243",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Plakin biology review; no Val30Met-specific finding in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:17499243",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "18382419",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Disease genetics review discussing penetrance and modifiers; no Val30Met-specific result in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:18382419",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "18632414",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Taiwanese ARVD cohort reports novel desmosomal variants; abstract does not map its DSP finding to Val30Met.",
+        "citations": [
+          {
+            "source_id": "PMID:18632414",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19178614",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Cardiocutaneous case involves two novel nonsense DSP variants, not evidence specific to this missense allele.",
+        "citations": [
+          {
+            "source_id": "PMID:19178614",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19892887",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Animal-model review; abstract does not establish a Val30Met-specific result.",
+        "citations": [
+          {
+            "source_id": "PMID:19892887",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "20129281",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Multiple-variant ARVC cohort provides inheritance context; Val30Met is not identified in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:20129281",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "20152563",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Compound/digenic inheritance study includes DSP findings, but abstract does not map cases or controls to Val30Met.",
+        "citations": [
+          {
+            "source_id": "PMID:20152563",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "27435932",
+      "relevance": "methodological",
+      "assessment": {
+        "text": "Molecular-autopsy cohort illustrates screening and reporting; abstract gives no Val30Met-specific observation or reclassification rationale.",
+        "citations": [
+          {
+            "source_id": "PMID:27435932",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    }
+  ]
+}

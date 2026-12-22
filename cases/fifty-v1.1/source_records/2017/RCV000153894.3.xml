@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="17106469">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_006920.4(SCN1A):c.2758C&gt;T (p.Arg920Cys) AND Generalized epilepsy with febrile seizures plus, type 2</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-01-29" DateLastUpdated="2016-12-29" ID="365624">
+    <ClinVarAccession Acc="RCV000153894" Version="3" Type="RCV" DateUpdated="2016-12-29" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-04-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="16279981">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="68598">
+      <Measure Type="single nucleotide variant" ID="79490">
+        <Name>
+          <ElementValue Type="Preferred">NM_006920.4(SCN1A):c.2758C&gt;T (p.Arg920Cys)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Change="c.2758C&gt;T" Accession="LRG_8t1" Type="HGVS, coding, LRG">LRG_8t1:c.2758C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.2758C&gt;T" Accession="NM_006920" Version="4" Type="HGVS, coding, RefSeq">NM_006920.4:c.2758C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.2791C&gt;T" Accession="NM_001165963" Version="1" Type="HGVS, coding, RefSeq">NM_001165963.1:c.2791C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.40709C&gt;T" Accession="LRG_8" Type="HGVS, genomic, LRG">LRG_8:g.40709C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.40709C&gt;T" Accession="NG_011906" Version="1" Type="HGVS, genomic, RefSeqGene">NG_011906.1:g.40709C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.166037931G&gt;A" Accession="NC_000002" Version="12" Type="HGVS, genomic, top level" integerValue="38">NC_000002.12:g.166037931G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.166894441G&gt;A" Accession="NC_000002" Version="11" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000002.11:g.166894441G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, non-validated">AF225985.1:c.2761C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.R931C:CGC&gt;TGC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg920Cys" Accession="LRG_8p1" Type="HGVS, protein">LRG_8p1:p.Arg920Cys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg920Cys" Accession="NP_008851" Version="3" Type="HGVS, protein, RefSeq">NP_008851.3:p.Arg920Cys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Arg931Cys" Accession="NP_001159435" Version="1" Type="HGVS, protein, RefSeq">NP_001159435.1:p.Arg931Cys</Attribute>
+          <XRef ID="CM024303" DB="HGMD" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_001165963.1:Ex15</Attribute>
+          <XRef ID="CM024303" DB="HGMD" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_006920.4:c.2758C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R920C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">R931C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Arg921Cys</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>2q24.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="166037931" stop="166037931" display_start="166037931" display_stop="166037931" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="166894441" stop="166894441" display_start="166894441" display_stop="166894441" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">sodium voltage-gated channel alpha subunit 1</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">SCN1A</ElementValue>
+          </Symbol>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Haploinsufficiency">Sufficient evidence for dosage pathogenicity</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=SCN1A</URL>
+            </Citation>
+          </AttributeSet>
+          <AttributeSet>
+            <Attribute dateValue="2012-07-06" Type="Triplosensitivity">No evidence available</Attribute>
+            <Citation>
+              <URL>https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=SCN1A</URL>
+            </Citation>
+          </AttributeSet>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="165989160" stop="166149216" display_start="165989160" display_stop="166149216" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="166845669" stop="167005641" display_start="166845669" display_stop="167005641" variantLength="159973" Strand="-" />
+          <XRef ID="6323" DB="Gene" />
+          <XRef Type="MIM" ID="182389" DB="OMIM" />
+          <XRef ID="HGNC:10585" DB="HGNC" />
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">12083760</ID>
+        </Citation>
+        <XRef ID="VAR_029678" DB="UniProtKB/Swiss-Prot" />
+        <XRef Type="rs" ID="121918788" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_006920.4(SCN1A):c.2758C&gt;T (p.Arg920Cys)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="3510">
+      <Trait ID="9389" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Generalized epilepsy with febrile seizures plus, type 2</ElementValue>
+          <XRef ID="Generalized+epilepsy+with+febrile+seizures+plus%2C+type+2/8460" DB="Genetic Alliance" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">GEFS+, TYPE 2</ElementValue>
+          <XRef Type="MIM" ID="604403" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">FEBRILE SEIZURES, FAMILIAL, 3A</ElementValue>
+          <XRef Type="Allelic variant" ID="182389.0015" DB="OMIM" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">GEFSP2</ElementValue>
+          <XRef Type="MIM" ID="604403" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">GEFS+2</ElementValue>
+          <XRef Type="MIM" ID="604403" DB="OMIM" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">SCN1A-related seizure disorders encompass a spectrum that ranges from simple febrile seizures (FS) and generalized epilepsy with febrile seizures plus (GEFS+) at the mild end to Dravet syndrome and intractable childhood epilepsy with generalized tonic-clonic seizures (ICE-GTC) at the severe end. Phenotypes with intractable seizures including Dravet syndrome (also known as severe myoclonic epilepsy in infancy [SMEI] or polymorphic myoclonic epilepsy in infancy [PMEI]) are usually associated with progressive dementia. Less commonly observed phenotypes include myoclonic-astatic epilepsy (MAE or Doose syndrome), Lennox-Gastaut syndrome (LGS), infantile spasms, and vaccine-related encephalopathy and seizures. The phenotype of SCN1A-related seizure disorders can vary even within the same family.</Attribute>
+          <XRef ID="NBK1318" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000515566" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000530238" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000514881" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000335212" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000528614" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000551668" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501686" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000552392" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000519246" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501689" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Childhood</Attribute>
+          <XRef ID="36387" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">epilepsy_generalized_with_febrile_seizures_plus_type_2</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301494</ID>
+          <ID Source="BookShelf">NBK1318</ID>
+        </Citation>
+        <XRef ID="C1858673" DB="MedGen" />
+        <XRef ID="36387" DB="Orphanet" />
+        <XRef Type="MIM" ID="604403" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="361499">
+    <ClinVarSubmissionID localKey="16587_101103" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Emory Genetics Laboratory,Emory University" submitterDate="2016-11-03" />
+    <ClinVarAccession Acc="SCV000203507" Version="4" Type="SCV" OrgID="500060" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-04-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Likely pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Emory Genetics Laboratory" ID="16587" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">EGL Classification Definitions</Attribute>
+      <Citation>
+        <URL>http://geneticslab.emory.edu/emvclass/EGLClassificationDefinitions.php</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Gender>mixed</Gender>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SingleHeterozygote" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="Location">NM_001165963.1:Ex15</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="2" alternateAllele="A" referenceAllele="G" start="166894441" stop="166894441" variantLength="1" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">SCN1A</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="HGMD" ID="CM024303" />
+        <XRef DB="dbSNP" ID="121918788" Type="rsNumber" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="604403" Type="MIM" />
+      </Trait>
+    </TraitSet>
+    <Citation>
+      <URL>http://geneticslab.emory.edu/emvclass/emvclass.php?approved_symbol=SCN1A</URL>
+    </Citation>
+  </ClinVarAssertion>
+</ClinVarSet>
+

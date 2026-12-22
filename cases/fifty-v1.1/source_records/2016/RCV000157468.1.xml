@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9821357">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met) AND Left ventricular noncompaction cardiomyopathy</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-02-05" DateLastUpdated="2015-12-17" ID="372826">
+    <ClinVarAccession Acc="RCV000157468" Version="1" Type="RCV" DateUpdated="2015-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-05-07">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="9271366">
+        <Attribute integerValue="1" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="180505">
+      <Measure Type="single nucleotide variant" ID="178464">
+        <Name>
+          <ElementValue Type="Preferred">NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.14565T&gt;G">NM_001035.2:c.14565T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.781766T&gt;G">NG_008799.2:g.781766T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.237819167T&gt;G" integerValue="38">NC_000001.11:g.237819167T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.237982467T&gt;G" integerValue="37">NC_000001.10:g.237982467T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Ile4855Met">NP_001026.2:p.Ile4855Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001035.2:c.14565T&gt;G" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">I4855M</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>1q43</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="237819167" stop="237819167" display_start="237819167" display_stop="237819167" variantLength="1" referenceAllele="T" alternateAllele="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="237982467" stop="237982467" display_start="237982467" display_stop="237982467" variantLength="1" referenceAllele="T" alternateAllele="G" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">ryanodine receptor 2 (cardiac)</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">RYR2</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="237042237" stop="237833987" display_start="237042237" display_stop="237833987" variantLength="791779" Strand="+" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="237205701" stop="237997287" display_start="237205701" display_stop="237997287" variantLength="791587" Strand="+" />
+          <XRef ID="6262" DB="Gene" />
+          <XRef Type="MIM" ID="180902" DB="OMIM" />
+          <XRef ID="HGNC:10484" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="730880199" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_001035.2(RYR2):c.14565T&gt;G (p.Ile4855Met)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Finding" ID="19227">
+      <Trait ID="29561" Type="Finding">
+        <Name>
+          <ElementValue Type="Preferred">Left ventricular noncompaction cardiomyopathy</ElementValue>
+          <XRef ID="HP:0011664" DB="Human Phenotype Ontology" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Left ventricular non-compaction cardiomyopathy</ElementValue>
+          <XRef ID="HP:0011664" DB="Human Phenotype Ontology" />
+        </Name>
+        <XRef ID="CN167392" DB="MedGen" />
+        <XRef Type="primary" ID="HP:0011664" DB="Human Phenotype Ontology" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="372276">
+    <ClinVarSubmissionID localKey="NM_001035.2:c.14565T&gt;G|MedGen:CN167392" submitter="Blueprint Genetics," submitterDate="2015-02-02" />
+    <ClinVarAccession Acc="SCV000207213" Version="1" Type="SCV" OrgID="500188" DateUpdated="2015-12-17" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2014-05-07">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Uncertain significance</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001035.2:c.14565T&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">RYR2</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Finding">
+      <Trait Type="Finding">
+        <Name>
+          <ElementValue Type="Preferred">Left ventricular noncompaction cardiomyopathy</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="CN167392" Type="CUI" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

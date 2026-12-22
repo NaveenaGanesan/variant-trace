@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="9879097">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_001128425.1(MUTYH):c.1214C&gt;T (p.Pro405Leu) AND MYH-associated polyposis</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-09-29" DateLastUpdated="2015-12-30" ID="457768">
+    <ClinVarAccession Acc="RCV000191934" Version="1" Type="RCV" DateUpdated="2015-12-30" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-09-24">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="9321796">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="142604">
+      <Measure Type="single nucleotide variant" ID="152318">
+        <Name>
+          <ElementValue Type="Preferred">NM_001128425.1(MUTYH):c.1214C&gt;T (p.Pro405Leu)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GlobalMinorAlleleFrequency">0.0002(A)</Attribute>
+          <XRef DB="dbSNP" ID="529008617" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, LRG" Change="c.1214C&gt;T">LRG_220t1:c.1214C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, coding, RefSeq" Change="c.1214C&gt;T">NM_001128425.1:c.1214C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, LRG" Change="g.13942C&gt;T">LRG_220:g.13942C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, RefSeqGene" Change="g.13942C&gt;T">NG_008189.1:g.13942C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level" Change="g.45331529G&gt;A" integerValue="38">NC_000001.11:g.45331529G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, genomic, top level, previous" Change="g.45797201G&gt;A" integerValue="37">NC_000001.10:g.45797201G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.P405L</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein" Change="p.Pro405Leu">LRG_220p1:p.Pro405Leu</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein, RefSeq" Change="p.Pro405Leu">NP_001121897.1:p.Pro405Leu</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_001128425.1:c.1214C&gt;T" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">P405L</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>1p34.1</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="45331529" stop="45331529" display_start="45331529" display_stop="45331529" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="45797201" stop="45797201" display_start="45797201" display_stop="45797201" variantLength="1" referenceAllele="G" alternateAllele="A" />
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">mutY DNA glycosylase</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">MUTYH</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="45329241" stop="45340469" display_start="45329241" display_stop="45340469" variantLength="11229" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="45794913" stop="45806141" display_start="45794913" display_stop="45806141" variantLength="11229" Strand="-" />
+          <XRef ID="4595" DB="Gene" />
+          <XRef Type="MIM" ID="604933" DB="OMIM" />
+          <XRef ID="HGNC:7527" DB="HGNC" />
+          <Comment DataSource="NCBI curation" Type="public">This gene is cited in the ACMG recommendations of 2013 (PubMed 23788249) for reporting incidental findings in exons.</Comment>
+        </MeasureRelationship>
+        <XRef Type="rs" ID="529008617" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_001128425.1(MUTYH):c.1214C&gt;T (p.Pro405Leu)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1473">
+      <Trait ID="1532" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">MYH-associated polyposis</ElementValue>
+          <Citation Type="review" Abbrev="Lindor, 2011">
+            <ID Source="PubMed">21325953</ID>
+          </Citation>
+          <XRef ID="MYH-associated+polyposis/8937" DB="Genetic Alliance" />
+          <XRef Type="MIM" ID="608456" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">COLORECTAL ADENOMATOUS POLYPOSIS, AUTOSOMAL RECESSIVE</ElementValue>
+          <XRef Type="MIM" ID="608456" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ADENOMAS, MULTIPLE COLORECTAL, AUTOSOMAL RECESSIVE</ElementValue>
+          <XRef Type="MIM" ID="608456" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">FAMILIAL ADENOMATOUS POLYPOSIS, 2</ElementValue>
+          <XRef Type="MIM" ID="608456" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">FAP type 2</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">FAP2</ElementValue>
+          <XRef Type="MIM" ID="608456" DB="OMIM" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">MUTYH-associated Polyposis</ElementValue>
+          <XRef ID="GTR000323833" DB="Genetic Testing Registry (GTR)" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">MAP</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">MUTYH-associated polyposis (MAP), caused by biallelic pathogenic variants in MUTYH, is characterized by a greatly increased lifetime risk of colorectal cancer (CRC) (43% to almost 100% in the absence of timely surveillance). Although typically associated with ten to a few hundred colonic adenomatous polyps that are evident at a mean age of about 50 years, colonic cancer develops in some individuals with biallelic MUTYH pathogenic variants in the absence of polyposis. Duodenal adenomas are found in 17%-25% of individuals with MAP. Serrated adenomas, hyperplastic/sessile serrated polyps, and mixed (hyperplastic and adenomatous) polyps can also occur. The lifetime risk of duodenal cancer is about 4%. Also noted are a modestly increased risk for rather late-onset malignancies of the ovary, bladder, and skin, and some evidence for an increased risk for breast and endometrial cancer. Some affected individuals develop sebaceous gland tumors and more recently, thyroid abnormalities (multinodular goiter, single nodules, and papillary thyroid cancer) have been reported.</Attribute>
+          <XRef ID="NBK107219" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="262">Autosomal dominant inheritance</Attribute>
+          <XRef ID="GTR000330657" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000325194" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+          <XRef ID="GTR000519256" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500363" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512645" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000326160" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520872" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000330056" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512323" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520077" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000323833" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522278" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520394" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520871" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501815" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520049" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520865" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520869" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501434" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509045" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000512426" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000324945" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000501581" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000522559" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000500600" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520069" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000520868" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000515534" DB="Genetic Testing Registry (GTR)" />
+          <XRef ID="GTR000509350" DB="Genetic Testing Registry (GTR)" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="age of onset">Adult</Attribute>
+          <XRef ID="220460" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary cancer syndrome</Attribute>
+        </AttributeSet>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2010">
+          <ID Source="pmc">2987420</ID>
+        </Citation>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">23035301</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23788249</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG/NSGC, 2015">
+          <ID Source="PubMed">25394175</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ASCO/ESMO, 2015">
+          <ID Source="PubMed">25452455</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG, 2014">
+          <ID Source="PubMed">24310308</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACG, 2015">
+          <ID Source="PubMed">25645574</ID>
+        </Citation>
+        <Citation Type="Recommendation" Abbrev="ACMG, 2015">
+          <ID Source="PubMed">25356965</ID>
+        </Citation>
+        <XRef ID="C1837991" DB="MedGen" />
+        <XRef ID="220460" DB="Orphanet" />
+        <XRef Type="MIM" ID="608456" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="457733">
+    <ClinVarSubmissionID localKey="NM_001128425.1:c.1214C&gt;T|OMIM:608456" submitter="GeneReviews" submitterDate="2015-09-28" />
+    <ClinVarAccession Acc="SCV000246166" Version="1" Type="SCV" OrgID="500062" DateUpdated="2015-12-30" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-09-24">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <URL>http://www.ncbi.nlm.nih.gov/books/NBK107219/</URL>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NP_001121897.1:p.Pro405Leu</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_001128425.1:c.1214C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">MUTYH</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">MYH-associated polyposis</ElementValue>
+        </Name>
+        <XRef DB="OMIM" ID="608456" Type="MIM" />
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+

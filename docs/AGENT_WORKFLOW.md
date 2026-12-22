@@ -89,6 +89,16 @@ prompt/schema/tool-description wording have not changed for this repair.
 
 ## Execution
 
+New runs use policy 1.1 and `CurrentInvestigation`, with the same decision fields
+and a version-1.1 tag. `RubricInvestigation` remains the version-1.0 reader; both
+are handled by `parse_report`. The [announced prompt diff](../evaluations/policy-v1.1/PROMPT_CHANGES.md)
+contains only the three general policy clarifications and version update.
+`evaluation_batch.py` freezes references, corrected inputs, code, model and schema
+before submitting cases, retains all failures, and never resubmits an already
+recorded case to improve its outcome. The two-case regression and 50-case test
+remain separate from the earlier version-1.0 experiments. Historical wrappers
+require the matching archived implementation for new version-1.0 inference.
+
 1. Validate the input extraction hash against the archive manifest. Re-parse saved
    XML to confirm normalized fields and match variant, allele, condition, and RCV.
 2. Create a hosted session with only `mission.json`, no repository checkout or key.

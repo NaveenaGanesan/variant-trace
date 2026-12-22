@@ -1,0 +1,523 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000191934",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "The older RCV aggregate was Pathogenic, supported only by GeneReviews SCV000246166, with no assertion criteria, citations or explanatory comments; its evaluation date was 2015-09-24.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "Identity is stable: both snapshots describe MUTYH c.1214C>T (p.Pro405Leu), variation 142604, allele 152318, for MYH-associated polyposis (MedGen:C1837991).",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "GeneReviews retains its assessment. The later record adds concordant Pathogenic Invitae SCV000285918 and changes aggregate review status to criteria provided, single submitter. This is a new submission, not a documented revision of GeneReviews' interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "Invitae adds clinical/founder claims and functional impairment evidence, mapping P391L and P377L to this allele. Eight citations appear in its narrative despite empty structured PMID arrays; the older submission supplied none.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        }
+      ]
+    },
+    {
+      "text": "Record update dates change from 2015-12-30 to 2016-12-19; Invitae's evaluation date is 2015-11-27. The cited research predates the older release, including the 2015 assay paper: newly documented evidence does not establish newly published research between snapshots.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/rcv_updated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "PMID:16140997",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:16557584",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:16616356",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:19732775",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:20848659",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:23322991",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:25820570",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "No opposing SCV classification appears. Functional severity varies by assay: P391L retained partial adenine-removal activity but lacked bacterial mutation suppression, whereas P377L showed severe impairment in another biochemical assay. Experts should reconcile assay conditions rather than treat all endpoints as equivalent.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20848659",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "text": "Invitae reports ExAC frequency 0.02% and conservation; these do not independently establish pathogenicity. Several cited clinical abstracts provide cohort context without identifying this allele.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:16140997",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:16557584",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19732775",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Alias equivalence is supplied by Invitae; original transcript/construct mapping, patient phase and segregation, and assay calibration cannot be fully checked from these abstracts. The old undocumented basis also prevents knowing whether GeneReviews already considered these studies.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "PMID:16616356",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23322991",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The specific increment over the undocumented older basis is attributable functional evidence: mapped P391L fails bacterial mutation suppression, and mapped P377L has severely impaired glycosylase activity and oxidative-mutation suppression in human cells. These findings materially strengthen the documented basis and warrant expert review despite concordant labels. Inspect alias/construct mapping, assay controls and clinical genotype evidence before assigning evidential weight.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20848659",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23322991",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "Abstracts support review triage, but underlying assertions remain incompletely appraisable: the original GeneReviews rationale is absent, clinical genotype/founder details are unavailable, and assay tables and controls were not retrieved.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:16616356",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:25820570",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "The RCV classification remains Pathogenic, identity is unchanged, and both later SCVs agree. An agreeing submission and review-status change do not trigger a change alert.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Original GeneReviews assessment rationale and evidence provenance.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Request the historical assessment to determine what evidence was already considered.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        }
+      ]
+    },
+    {
+      "item": "Variant-level clinical tables, phase/segregation and Dutch founder evidence underlying the clinical assertions.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain cited clinical reports and inspect allele mapping, biallelic genotypes, pedigrees and cohort overlap.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:16140997",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:16616356",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:19732775",
+          "pointer": "/abstract"
+        }
+      ]
+    },
+    {
+      "item": "Full functional methods/results, construct mapping, controls and the variant-specific result in the 47-variant assay.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect full reports and supplements to reconcile assay differences and calibrate functional evidence strength.",
+      "citations": [
+        {
+          "source_id": "PMID:19836313",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:20848659",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:23322991",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:25820570",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:25820570",
+          "pointer": "/access_level"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "16140997",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Dutch MAP cohort describes biallelic carriers and manifestations; the abstract does not identify this allele or establish the claimed founder status.",
+        "citations": [
+          {
+            "source_id": "PMID:16140997",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "16557584",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Describes MUTYH mutation spectrum and MAP phenotype; no target-allele finding is identifiable in the abstract.",
+        "citations": [
+          {
+            "source_id": "PMID:16557584",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "16616356",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Swedish cohort identifies P391L as a reported pathogenic mutation, matching Invitae's alias. Individual genotypes and segregation require the full report.",
+        "citations": [
+          {
+            "source_id": "PMID:16616356",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19732775",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Evaluates extracolonic tumors across MAP cases; the abstract supplies no target-variant result.",
+        "citations": [
+          {
+            "source_id": "PMID:19732775",
+            "pointer": "/abstract"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "19836313",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Mapped P391L retains partial adenine-removal activity but fails bacterial mutation suppression; this is specific functional evidence with endpoint-dependent severity.",
+        "citations": [
+          {
+            "source_id": "PMID:19836313",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "20848659",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Mapped P377L shows severely impaired recombinant glycosylase activity; assay details remain unavailable.",
+        "citations": [
+          {
+            "source_id": "PMID:20848659",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "23322991",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "Mapped P377L fails to suppress oxidative-lesion mutations effectively in human cells despite nuclear localization, supporting a specific functional deficit.",
+        "citations": [
+          {
+            "source_id": "PMID:23322991",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "25820570",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "Functional complementation study tests 47 variants; the abstract does not identify this allele's result. Invitae's attribution needs confirmation from variant-level tables.",
+        "citations": [
+          {
+            "source_id": "PMID:25820570",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    }
+  ]
+}

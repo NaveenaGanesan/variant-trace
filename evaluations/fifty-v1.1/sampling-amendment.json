@@ -1,0 +1,32 @@
+{
+  "original_protocol_sha256": "28d7c3a4217107ef448d1824818158693d34861757cd841638bbdb980df2d8a9",
+  "timing": "before selection was finalized, before any model inference on new cases",
+  "reason": "Source availability: only seven eligible reasoned-change pairs in the prospectively fixed gene pool",
+  "observed_pool_counts": {
+    "reasoned_change": 7,
+    "concordant_narrative": 34,
+    "unexplained_change": 45,
+    "stable_pathogenic": 2340,
+    "stable_other": 769,
+    "same_direction_conflict": 56,
+    "scope_correction": 13
+  },
+  "change": {
+    "reasoned_change": [
+      10,
+      7
+    ],
+    "unexplained_change": [
+      10,
+      13
+    ]
+  },
+  "unchanged": [
+    "gene pool and disjointness",
+    "rank seed",
+    "per-gene cap",
+    "total 50",
+    "remaining strata quotas"
+  ],
+  "new_test_outputs_used": false
+}

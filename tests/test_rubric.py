@@ -7,7 +7,7 @@ try:
     import pydantic
     if not hasattr(pydantic.BaseModel, "model_validate"):
         raise ImportError("Pydantic 2 required")
-    from investigation_agent import EvidenceStore, RubricInvestigation, parse_report, validate_report
+    from investigation_agent import EvidenceStore, RubricInvestigation, CurrentInvestigation, parse_report, validate_report
     from rubric_suite import prepare
     from evaluate_rubric_suite import disposition
 except ImportError:
@@ -77,6 +77,15 @@ class RubricTests(unittest.TestCase):
         raw["rubric_version"] = "unsupported"
         with self.assertRaises(ValueError):
             parse_report(json.dumps(raw))
+
+    def test_policy_1_1_preserves_older_reports_and_uses_a_distinct_version(self):
+        old = self.report()
+        current = old.model_dump()
+        current['rubric_version'] = '1.1'
+        parsed = parse_report(json.dumps(current))
+        self.assertIsInstance(parsed, CurrentInvestigation)
+        self.assertEqual(parsed.review_need, old.review_need)
+        self.assertEqual(parse_report(old.model_dump_json()).rubric_version, '1.0')
 
     def test_resume_cannot_mix_experimental_settings(self):
         with tempfile.TemporaryDirectory() as directory:

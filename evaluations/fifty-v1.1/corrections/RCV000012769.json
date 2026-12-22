@@ -1,0 +1,421 @@
+{
+  "rubric_version": "1.1",
+  "rcv_accession": "RCV000012769",
+  "previous_classification": "Pathogenic",
+  "later_classification": "Pathogenic",
+  "previous_assessment": [
+    {
+      "text": "Both snapshots concern GLDC c.1166C>T (p.Ala389Val), variation 11989, allele 27028, and non-ketotic hyperglycinemia (MedGen:C0751748); identity is preserved.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variation_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/allele_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_name"
+        }
+      ]
+    },
+    {
+      "text": "The older Pathogenic aggregate rested on OMIM SCV000033004 without assertion criteria. OMIM attributed two unrelated homozygous patients with mild disease and 7.9% residual enzyme activity to Dinopoulos 2005.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        }
+      ]
+    }
+  ],
+  "evidence_changes": [
+    {
+      "text": "OMIM's interpretation and description remain unchanged despite its update date changing. The later record adds Illumina SCV000480517, also Pathogenic, and the aggregate review status becomes criteria provided, single submitter; this is an added assessment rather than a revised OMIM interpretation.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/review_status"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/review_status"
+        }
+      ]
+    },
+    {
+      "text": "Compared with the older two-patient account, Illumina reports 11 homozygous and 14 compound-heterozygous affected patients, four unaffected relatives, absence in 300 controls, ExAC frequency 0.00006, and residual activity from 7.9% to over 10%. These are attributed literature-summary claims, not independently verified patient counts.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "Four citations are newly listed: 15272469, 16450403, 26179960, and 27362913. Their publication dates are 2004, 2006, August 2015, and June 2016: only the last postdates the January 2016 older release. Newly listed literature therefore does not all represent newly published research.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/variant_pmids"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/pmids"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/release_date"
+        },
+        {
+          "source_id": "PMID:15272469",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:16450403",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/first_publication_date"
+        },
+        {
+          "source_id": "PMID:27362913",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "conflicting_or_weakening_evidence": [
+    {
+      "text": "Illumina reports four unaffected relatives but does not specify their genotypes or clinical evaluation. Their significance cannot be resolved as either contradiction or reassurance. Rarity and conservation alone do not establish pathogenicity.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    },
+    {
+      "text": "The prognosis abstract reports variable outcomes for identical genotypes and limits to residual activity as a predictor. This qualifies a simple activity-to-mildness explanation, without establishing an A389V-specific contradiction.",
+      "citations": [
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "text": "Illumina's evaluation date is June 14, 2016, while the Coughlin citation's first-publication date is June 30; the SCV update is December 7. The supplied record does not establish when that citation entered the rationale; evaluation, publication, and update dates must remain distinct.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/last_evaluated"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/updated"
+        },
+        {
+          "source_id": "PMID:27362913",
+          "pointer": "/first_publication_date"
+        }
+      ]
+    }
+  ],
+  "review_need": "review_warranted",
+  "review_need_rationale": [
+    {
+      "text": "The specific increment is Illumina's expanded affected-genotype series beyond OMIM's two homozygous patients. This materially strengthens the documented clinical basis enough to warrant expert review despite concordant labels. Experts should verify unique patients, phenotype, second alleles and phase, and reconcile unaffected relatives; the activity range also merits assay comparison. This does not assign a new clinical classification.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/submissions/0/descriptions/0"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        }
+      ]
+    }
+  ],
+  "evidence_coverage": "important_gaps_remain",
+  "coverage_rationale": [
+    {
+      "text": "The SCV gives a substantive rationale sufficient for triage, but abstracts do not expose the patient-level evidence, pedigrees, or A389V assay details needed to appraise its underlying claims fully. Only the 2005 abstract explicitly names A389V.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:15824356",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:16450403",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:27362913",
+          "pointer": "/abstract"
+        }
+      ]
+    }
+  ],
+  "change_alert": false,
+  "change_alert_reason": [
+    {
+      "text": "The same variant-condition record remains Pathogenic, and both later SCVs agree. The added concordant submission and review-status change do not meet the change-alert threshold.",
+      "citations": [
+        {
+          "source_id": "old",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/classification"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/submissions"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/condition_id"
+        },
+        {
+          "source_id": "old",
+          "pointer": "/variant_name"
+        },
+        {
+          "source_id": "new",
+          "pointer": "/variant_name"
+        }
+      ]
+    }
+  ],
+  "missing_evidence": [
+    {
+      "item": "Variant-level patient tables and pedigrees supporting the expanded counts, phase, overlap between reports, and unaffected relatives' genotypes are unavailable.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Obtain the cited patient tables and pedigrees and map unique A389V cases and relatives across studies.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:15824356",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:16450403",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/access_level"
+        },
+        {
+          "source_id": "PMID:27362913",
+          "pointer": "/access_level"
+        }
+      ]
+    },
+    {
+      "item": "Full A389V functional methods, controls, and results underlying the reported residual-activity range are unavailable.",
+      "effect": "limits_appraisal_not_triage",
+      "next_action": "Inspect the Dinopoulos and Swanson assay data and compare experimental conditions before weighting functional evidence.",
+      "citations": [
+        {
+          "source_id": "new",
+          "pointer": "/submissions/1/comments/0"
+        },
+        {
+          "source_id": "PMID:15824356",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/abstract"
+        },
+        {
+          "source_id": "PMID:26179960",
+          "pointer": "/full_text_read"
+        }
+      ]
+    }
+  ],
+  "paper_assessments": [
+    {
+      "pmid": "15272469",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The 2004 workshop review abstract provides disease context but no A389V-specific observations; its contribution to Illumina's counts cannot be verified.",
+        "citations": [
+          {
+            "source_id": "PMID:15272469",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "15824356",
+      "relevance": "variant_specific",
+      "assessment": {
+        "text": "The abstract explicitly identifies A389V and R739H in an adult case series and reports reduced activity in COS7 expression. It supports the older clinical/functional theme but does not independently establish the exact A389V patient count or unaffected-relative genotypes.",
+        "citations": [
+          {
+            "source_id": "PMID:15824356",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/submissions/0/descriptions/0"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "16450403",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes mutation screening in 69 families but does not identify A389V. Illumina cites it for the expanded series; variant-specific contributions require unavailable tables.",
+        "citations": [
+          {
+            "source_id": "PMID:16450403",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "26179960",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract reports a 124-patient prognosis study and residual-activity assays without naming A389V. Illumina attributes A389V functional findings to this paper, but the abstract cannot verify that attribution.",
+        "citations": [
+          {
+            "source_id": "PMID:26179960",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    },
+    {
+      "pmid": "27362913",
+      "relevance": "gene_or_disease_context",
+      "assessment": {
+        "text": "The abstract describes genetic analyses in 578 families, including parental phase collection, without naming A389V. It is new research relative to the older release, but does not independently verify Illumina's variant-specific counts.",
+        "citations": [
+          {
+            "source_id": "PMID:27362913",
+            "pointer": "/abstract"
+          },
+          {
+            "source_id": "PMID:27362913",
+            "pointer": "/first_publication_date"
+          },
+          {
+            "source_id": "old",
+            "pointer": "/release_date"
+          },
+          {
+            "source_id": "new",
+            "pointer": "/submissions/1/comments/0"
+          }
+        ]
+      }
+    }
+  ]
+}

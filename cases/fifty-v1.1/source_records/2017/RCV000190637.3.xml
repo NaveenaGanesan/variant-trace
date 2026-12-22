@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ClinVarSet ID="15967608">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_206933.2(USH2A):c.10073G&gt;A (p.Cys3358Tyr) AND Usher syndrome, type 2A</Title>
+  <ReferenceClinVarAssertion DateCreated="2015-09-11" DateLastUpdated="2016-12-06" ID="454530">
+    <ClinVarAccession Acc="RCV000190637" Version="3" Type="RCV" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-01-27">
+      <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+      <Description>Pathogenic</Description>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+      <XRef ID="36420661" DB="Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine" />
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15387482">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+      <ObservedData ID="15387482">
+        <Attribute integerValue="2" Type="NumFamiliesWithVariant" />
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="15403453">
+        <Attribute integerValue="2" Type="VariantAlleles" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="197932">
+      <Measure Type="single nucleotide variant" ID="195093">
+        <Name>
+          <ElementValue Type="Preferred">NM_206933.2(USH2A):c.10073G&gt;A (p.Cys3358Tyr)</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="AlleleFrequency">0.00029(T)</Attribute>
+          <XRef DB="dbSNP" ID="148660051" />
+          <XRef DB="Exome Aggregation Consortium (ExAC)" ID="rs148660051" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.10073G&gt;A" Accession="NM_206933" Version="2" Type="HGVS, coding, RefSeq">NM_206933.2:c.10073G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.638229G&gt;A" Accession="NG_009497" Version="1" Type="HGVS, genomic, RefSeqGene">NG_009497.1:g.638229G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.215790168C&gt;T" Accession="NC_000001" Version="11" Type="HGVS, genomic, top level" integerValue="38">NC_000001.11:g.215790168C&gt;T</Attribute>
+          <XRef ID="38" DB="ClinVar" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.215963510C&gt;T" Accession="NC_000001" Version="10" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000001.10:g.215963510C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Cys3358Tyr" Accession="O75445" Type="HGVS, protein">O75445:p.Cys3358Tyr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Cys3358Tyr" Accession="NP_996816" Version="2" Type="HGVS, protein, RefSeq">NP_996816.2:p.Cys3358Tyr</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_206933.2:EXON 51</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_206933.2:Ex51</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology" />
+          <XRef ID="NM_206933.2:c.10073G&gt;A" DB="RefSeq" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">C3358Y</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>1q41</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="215790168" stop="215790168" display_start="215790168" display_stop="215790168" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="215963510" stop="215963510" display_start="215963510" display_stop="215963510" variantLength="1" referenceAllele="C" alternateAllele="T" />
+        <MeasureRelationship Type="within single gene">
+          <Name>
+            <ElementValue Type="Preferred">usherin</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">USH2A</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.28" AssemblyStatus="current" Chr="1" Accession="NC_000001.11" start="215622894" stop="216423396" display_start="215622894" display_stop="216423396" Strand="-" />
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="1" Accession="NC_000001.10" start="215796235" stop="216596737" display_start="215796235" display_stop="216596737" variantLength="800503" Strand="-" />
+          <XRef ID="7399" DB="Gene" />
+          <XRef Type="MIM" ID="608400" DB="OMIM" />
+          <XRef ID="HGNC:12601" DB="HGNC" />
+        </MeasureRelationship>
+        <XRef ID="O75445#VAR_068356" DB="UniProtKB" />
+        <XRef Type="rs" ID="148660051" DB="dbSNP" />
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_206933.2(USH2A):c.10073G&gt;A (p.Cys3358Tyr)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="594">
+      <Trait ID="6097" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Usher syndrome, type 2A</ElementValue>
+          <XRef ID="Usher+syndrome%2C+type+2A/7323" DB="Genetic Alliance" />
+          <XRef ID="5440" DB="Office of Rare Diseases" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">USHER SYNDROME, TYPE IIA</ElementValue>
+          <XRef Type="MIM" ID="276901" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0001" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0002" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0003" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0004" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0005" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0007" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0008" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0009" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0010" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0011" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0013" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0014" DB="OMIM" />
+          <XRef Type="Allelic variant" ID="608400.0015" DB="OMIM" />
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">RETINAL DISEASE IN USHER SYNDROME TYPE IIA, MODIFIER OF</ElementValue>
+          <XRef Type="Allelic variant" ID="612971.0001" DB="OMIM" />
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">USH2A</ElementValue>
+          <XRef Type="MIM" ID="276901" DB="OMIM" />
+          <XRef ID="5440" DB="Office of Rare Diseases" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">USH2</ElementValue>
+          <XRef ID="5440" DB="Office of Rare Diseases" />
+        </Symbol>
+        <Symbol>
+          <ElementValue Type="Alternate">US2</ElementValue>
+          <XRef ID="5440" DB="Office of Rare Diseases" />
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Usher syndrome type II is characterized by: Congenital, bilateral sensorineural hearing loss that is mild to moderate in the low frequencies and severe to profound in the higher frequencies; Intact vestibular responses; and Retinitis pigmentosa (RP). RP is progressive, bilateral, symmetric retinal degeneration that begins with night blindness and constricted visual fields (tunnel vision) and eventually includes decreased central visual acuity; the rate and degree of vision loss vary within and among families.</Attribute>
+          <XRef ID="NBK1341" DB="GeneReviews" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="prevalence">1-9 / 100 000</Attribute>
+          <XRef ID="231178" DB="Orphanet" />
+          <XRef ID="886" DB="Orphanet" />
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MalaCard linkname">usher_syndrome_type_2a_2</Attribute>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301515</ID>
+          <ID Source="BookShelf">NBK1341</ID>
+        </Citation>
+        <Citation Type="Translational/Evidence-based" Abbrev="EuroGenetest, 2011">
+          <ID Source="PubMed">21697857</ID>
+        </Citation>
+        <XRef ID="C1848634" DB="MedGen" />
+        <XRef ID="231178" DB="Orphanet" />
+        <XRef ID="886" DB="Orphanet" />
+        <XRef Type="MIM" ID="276901" DB="OMIM" />
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="454427">
+    <ClinVarSubmissionID localKey="36420661|OMIM:276901" submittedAssembly="GRCh37" submitter="Laboratory for Molecular Medicine,Partners HealthCare Personalized Medicine" submitterDate="2016-04-26" />
+    <ClinVarAccession Acc="SCV000245680" Version="2" Type="SCV" OrgID="21766" DateUpdated="2016-10-05" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2016-01-27">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">20507924</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">21151602</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22004887</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22135276</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22334370</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25097241</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25472526</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25649381</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25999674</ID>
+      </Citation>
+      <Comment>The p.Cys3358Tyr variant in USH2A has been reported in over 10 individuals with retinitis pigmentosa, with at least five of these individuals being compound heterozygous for a pathogenic variant on the remaining copy of USH2A (Garcia-Garcia 2011, LeQuesne Stabej 2012, Lenassi 2015, McGee 2010, Neveling 2012, van Huet 2015, Wang 2014, Zhao 2015, Avila-Fernandez 2010). Two of these individuals were reported to have features of atypical type 2 Usher syndrome, with a later onset hearing loss (Garcia-Garcia 2011, Lenassi 2015). The variant has been identified in 33/66704 European chromosomes by the Exome Aggregation Consortium (ExAC, http://exac.broadinstitute.org; dbSNP rs148660051); however its frequency is low enough to be consistent with a recessive carrier frequency. Computational prediction tools and conservation analysis suggest an impact to the protein. In summary, this variant meets our criteria to be classified as pathogenic for autosomal recessive retinitis pigmentosa and/or atypical type 2 Usher syndrome, based on the previously reported individuals.</Comment>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Laboratory for Molecular Medicine" ID="36420661" />
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LMM Criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">24033266</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+        <FamilyData NumFamiliesWithVariant="2" />
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NM_206933.2:c.10073G&gt;A</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">p.Cys3358Tyr</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="Location">NM_206933.2:EXON 51</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000001.10:g.215963510C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">USH2A</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="276901" Type="MIM" />
+      </Trait>
+    </TraitSet>
+    <StudyName>CSER-MedSeq</StudyName>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="645282" SubmissionName="EGL004">
+    <ClinVarSubmissionID localKey="26656_105473" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Emory Genetics Laboratory,Emory University" submitterDate="2016-11-03" />
+    <ClinVarAccession Acc="SCV000331781" Version="1" Type="SCV" OrgID="500060" DateUpdated="2016-12-06" />
+    <RecordStatus>current</RecordStatus>
+    <ClinicalSignificance DateLastEvaluated="2015-03-04">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <Description>Pathogenic</Description>
+      <Citation>
+        <ID Source="PubMed">20507924</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22004887</ID>
+      </Citation>
+    </ClinicalSignificance>
+    <Assertion Type="variation to disease" />
+    <ExternalID DB="Emory Genetics Laboratory" ID="26656" />
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">EGL Classification Definitions</Attribute>
+      <Citation>
+        <URL>http://geneticslab.emory.edu/emvclass/EGLClassificationDefinitions.php</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Gender>mixed</Gender>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="2" />
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SingleHeterozygote" integerValue="2" />
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="single nucleotide variant">
+        <AttributeSet>
+          <Attribute Type="Location">NM_206933.2:Ex51</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="1" alternateAllele="T" referenceAllele="C" start="215963510" stop="215963510" variantLength="1" />
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">USH2A</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="HGMD" ID="CM104136" />
+        <XRef DB="dbSNP" ID="148660051" Type="rsNumber" />
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="276901" Type="MIM" />
+      </Trait>
+    </TraitSet>
+    <Citation>
+      <URL>http://geneticslab.emory.edu/emvclass/emvclass.php?approved_symbol=USH2A</URL>
+    </Citation>
+  </ClinVarAssertion>
+</ClinVarSet>
+

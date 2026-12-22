@@ -1,0 +1,34 @@
+{
+  "frozen_at": "2026-12-21T23:06:08.614319+00:00",
+  "config": {
+    "rubric_version": "1.1",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "max_cents": 200,
+    "instructions_sha256": "312375026966554e7457345d4a9d99b6bf670846e515425892d7618f338e63c2",
+    "output_schema_sha256": "89e99370bbee95567ebd7f2ab132dca03468ae212b3b10c9c808bd7a9c008bb4",
+    "implementation_sha256": "553698856b2dd9fc62f43e3c9e98604e8e50d16b35c241057e5515c2888a896c",
+    "citation_policy": "structured-and-explicit-narrative-v1",
+    "citation_implementation_sha256": "9b83bf52963f0c0ebc6acac808c982638fbe1066f3553dc64bbeb492fac50acc",
+    "runner_sha256": "f4e1b2e5072db201dffe82d9dbee21aba8391ca9da45b894bb40d03b49ce5896",
+    "reference_sha256": "bdcc6b257bce1801b0d7e0fa0cdce4e1a2678a0d5398f8712b1b0718da0793b4",
+    "protocol_sha256": "be1cdb1879583c09701d30db4570ed5d14525ff14309ff85e4b1a60f64ef2a53",
+    "rubric_sha256": "ba88dda65a325640ee90f629032068e6f90c30487c1b7fff03a11fefa0af7044",
+    "dataset_sha256": {
+      "2016": "d6898fad72396f72a427a4ec043c765316fed686a0d06cd613c1afb08af9936b",
+      "2017": "2f7b94b9d2275382a7149bcd197f67de4c01e460dbdb290deae279486587f158"
+    },
+    "bibliography_sha256": "2b4ad5000ff449ea479283ce053122688b5a757f9248bcb486086e3028662cc6",
+    "metadata_sha256": "a30876083f6374061c24baace890b1d0e6a7dda2262adef2f9636c6abe3754dd"
+  },
+  "cases": [
+    "RCV000122796",
+    "RCV000076216"
+  ],
+  "references_exposed_to_model": false,
+  "model_runs_per_case": 1,
+  "inputs_sha256": {
+    "RCV000076216.json": "66d4b7f46cf5f6e7bb72af94e431be99afd37f76fe84728170f361e6b2c72125",
+    "RCV000122796.json": "899e867fc30d3b7714abeb87201abb194a92fb32091a71de798baed55a0f6599"
+  }
+}

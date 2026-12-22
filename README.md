@@ -45,7 +45,9 @@ Four of five recommendations stayed the same. The review found a minor citation
 omission and an abstract-cleaning defect, which is now fixed. These results are
 development findings, not clinical accuracy estimates.
 
-The [approved evaluation rubric](docs/EVALUATION_RUBRIC.md) is now version 1.0.
+The historical evaluation used [rubric 1.0](docs/EVALUATION_RUBRIC.md).
+New runs use [rubric 1.1](docs/EVALUATION_RUBRIC_V1_1.md), which adds the approved
+general reference-policy clarifications and preserves version-1.0 reports.
 New reports separate review need, evidence coverage and change alerts, and explain
 whether each missing item blocks triage or only limits evidence appraisal. Legacy
 reports retain their original schema and labels.
@@ -105,11 +107,26 @@ model inference. Original evaluation failures and scores are unchanged. Old froz
 runs require their original implementation; the archived pre-repair code is
 retained alongside the preservation manifest.
 
-The [reference-policy draft](docs/REFERENCE_POLICY_PROPOSAL.md) and
-[nine source-pinned proposals](evaluations/reference-policy-v1.1/README.md) clarify
-the unresolved groups for review. They are post-test proposals, are not active
-agent policy, and do not change the original test references. Prompt and schema
-wording remain unchanged.
+The [original reference-policy draft](docs/REFERENCE_POLICY_PROPOSAL.md) and
+[nine source-pinned proposals](evaluations/reference-policy-v1.1/README.md) are
+preserved as post-test development artifacts. The user subsequently approved
+proceeding with those general product-policy rules; activation is recorded in
+[policy 1.1](evaluations/policy-v1.1/activation.json). This does not change the
+original test references or imply clinical adjudication. The version-1.1 prompt
+adds the three general rules, and its report schema uses a distinct version tag.
+
+The [two-case regression](evaluations/policy-v1.1/regression/README.md) completed
+with repaired paper retrieval and both provisional review decisions matched.
+The [50-case cohort](cases/fifty-v1.1/README.md) excludes all previously used genes
+and variants. Its [completed evaluation](evaluations/fifty-v1.1/README.md) produced
+50 reports with no pipeline failures: 46 scored decisions matched provisional
+references and four remained unscored. Source review found 23 limited citation or
+access-wording defects and one frozen reference-rationale defect; these results
+are not independent clinical accuracy estimates. See [the findings](evaluations/fifty-v1.1/FINDINGS.md).
+The 23 minor report defects now have [labeled corrected copies](evaluations/fifty-v1.1/corrections/README.md),
+with verified source citations and an edit manifest. Original outputs, decision
+labels and scores remain unchanged; the separate reference-explanation correction
+is retained as a post-audit supplement.
 
 ```sh
 # Offline, using the separate hash-verified bibliography cache from the repair.
