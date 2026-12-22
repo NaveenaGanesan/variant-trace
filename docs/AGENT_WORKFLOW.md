@@ -1,7 +1,7 @@
 # Investigation agent workflow
 
 Current investigations use policy 1.1 and `CurrentInvestigation`; the current batch
-runner is `evaluation_batch.py`. See the [main README](../README.md) for setup and
+runner is `evaluation_batch.py`. See the [development guide](DEVELOPMENT.md) for setup and
 [historical workflows](HISTORICAL_WORKFLOWS.md) before using older frozen runners.
 The five-case and rubric-1.0 sections below describe earlier implementation stages.
 

@@ -60,7 +60,7 @@ npm ci --prefix web --ignore-scripts
 npm test --prefix web
 ```
 
-See the [project checks](../README.md#checks) for dependency setup and the isolated
+See the [development guide](../docs/DEVELOPMENT.md#checks) for dependency setup and the isolated
 wheel smoke test. GitHub Actions runs these checks on pushes and pull requests.
 
 DOM checks exercise the real UI script in a simulated document, including search,
